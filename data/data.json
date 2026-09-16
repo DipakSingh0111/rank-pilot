@@ -1,0 +1,2373 @@
+{
+  "topbar": {
+    "tagline": "Turning Clicks into Customers",
+    "contact": {
+      "email": "hello@rankpilot.com",
+      "phone": "+91 98765 43210"
+    },
+    "socials": [
+      {
+        "platform": "linkedin",
+        "url": "#",
+        "label": "LinkedIn"
+      },
+      {
+        "platform": "instagram",
+        "url": "#",
+        "label": "Instagram"
+      },
+      {
+        "platform": "facebook",
+        "url": "#",
+        "label": "Facebook"
+      },
+      {
+        "platform": "youtube",
+        "url": "#",
+        "label": "YouTube"
+      }
+    ],
+    "cta": {
+      "label": "Let's Grow Together",
+      "url": "/contact"
+    }
+  },
+  "header": {
+    "logo": {
+      "src": "/images/logo.png",
+      "alt": "RankPilot — Digital Marketing Agency",
+      "width": 280,
+      "height": 140
+    },
+    "navLinks": [
+      {
+        "label": "Home",
+        "url": "/",
+        "active": true
+      },
+      {
+        "label": "About Us",
+        "url": "#",
+        "dropdown": true,
+        "subLinks": [
+          {
+            "label": "About Us",
+            "url": "/about"
+          },
+          {
+            "label": "Why Choose Us",
+            "url": "/why-Choose-us"
+          },
+          {
+            "label": "Vision & Mission",
+            "url": "/vision-mission"
+          },
+          {
+            "label": "Projects",
+            "url": "/projects"
+          },
+          {
+            "label": "Testimonials",
+            "url": "/testimonials"
+          },
+          {
+            "label": "Pricing",
+            "url": "/pricing"
+          },
+          {
+            "label": "FAQ",
+            "url": "/faq"
+          }
+        ]
+      },
+      {
+        "label": "Services",
+        "url": "#",
+        "dropdown": true,
+        "subLinks": [
+          {
+            "label": "All Services",
+            "url": "/services"
+          },
+          {
+            "label": "SEO Services",
+            "url": "/services/seo"
+          },
+          {
+            "label": "Social Media Marketing",
+            "url": "/services/smm"
+          },
+          {
+            "label": "Google Ads (PPC)",
+            "url": "/services/ppc"
+          },
+          {
+            "label": "Website Development",
+            "url": "/services/web-dev"
+          }
+        ]
+      },
+      {
+        "label": "Case Studies",
+        "url": "/case-studies"
+      },
+      {
+        "label": "Blogs",
+        "url": "/blogs"
+      },
+      {
+        "label": "Contact Us",
+        "url": "/contact"
+      }
+    ],
+    "cta": {
+      "label": "Get a Free Quote",
+      "url": "/get-quote"
+    }
+  },
+  "heroBanner": {
+    "badge": "Strategy | Marketing | Growth",
+    "headline": {
+      "part1": "Let's Grow Your",
+      "highlight": "Business",
+      "part2": "Online"
+    },
+    "description": "We craft result-driven digital marketing strategies to help brands get more visibility, traffic and real customers.",
+    "ctaPrimary": {
+      "label": "Get a Free Consultation",
+      "url": "/consultation"
+    },
+    "ctaSecondary": {
+      "label": "Watch How It Works",
+      "url": "#"
+    },
+    "features": [
+      {
+        "label": "More Visibility",
+        "icon": "BarChart3"
+      },
+      {
+        "label": "Quality Leads",
+        "icon": "Users"
+      },
+      {
+        "label": "Higher ROI",
+        "icon": "Target"
+      },
+      {
+        "label": "Long-Term Growth",
+        "icon": "ShieldCheck"
+      }
+    ],
+    "image": {
+      "src": "/images/HeroBanner.png",
+      "alt": "RankPilot digital marketing workspace",
+      "width": 2086,
+      "height": 754
+    }
+  },
+  "aboutUs": {
+    "badge": "About Us",
+    "headline": {
+      "part1": "Empowering Startups with",
+      "highlight": "Expertise and Passion"
+    },
+    "description": "We are passionate about helping startups thrive in the competitive market. Our team of seasoned strategists, designers, and digital marketers are dedicated to providing innovative solutions that drive real results. From concept to launch, we are your partners in growth.",
+    "experienceBadge": {
+      "value": "5+",
+      "text": "Years of Driving \n Digital Growth"
+    },
+    "features": [
+      {
+        "label": "Innovation",
+        "description": "Fresh ideas for bigger \n opportunities.",
+        "icon": "Lightbulb"
+      },
+      {
+        "label": "Excellence",
+        "description": "Committed to the \n highest standards.",
+        "icon": "BarChart2"
+      },
+      {
+        "label": "Collaboration",
+        "description": "Together we achieve \n more.",
+        "icon": "Users"
+      },
+      {
+        "label": "Integrity",
+        "description": "Building trust in \n everything we do.",
+        "icon": "ShieldCheck"
+      }
+    ],
+    "cta": {
+      "label": "Know More",
+      "url": "/about"
+    },
+    "images": [
+      {
+        "src": "/images/about_01.jpg",
+        "alt": "Our Team Strategy",
+        "fallback": "[Image 1]"
+      },
+      {
+        "src": "/images/about_02.jpg",
+        "alt": "Ideas Strategy Growth",
+        "fallback": "[Image 2]"
+      },
+      {
+        "src": "/images/about_03.jpg",
+        "alt": "People Plan Performance",
+        "fallback": "[Image 3]"
+      }
+    ]
+  },
+  "services": {
+    "badge": "Our Services",
+    "headline": {
+      "part1": "Comprehensive",
+      "highlight": "Digital Solutions"
+    },
+    "description": "From strategy to execution, we provide end-to-end digital marketing services designed to help your business grow, get noticed, and stay ahead in the digital world.",
+    "items": [
+      {
+        "id": 1,
+        "icon": "BarChart2",
+        "title": "SEO & Organic Growth",
+        "description": "Boost your online visibility and rank higher with data-driven SEO strategies tailored to your business goals.",
+        "link": "/services/seo"
+      },
+      {
+        "id": 2,
+        "icon": "Megaphone",
+        "title": "Paid Advertising",
+        "description": "Reach the right audience and drive instant results with high-performing ad campaigns across Google, Meta and more.",
+        "link": "/services/ppc"
+      },
+      {
+        "id": 3,
+        "icon": "Users",
+        "title": "Social Media Marketing",
+        "description": "Build a strong brand presence and engage your audience with creative and result-oriented social media strategies.",
+        "link": "/services/smm"
+      },
+      {
+        "id": 4,
+        "icon": "Settings",
+        "title": "Strategy & Consulting",
+        "description": "Get expert guidance and customized digital strategies to scale your business and achieve long-term success.",
+        "link": "/services/consulting"
+      },
+      {
+        "id": 5,
+        "icon": "Globe",
+        "title": "Web Design & Dev",
+        "description": "Create high-converting, responsive websites engineered to deliver seamless user experiences and drive sales.",
+        "link": "/services/web-development"
+      },
+      {
+        "id": 6,
+        "icon": "PenTool",
+        "title": "Content Marketing",
+        "description": "Engage and convert your target audience with compelling content creation and storytelling strategies.",
+        "link": "/services/content-marketing"
+      }
+    ]
+  },
+  "footer": {
+    "brand": {
+      "logo": {
+        "src": "/images/logo-footer.png",
+        "alt": "RankPilot Logo",
+        "width": 280,
+        "height": 140
+      },
+      "description": "We help businesses grow with data-driven strategies, creative marketing, and measurable results.",
+      "socials": [
+        {
+          "name": "facebook",
+          "url": "#"
+        },
+        {
+          "name": "instagram",
+          "url": "#"
+        },
+        {
+          "name": "linkedin",
+          "url": "#"
+        },
+        {
+          "name": "youtube",
+          "url": "#"
+        },
+        {
+          "name": "twitter",
+          "url": "#"
+        }
+      ]
+    },
+    "quickLinks": [
+      {
+        "label": "Home",
+        "url": "/"
+      },
+      {
+        "label": "About Us",
+        "url": "/about"
+      },
+      {
+        "label": "Our Services",
+        "url": "/services"
+      },
+      {
+        "label": "Our Work",
+        "url": "/work"
+      },
+      {
+        "label": "Blog & News",
+        "url": "/blog"
+      },
+      {
+        "label": "Contact Us",
+        "url": "/contact"
+      },
+      {
+        "label": "Get a Quote",
+        "url": "/quote"
+      }
+    ],
+    "ourServices": [
+      {
+        "label": "SEO Services",
+        "url": "/services/seo"
+      },
+      {
+        "label": "Social Media Marketing",
+        "url": "/services/smm"
+      },
+      {
+        "label": "Google Ads",
+        "url": "/services/google-ads"
+      },
+      {
+        "label": "Content Marketing",
+        "url": "/services/content-marketing"
+      },
+      {
+        "label": "Website Development",
+        "url": "/services/web-development"
+      },
+      {
+        "label": "Online Reputation Management",
+        "url": "/services/orm"
+      }
+    ],
+    "usefulLinks": [
+      {
+        "label": "Privacy Policy",
+        "url": "/privacy-policy"
+      },
+      {
+        "label": "Terms & Conditions",
+        "url": "/terms"
+      },
+      {
+        "label": "Cookie Policy",
+        "url": "/cookie-policy"
+      },
+      {
+        "label": "Disclaimer",
+        "url": "/disclaimer"
+      },
+      {
+        "label": "Sitemap",
+        "url": "/sitemap"
+      }
+    ],
+    "getInTouch": {
+      "address": "123 Marketing Street,\nNew Delhi, India - 110001",
+      "phone": "+91 98765 43210",
+      "email": "info@rankpilot.com",
+      "hours": "Mon - Sat: 9:00 AM - 6:00 PM"
+    },
+    "bottom": {
+      "copyright": "© 2026 RankPilot. All Rights Reserved. Powered By Lestow.",
+      "tagline": {
+        "text": "Higher Rankings.",
+        "highlight": "Bigger Opportunities."
+      }
+    }
+  },
+  "howItWorks": {
+    "badge": "How It Works",
+    "headline": {
+      "part1": "A Simple Process",
+      "highlight": "for Real Results"
+    },
+    "description": "We follow a clear and proven process to understand your goals, create the right strategy, and deliver measurable growth for your business.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Discover & Discuss",
+        "description": "We understand your business, goals, and challenges through detailed discussions.",
+        "icon": "MessageSquareShare"
+      },
+      {
+        "number": "02",
+        "title": "Plan & Strategize",
+        "description": "Our experts craft a customized strategy tailored to your business needs.",
+        "icon": "Waypoints"
+      },
+      {
+        "number": "03",
+        "title": "Execute & Optimize",
+        "description": "We implement the strategy with precision and continuously optimize for better performance.",
+        "icon": "Settings"
+      },
+      {
+        "number": "04",
+        "title": "Track & Grow",
+        "description": "We monitor results, share insights, and keep improving to help your business grow.",
+        "icon": "TrendingUp"
+      }
+    ]
+  },
+  "ourImpact": {
+    "backgroundImage": {
+      "src": "/images/about_01.jpg",
+      "alt": "Office Workspace Background"
+    },
+    "badge": "Our Impact",
+    "headline": {
+      "part1": "Numbers That Reflect",
+      "highlight": "Our Commitment"
+    },
+    "description": "Our journey is defined by the trust of our clients, successful collaborations, and the results we deliver across industries.",
+    "stats": [
+      {
+        "icon": "Users",
+        "value": 500,
+        "suffix": "+",
+        "title": "Happy Clients",
+        "description": "Businesses that trust us for long-term success."
+      },
+      {
+        "icon": "FileText",
+        "value": 1200,
+        "suffix": "+",
+        "title": "Projects Completed",
+        "description": "From strategy to execution, we deliver results."
+      },
+      {
+        "icon": "BarChart3",
+        "value": 98,
+        "suffix": "%",
+        "title": "Client Satisfaction",
+        "description": "Proven results that speak for themselves."
+      },
+      {
+        "icon": "Trophy",
+        "value": 5,
+        "suffix": "+",
+        "title": "Years of Experience",
+        "description": "Building impactful solutions across industries."
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "badge": "Why Choose Us",
+    "headline": {
+      "part1": "Your Growth",
+      "highlight": "Our Priority"
+    },
+    "description": "We combine strategy, creativity, and data to deliver measurable results. Our focus is on building long-term success for your business.",
+    "cta": {
+      "label": "Let's Grow Together",
+      "url": "/contact"
+    },
+    "image": {
+      "src": "/images/about_03.jpg",
+      "alt": "Team Collaboration"
+    },
+    "floatingBadge": {
+      "icon": "BarChart3",
+      "text": {
+        "line1": "Driving",
+        "line2": "Real Results"
+      }
+    },
+    "features": [
+      {
+        "icon": "Users",
+        "title": "Experienced Team",
+        "description": "Our skilled professionals bring years of industry expertise to deliver the best results."
+      },
+      {
+        "icon": "Lightbulb",
+        "title": "Tailored Strategies",
+        "description": "We create customized solutions that align with your unique business goals."
+      },
+      {
+        "icon": "BarChart2",
+        "title": "Data-Driven Approach",
+        "description": "Every decision is backed by data, ensuring higher ROI and measurable growth."
+      },
+      {
+        "icon": "Clock",
+        "title": "Transparent Process",
+        "description": "We keep you informed at every step with clear communication and regular updates."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Proven Results",
+        "description": "Our strategies have helped businesses achieve higher visibility, leads, and revenue."
+      },
+      {
+        "icon": "Handshake",
+        "title": "Long-Term Partnership",
+        "description": "We focus on building lasting relationships and supporting your growth journey."
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "headline": {
+      "part1": "What Our",
+      "highlight": "Clients Say"
+    },
+    "description": "Real stories. Real results. Here's what our clients have to say about working with us.",
+    "list": [
+      {
+        "id": 1,
+        "quote": "Working with this team has been a game-changer for our business. Their strategic approach and dedication helped us achieve results beyond our expectations. Highly professional and easy to work with!",
+        "name": "Sarah Mitchell",
+        "role": "CEO, BrightWave Solutions",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+        "stars": 5
+      },
+      {
+        "id": 2,
+        "quote": "Their expertise and data-driven strategies significantly improved our online presence. The team understood our goals perfectly and delivered exceptional results. We couldn't be happier with the partnership!",
+        "name": "James Carter",
+        "role": "Founder, NextGen Labs",
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+        "stars": 5
+      },
+      {
+        "id": 3,
+        "quote": "From the initial consultation to ongoing support, everything has been seamless. Their innovative ideas and consistent communication made the entire process smooth and effective. I highly recommend their services!",
+        "name": "Emily Rodriguez",
+        "role": "Marketing Head, Sphere Media",
+        "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+        "stars": 5
+      },
+      {
+        "id": 4,
+        "quote": "From the initial consultation to ongoing support, everything has been seamless. Their innovative ideas and consistent communication made the entire process smooth and effective. I highly recommend their services!",
+        "name": "Emily Rodriguez",
+        "role": "Marketing Head, Sphere Media",
+        "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+        "stars": 5
+      }
+    ]
+  },
+  "ctaBanner": {
+    "backgroundImage": {
+      "src": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop",
+      "alt": "Office Desk Background"
+    },
+    "badge": "Let's Grow Together",
+    "headline": {
+      "part1": "Ready to Grow Your Business with",
+      "highlight": "Digital Marketing?"
+    },
+    "description": "Get a customized strategy, expert guidance, and result-driven solutions to take your brand to the next level.",
+    "primaryCta": {
+      "label": "Get a Free Consultation",
+      "url": "/consultation"
+    },
+    "secondaryCta": {
+      "label": "Watch Our Video"
+    }
+  },
+  "blogNews": {
+    "badge": "Our Blog & News",
+    "headline": {
+      "part1": "Our Latest",
+      "highlight": "Blog & News"
+    },
+    "description": "Stay updated with expert insights, digital trends, and practical tips to grow your business online.",
+    "blogs": [
+      {
+        "id": 1,
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+        "date": "8 December 2024",
+        "author": "Alex Carey",
+        "title": "Stay Ahead with Expert Insight & Industry Trends",
+        "description": "Discover actionable strategies, thought leadership, and the latest development in digital marketing.",
+        "link": "/blog/stay-ahead-with-expert-insight"
+      },
+      {
+        "id": 2,
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+        "date": "8 December 2024",
+        "author": "Alex Carey",
+        "title": "Unlocking Business Potential: Expert Insights & Strategies",
+        "description": "Explore our blog for the latest insights, innovative strategies, and practical tips to accelerate your business growth.",
+        "link": "/blog/unlocking-business-potential"
+      },
+      {
+        "id": 3,
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+        "date": "8 December 2024",
+        "author": "Alex Carey",
+        "title": "Explore our latest articles for actionable strategies, industry",
+        "description": "This heading aims to highlight the value of your blog content and encourage more readers to explore.",
+        "link": "/blog/explore-latest-articles"
+      }
+    ]
+  },
+  "visionMission": {
+    "vision": {
+      "subtitle": "OUR VISION",
+      "headline": {
+        "part1": "To Be a Global Leader in",
+        "highlight": "Digital Marketing"
+      },
+      "description": "Our vision is to empower businesses worldwide with innovative digital solutions, helping them achieve sustainable growth and build a stronger online presence in an ever-evolving digital world.",
+      "button": {
+        "label": "Learn More",
+        "url": "/about"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=800&auto=format&fit=crop&q=80",
+        "alt": "Office Cityscape"
+      }
+    },
+    "mission": {
+      "subtitle": "OUR MISSION",
+      "headline": {
+        "part1": "To Deliver Result-Driven",
+        "highlight": "Digital Solutions"
+      },
+      "description": "Our mission is to provide data-driven digital marketing strategies, creative solutions, and measurable results that help businesses grow, engage their audience, and achieve long-term success.",
+      "button": {
+        "label": "Learn More",
+        "url": "/about"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=800&auto=format&fit=crop&q=80",
+        "alt": "Dart hitting bullseye"
+      }
+    }
+  },
+  "servicesPage": {
+    "subtitle": "OUR SERVICES",
+    "headline": {
+      "part1": "Digital Solutions",
+      "highlight": "for Real Growth"
+    },
+    "description": "We offer a complete range of digital marketing services to help your business get noticed, attract the right audience, and achieve measurable results.",
+    "items": [
+      {
+        "id": "01",
+        "icon": "Search",
+        "title": "SEO Services",
+        "description": "Improve your website's visibility and rank higher on search engines with our result-driven SEO strategies.",
+        "link": "/services/seo"
+      },
+      {
+        "id": "02",
+        "icon": "Megaphone",
+        "title": "Social Media Marketing",
+        "description": "Build a strong brand presence and engage your audience across all major social media platforms.",
+        "link": "/services/smm"
+      },
+      {
+        "id": "03",
+        "icon": "Box",
+        "title": "Google Ads",
+        "description": "Drive instant traffic and high-quality leads with targeted and ROI-focused Google Ads campaigns.",
+        "link": "/services/ppc"
+      },
+      {
+        "id": "04",
+        "icon": "PenTool",
+        "title": "Content Marketing",
+        "description": "Create valuable and engaging content that attracts, informs, and converts your audience.",
+        "link": "/services/content-marketing"
+      },
+      {
+        "id": "05",
+        "icon": "Code",
+        "title": "Website Development",
+        "description": "Get a fast, responsive, and SEO-friendly website that represents your brand and drives results.",
+        "link": "/services/web-dev"
+      },
+      {
+        "id": "06",
+        "icon": "Mail",
+        "title": "Email Marketing",
+        "description": "Nurture leads and build lasting customer relationships with effective email marketing campaigns.",
+        "link": "/services/email-marketing"
+      },
+      {
+        "id": "07",
+        "icon": "BarChart",
+        "title": "Online Reputation Management",
+        "description": "Monitor, manage, and improve your brand's online reputation.",
+        "link": "/services/orm"
+      },
+      {
+        "id": "08",
+        "icon": "Users",
+        "title": "Conversion Rate Optimization",
+        "description": "Turn more visitors into customers with data-driven optimization strategies.",
+        "link": "/services/cro"
+      },
+      {
+        "id": "09",
+        "icon": "PieChart",
+        "title": "Digital Strategy Consulting",
+        "description": "Get expert guidance and customized digital strategies to accelerate your business growth.",
+        "link": "/services/consulting"
+      }
+    ]
+  },
+  "serviceDetails": {
+    "seo": {
+      "title": "SEO Services",
+      "overview": {
+        "subtitle": "OVERVIEW",
+        "headline": {
+          "part1": "What is",
+          "highlight": "SEO?"
+        },
+        "paragraphs": [
+          "Search Engine Optimization (SEO) is the process of optimizing your website to rank higher on search engines like Google. It helps your business get more visibility, attract organic traffic, and generate quality leads without paid ads.",
+          "At RankPilot, we use proven, ethical, and data-driven SEO strategies to help your website rank higher, reach the right audience, and achieve long-term growth.",
+          "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
+        ],
+        "image": {
+          "src": "https://images.unsplash.com/photo-1572177812156-58036aae439c?w=800&auto=format&fit=crop&q=80",
+          "alt": "SEO Magnifying Glass over charts"
+        },
+        "stats": [
+          {
+            "icon": "BarChart",
+            "text": "Higher Search Rankings"
+          },
+          {
+            "icon": "Users",
+            "text": "More Organic Traffic"
+          },
+          {
+            "icon": "Target",
+            "text": "Quality Leads"
+          },
+          {
+            "icon": "Star",
+            "text": "Long-Term Growth"
+          }
+        ]
+      },
+      "benefits": {
+        "subtitle": "KEY BENEFITS",
+        "headline": {
+          "part1": "Why Choose Our",
+          "highlight": "SEO Services?"
+        },
+        "items": [
+          {
+            "icon": "Trophy",
+            "title": "Improved Search Rankings",
+            "description": "Rank higher for relevant keywords and stay ahead of your competitors."
+          },
+          {
+            "icon": "Users",
+            "title": "Targeted Organic Traffic",
+            "description": "Attract the right audience that is genuinely interested in your business."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Better Conversion Rates",
+            "description": "Turn website visitors into loyal customers."
+          },
+          {
+            "icon": "Clock",
+            "title": "Sustainable Growth",
+            "description": "Build a strong online presence for long-term success."
+          }
+        ]
+      },
+      "process": {
+        "subtitle": "OUR PROCESS",
+        "headline": {
+          "part1": "Our SEO",
+          "highlight": "Process"
+        },
+        "steps": [
+          {
+            "id": "01",
+            "icon": "Search",
+            "title": "Website Audit",
+            "description": "In-depth analysis to identify opportunities and fix issues."
+          },
+          {
+            "id": "02",
+            "icon": "GitMerge",
+            "title": "Strategy Planning",
+            "description": "Customized SEO strategy based on your business goals."
+          },
+          {
+            "id": "03",
+            "icon": "Settings",
+            "title": "Implementation",
+            "description": "On-page, off-page, and technical SEO optimization."
+          },
+          {
+            "id": "04",
+            "icon": "BarChart",
+            "title": "Monitoring & Reporting",
+            "description": "Track performance and provide regular reports."
+          }
+        ]
+      }
+    },
+    "smm": {
+      "title": "Social Media Marketing",
+      "overview": {
+        "subtitle": "OVERVIEW",
+        "headline": {
+          "part1": "What is",
+          "highlight": "Social Media Marketing"
+        },
+        "paragraphs": [
+          "Search Engine Optimization (SEO) is the process of optimizing your website to rank higher on search engines like Google. It helps your business get more visibility, attract organic traffic, and generate quality leads without paid ads.",
+          "At RankPilot, we use proven, ethical, and data-driven SEO strategies to help your website rank higher, reach the right audience, and achieve long-term growth.",
+          "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
+        ],
+        "image": {
+          "src": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&auto=format&fit=crop&q=80",
+          "alt": "SEO Magnifying Glass over charts"
+        },
+        "stats": [
+          {
+            "icon": "BarChart",
+            "text": "Higher Search Rankings"
+          },
+          {
+            "icon": "Users",
+            "text": "More Organic Traffic"
+          },
+          {
+            "icon": "Target",
+            "text": "Quality Leads"
+          },
+          {
+            "icon": "Star",
+            "text": "Long-Term Growth"
+          }
+        ]
+      },
+      "benefits": {
+        "subtitle": "KEY BENEFITS",
+        "headline": {
+          "part1": "Why Choose Our",
+          "highlight": "Social Media Marketing"
+        },
+        "items": [
+          {
+            "icon": "Trophy",
+            "title": "Improved Search Rankings",
+            "description": "Rank higher for relevant keywords and stay ahead of your competitors."
+          },
+          {
+            "icon": "Users",
+            "title": "Targeted Organic Traffic",
+            "description": "Attract the right audience that is genuinely interested in your business."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Better Conversion Rates",
+            "description": "Turn website visitors into loyal customers."
+          },
+          {
+            "icon": "Clock",
+            "title": "Sustainable Growth",
+            "description": "Build a strong online presence for long-term success."
+          }
+        ]
+      },
+      "process": {
+        "subtitle": "OUR PROCESS",
+        "headline": {
+          "part1": "Our Social Media Marketing",
+          "highlight": "Process"
+        },
+        "steps": [
+          {
+            "id": "01",
+            "icon": "Search",
+            "title": "Website Audit",
+            "description": "In-depth analysis to identify opportunities and fix issues."
+          },
+          {
+            "id": "02",
+            "icon": "GitMerge",
+            "title": "Strategy Planning",
+            "description": "Customized SEO strategy based on your business goals."
+          },
+          {
+            "id": "03",
+            "icon": "Settings",
+            "title": "Implementation",
+            "description": "On-page, off-page, and technical SEO optimization."
+          },
+          {
+            "id": "04",
+            "icon": "BarChart",
+            "title": "Monitoring & Reporting",
+            "description": "Track performance and provide regular reports."
+          }
+        ]
+      }
+    },
+    "ppc": {
+      "title": "Google Ads",
+      "overview": {
+        "subtitle": "OVERVIEW",
+        "headline": {
+          "part1": "What is",
+          "highlight": "Google Ads"
+        },
+        "paragraphs": [
+          "Search Engine Optimization (SEO) is the process of optimizing your website to rank higher on search engines like Google. It helps your business get more visibility, attract organic traffic, and generate quality leads without paid ads.",
+          "At RankPilot, we use proven, ethical, and data-driven SEO strategies to help your website rank higher, reach the right audience, and achieve long-term growth.",
+          "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
+        ],
+        "image": {
+          "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80",
+          "alt": "SEO Magnifying Glass over charts"
+        },
+        "stats": [
+          {
+            "icon": "BarChart",
+            "text": "Higher Search Rankings"
+          },
+          {
+            "icon": "Users",
+            "text": "More Organic Traffic"
+          },
+          {
+            "icon": "Target",
+            "text": "Quality Leads"
+          },
+          {
+            "icon": "Star",
+            "text": "Long-Term Growth"
+          }
+        ]
+      },
+      "benefits": {
+        "subtitle": "KEY BENEFITS",
+        "headline": {
+          "part1": "Why Choose Our",
+          "highlight": "Google Ads"
+        },
+        "items": [
+          {
+            "icon": "Trophy",
+            "title": "Improved Search Rankings",
+            "description": "Rank higher for relevant keywords and stay ahead of your competitors."
+          },
+          {
+            "icon": "Users",
+            "title": "Targeted Organic Traffic",
+            "description": "Attract the right audience that is genuinely interested in your business."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Better Conversion Rates",
+            "description": "Turn website visitors into loyal customers."
+          },
+          {
+            "icon": "Clock",
+            "title": "Sustainable Growth",
+            "description": "Build a strong online presence for long-term success."
+          }
+        ]
+      },
+      "process": {
+        "subtitle": "OUR PROCESS",
+        "headline": {
+          "part1": "Our Google Ads",
+          "highlight": "Process"
+        },
+        "steps": [
+          {
+            "id": "01",
+            "icon": "Search",
+            "title": "Website Audit",
+            "description": "In-depth analysis to identify opportunities and fix issues."
+          },
+          {
+            "id": "02",
+            "icon": "GitMerge",
+            "title": "Strategy Planning",
+            "description": "Customized SEO strategy based on your business goals."
+          },
+          {
+            "id": "03",
+            "icon": "Settings",
+            "title": "Implementation",
+            "description": "On-page, off-page, and technical SEO optimization."
+          },
+          {
+            "id": "04",
+            "icon": "BarChart",
+            "title": "Monitoring & Reporting",
+            "description": "Track performance and provide regular reports."
+          }
+        ]
+      }
+    },
+    "content-marketing": {
+      "title": "Content Marketing",
+      "overview": {
+        "subtitle": "OVERVIEW",
+        "headline": {
+          "part1": "What is",
+          "highlight": "Content Marketing"
+        },
+        "paragraphs": [
+          "Search Engine Optimization (SEO) is the process of optimizing your website to rank higher on search engines like Google. It helps your business get more visibility, attract organic traffic, and generate quality leads without paid ads.",
+          "At RankPilot, we use proven, ethical, and data-driven SEO strategies to help your website rank higher, reach the right audience, and achieve long-term growth.",
+          "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
+        ],
+        "image": {
+          "src": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&auto=format&fit=crop&q=80",
+          "alt": "SEO Magnifying Glass over charts"
+        },
+        "stats": [
+          {
+            "icon": "BarChart",
+            "text": "Higher Search Rankings"
+          },
+          {
+            "icon": "Users",
+            "text": "More Organic Traffic"
+          },
+          {
+            "icon": "Target",
+            "text": "Quality Leads"
+          },
+          {
+            "icon": "Star",
+            "text": "Long-Term Growth"
+          }
+        ]
+      },
+      "benefits": {
+        "subtitle": "KEY BENEFITS",
+        "headline": {
+          "part1": "Why Choose Our",
+          "highlight": "Content Marketing"
+        },
+        "items": [
+          {
+            "icon": "Trophy",
+            "title": "Improved Search Rankings",
+            "description": "Rank higher for relevant keywords and stay ahead of your competitors."
+          },
+          {
+            "icon": "Users",
+            "title": "Targeted Organic Traffic",
+            "description": "Attract the right audience that is genuinely interested in your business."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Better Conversion Rates",
+            "description": "Turn website visitors into loyal customers."
+          },
+          {
+            "icon": "Clock",
+            "title": "Sustainable Growth",
+            "description": "Build a strong online presence for long-term success."
+          }
+        ]
+      },
+      "process": {
+        "subtitle": "OUR PROCESS",
+        "headline": {
+          "part1": "Our Content Marketing",
+          "highlight": "Process"
+        },
+        "steps": [
+          {
+            "id": "01",
+            "icon": "Search",
+            "title": "Website Audit",
+            "description": "In-depth analysis to identify opportunities and fix issues."
+          },
+          {
+            "id": "02",
+            "icon": "GitMerge",
+            "title": "Strategy Planning",
+            "description": "Customized SEO strategy based on your business goals."
+          },
+          {
+            "id": "03",
+            "icon": "Settings",
+            "title": "Implementation",
+            "description": "On-page, off-page, and technical SEO optimization."
+          },
+          {
+            "id": "04",
+            "icon": "BarChart",
+            "title": "Monitoring & Reporting",
+            "description": "Track performance and provide regular reports."
+          }
+        ]
+      }
+    },
+    "web-dev": {
+      "title": "Website Development",
+      "overview": {
+        "subtitle": "OVERVIEW",
+        "headline": {
+          "part1": "What is",
+          "highlight": "Website Development"
+        },
+        "paragraphs": [
+          "Search Engine Optimization (SEO) is the process of optimizing your website to rank higher on search engines like Google. It helps your business get more visibility, attract organic traffic, and generate quality leads without paid ads.",
+          "At RankPilot, we use proven, ethical, and data-driven SEO strategies to help your website rank higher, reach the right audience, and achieve long-term growth.",
+          "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
+        ],
+        "image": {
+          "src": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&auto=format&fit=crop&q=80",
+          "alt": "SEO Magnifying Glass over charts"
+        },
+        "stats": [
+          {
+            "icon": "BarChart",
+            "text": "Higher Search Rankings"
+          },
+          {
+            "icon": "Users",
+            "text": "More Organic Traffic"
+          },
+          {
+            "icon": "Target",
+            "text": "Quality Leads"
+          },
+          {
+            "icon": "Star",
+            "text": "Long-Term Growth"
+          }
+        ]
+      },
+      "benefits": {
+        "subtitle": "KEY BENEFITS",
+        "headline": {
+          "part1": "Why Choose Our",
+          "highlight": "Website Development"
+        },
+        "items": [
+          {
+            "icon": "Trophy",
+            "title": "Improved Search Rankings",
+            "description": "Rank higher for relevant keywords and stay ahead of your competitors."
+          },
+          {
+            "icon": "Users",
+            "title": "Targeted Organic Traffic",
+            "description": "Attract the right audience that is genuinely interested in your business."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Better Conversion Rates",
+            "description": "Turn website visitors into loyal customers."
+          },
+          {
+            "icon": "Clock",
+            "title": "Sustainable Growth",
+            "description": "Build a strong online presence for long-term success."
+          }
+        ]
+      },
+      "process": {
+        "subtitle": "OUR PROCESS",
+        "headline": {
+          "part1": "Our Website Development",
+          "highlight": "Process"
+        },
+        "steps": [
+          {
+            "id": "01",
+            "icon": "Search",
+            "title": "Website Audit",
+            "description": "In-depth analysis to identify opportunities and fix issues."
+          },
+          {
+            "id": "02",
+            "icon": "GitMerge",
+            "title": "Strategy Planning",
+            "description": "Customized SEO strategy based on your business goals."
+          },
+          {
+            "id": "03",
+            "icon": "Settings",
+            "title": "Implementation",
+            "description": "On-page, off-page, and technical SEO optimization."
+          },
+          {
+            "id": "04",
+            "icon": "BarChart",
+            "title": "Monitoring & Reporting",
+            "description": "Track performance and provide regular reports."
+          }
+        ]
+      }
+    },
+    "email-marketing": {
+      "title": "Email Marketing",
+      "overview": {
+        "subtitle": "OVERVIEW",
+        "headline": {
+          "part1": "What is",
+          "highlight": "Email Marketing"
+        },
+        "paragraphs": [
+          "Search Engine Optimization (SEO) is the process of optimizing your website to rank higher on search engines like Google. It helps your business get more visibility, attract organic traffic, and generate quality leads without paid ads.",
+          "At RankPilot, we use proven, ethical, and data-driven SEO strategies to help your website rank higher, reach the right audience, and achieve long-term growth.",
+          "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
+        ],
+        "image": {
+          "src": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&auto=format&fit=crop&q=80",
+          "alt": "SEO Magnifying Glass over charts"
+        },
+        "stats": [
+          {
+            "icon": "BarChart",
+            "text": "Higher Search Rankings"
+          },
+          {
+            "icon": "Users",
+            "text": "More Organic Traffic"
+          },
+          {
+            "icon": "Target",
+            "text": "Quality Leads"
+          },
+          {
+            "icon": "Star",
+            "text": "Long-Term Growth"
+          }
+        ]
+      },
+      "benefits": {
+        "subtitle": "KEY BENEFITS",
+        "headline": {
+          "part1": "Why Choose Our",
+          "highlight": "Email Marketing"
+        },
+        "items": [
+          {
+            "icon": "Trophy",
+            "title": "Improved Search Rankings",
+            "description": "Rank higher for relevant keywords and stay ahead of your competitors."
+          },
+          {
+            "icon": "Users",
+            "title": "Targeted Organic Traffic",
+            "description": "Attract the right audience that is genuinely interested in your business."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Better Conversion Rates",
+            "description": "Turn website visitors into loyal customers."
+          },
+          {
+            "icon": "Clock",
+            "title": "Sustainable Growth",
+            "description": "Build a strong online presence for long-term success."
+          }
+        ]
+      },
+      "process": {
+        "subtitle": "OUR PROCESS",
+        "headline": {
+          "part1": "Our Email Marketing",
+          "highlight": "Process"
+        },
+        "steps": [
+          {
+            "id": "01",
+            "icon": "Search",
+            "title": "Website Audit",
+            "description": "In-depth analysis to identify opportunities and fix issues."
+          },
+          {
+            "id": "02",
+            "icon": "GitMerge",
+            "title": "Strategy Planning",
+            "description": "Customized SEO strategy based on your business goals."
+          },
+          {
+            "id": "03",
+            "icon": "Settings",
+            "title": "Implementation",
+            "description": "On-page, off-page, and technical SEO optimization."
+          },
+          {
+            "id": "04",
+            "icon": "BarChart",
+            "title": "Monitoring & Reporting",
+            "description": "Track performance and provide regular reports."
+          }
+        ]
+      }
+    },
+    "orm": {
+      "title": "Online Reputation Management",
+      "overview": {
+        "subtitle": "OVERVIEW",
+        "headline": {
+          "part1": "What is",
+          "highlight": "Online Reputation Management"
+        },
+        "paragraphs": [
+          "Search Engine Optimization (SEO) is the process of optimizing your website to rank higher on search engines like Google. It helps your business get more visibility, attract organic traffic, and generate quality leads without paid ads.",
+          "At RankPilot, we use proven, ethical, and data-driven SEO strategies to help your website rank higher, reach the right audience, and achieve long-term growth.",
+          "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
+        ],
+        "image": {
+          "src": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&auto=format&fit=crop&q=80",
+          "alt": "SEO Magnifying Glass over charts"
+        },
+        "stats": [
+          {
+            "icon": "BarChart",
+            "text": "Higher Search Rankings"
+          },
+          {
+            "icon": "Users",
+            "text": "More Organic Traffic"
+          },
+          {
+            "icon": "Target",
+            "text": "Quality Leads"
+          },
+          {
+            "icon": "Star",
+            "text": "Long-Term Growth"
+          }
+        ]
+      },
+      "benefits": {
+        "subtitle": "KEY BENEFITS",
+        "headline": {
+          "part1": "Why Choose Our",
+          "highlight": "Online Reputation Management"
+        },
+        "items": [
+          {
+            "icon": "Trophy",
+            "title": "Improved Search Rankings",
+            "description": "Rank higher for relevant keywords and stay ahead of your competitors."
+          },
+          {
+            "icon": "Users",
+            "title": "Targeted Organic Traffic",
+            "description": "Attract the right audience that is genuinely interested in your business."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Better Conversion Rates",
+            "description": "Turn website visitors into loyal customers."
+          },
+          {
+            "icon": "Clock",
+            "title": "Sustainable Growth",
+            "description": "Build a strong online presence for long-term success."
+          }
+        ]
+      },
+      "process": {
+        "subtitle": "OUR PROCESS",
+        "headline": {
+          "part1": "Our Online Reputation Management",
+          "highlight": "Process"
+        },
+        "steps": [
+          {
+            "id": "01",
+            "icon": "Search",
+            "title": "Website Audit",
+            "description": "In-depth analysis to identify opportunities and fix issues."
+          },
+          {
+            "id": "02",
+            "icon": "GitMerge",
+            "title": "Strategy Planning",
+            "description": "Customized SEO strategy based on your business goals."
+          },
+          {
+            "id": "03",
+            "icon": "Settings",
+            "title": "Implementation",
+            "description": "On-page, off-page, and technical SEO optimization."
+          },
+          {
+            "id": "04",
+            "icon": "BarChart",
+            "title": "Monitoring & Reporting",
+            "description": "Track performance and provide regular reports."
+          }
+        ]
+      }
+    },
+    "cro": {
+      "title": "Conversion Rate Optimization",
+      "overview": {
+        "subtitle": "OVERVIEW",
+        "headline": {
+          "part1": "What is",
+          "highlight": "Conversion Rate Optimization"
+        },
+        "paragraphs": [
+          "Search Engine Optimization (SEO) is the process of optimizing your website to rank higher on search engines like Google. It helps your business get more visibility, attract organic traffic, and generate quality leads without paid ads.",
+          "At RankPilot, we use proven, ethical, and data-driven SEO strategies to help your website rank higher, reach the right audience, and achieve long-term growth.",
+          "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
+        ],
+        "image": {
+          "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=80",
+          "alt": "SEO Magnifying Glass over charts"
+        },
+        "stats": [
+          {
+            "icon": "BarChart",
+            "text": "Higher Search Rankings"
+          },
+          {
+            "icon": "Users",
+            "text": "More Organic Traffic"
+          },
+          {
+            "icon": "Target",
+            "text": "Quality Leads"
+          },
+          {
+            "icon": "Star",
+            "text": "Long-Term Growth"
+          }
+        ]
+      },
+      "benefits": {
+        "subtitle": "KEY BENEFITS",
+        "headline": {
+          "part1": "Why Choose Our",
+          "highlight": "Conversion Rate Optimization"
+        },
+        "items": [
+          {
+            "icon": "Trophy",
+            "title": "Improved Search Rankings",
+            "description": "Rank higher for relevant keywords and stay ahead of your competitors."
+          },
+          {
+            "icon": "Users",
+            "title": "Targeted Organic Traffic",
+            "description": "Attract the right audience that is genuinely interested in your business."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Better Conversion Rates",
+            "description": "Turn website visitors into loyal customers."
+          },
+          {
+            "icon": "Clock",
+            "title": "Sustainable Growth",
+            "description": "Build a strong online presence for long-term success."
+          }
+        ]
+      },
+      "process": {
+        "subtitle": "OUR PROCESS",
+        "headline": {
+          "part1": "Our Conversion Rate Optimization",
+          "highlight": "Process"
+        },
+        "steps": [
+          {
+            "id": "01",
+            "icon": "Search",
+            "title": "Website Audit",
+            "description": "In-depth analysis to identify opportunities and fix issues."
+          },
+          {
+            "id": "02",
+            "icon": "GitMerge",
+            "title": "Strategy Planning",
+            "description": "Customized SEO strategy based on your business goals."
+          },
+          {
+            "id": "03",
+            "icon": "Settings",
+            "title": "Implementation",
+            "description": "On-page, off-page, and technical SEO optimization."
+          },
+          {
+            "id": "04",
+            "icon": "BarChart",
+            "title": "Monitoring & Reporting",
+            "description": "Track performance and provide regular reports."
+          }
+        ]
+      }
+    },
+    "consulting": {
+      "title": "Digital Strategy Consulting",
+      "overview": {
+        "subtitle": "OVERVIEW",
+        "headline": {
+          "part1": "What is",
+          "highlight": "Digital Strategy Consulting"
+        },
+        "paragraphs": [
+          "Search Engine Optimization (SEO) is the process of optimizing your website to rank higher on search engines like Google. It helps your business get more visibility, attract organic traffic, and generate quality leads without paid ads.",
+          "At RankPilot, we use proven, ethical, and data-driven SEO strategies to help your website rank higher, reach the right audience, and achieve long-term growth.",
+          "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
+        ],
+        "image": {
+          "src": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&auto=format&fit=crop&q=80",
+          "alt": "SEO Magnifying Glass over charts"
+        },
+        "stats": [
+          {
+            "icon": "BarChart",
+            "text": "Higher Search Rankings"
+          },
+          {
+            "icon": "Users",
+            "text": "More Organic Traffic"
+          },
+          {
+            "icon": "Target",
+            "text": "Quality Leads"
+          },
+          {
+            "icon": "Star",
+            "text": "Long-Term Growth"
+          }
+        ]
+      },
+      "benefits": {
+        "subtitle": "KEY BENEFITS",
+        "headline": {
+          "part1": "Why Choose Our",
+          "highlight": "Digital Strategy Consulting"
+        },
+        "items": [
+          {
+            "icon": "Trophy",
+            "title": "Improved Search Rankings",
+            "description": "Rank higher for relevant keywords and stay ahead of your competitors."
+          },
+          {
+            "icon": "Users",
+            "title": "Targeted Organic Traffic",
+            "description": "Attract the right audience that is genuinely interested in your business."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Better Conversion Rates",
+            "description": "Turn website visitors into loyal customers."
+          },
+          {
+            "icon": "Clock",
+            "title": "Sustainable Growth",
+            "description": "Build a strong online presence for long-term success."
+          }
+        ]
+      },
+      "process": {
+        "subtitle": "OUR PROCESS",
+        "headline": {
+          "part1": "Our Digital Strategy Consulting",
+          "highlight": "Process"
+        },
+        "steps": [
+          {
+            "id": "01",
+            "icon": "Search",
+            "title": "Website Audit",
+            "description": "In-depth analysis to identify opportunities and fix issues."
+          },
+          {
+            "id": "02",
+            "icon": "GitMerge",
+            "title": "Strategy Planning",
+            "description": "Customized SEO strategy based on your business goals."
+          },
+          {
+            "id": "03",
+            "icon": "Settings",
+            "title": "Implementation",
+            "description": "On-page, off-page, and technical SEO optimization."
+          },
+          {
+            "id": "04",
+            "icon": "BarChart",
+            "title": "Monitoring & Reporting",
+            "description": "Track performance and provide regular reports."
+          }
+        ]
+      }
+    }
+  },
+  "pricingPage": {
+    "subtitle": "PRICING PLANS",
+    "headline": {
+      "part1": "Flexible Plans for",
+      "highlight": "Every Business"
+    },
+    "description": "Choose the right plan and start growing your brand with data-driven digital marketing strategies.",
+    "plans": [
+      {
+        "id": "starter",
+        "icon": "Rocket",
+        "name": "Starter",
+        "description": "Perfect for small businesses getting started.",
+        "price": "₹9,999",
+        "period": "/ month",
+        "features": [
+          "Website Audit & Strategy",
+          "Keyword Research",
+          "On-Page SEO (up to 10 pages)",
+          "Monthly Performance Report",
+          "Email Support"
+        ],
+        "cta": "Get Started",
+        "popular": false
+      },
+      {
+        "id": "growth",
+        "icon": "TrendingUp",
+        "name": "Growth",
+        "description": "Ideal for growing businesses that want faster results.",
+        "price": "₹19,999",
+        "period": "/ month",
+        "features": [
+          "Everything in Starter",
+          "Advanced Keyword Research",
+          "Content Marketing (4 blogs/month)",
+          "Link Building (Basic)",
+          "Social Media Management (3 platforms)",
+          "Monthly Strategy Call"
+        ],
+        "cta": "Get Started",
+        "popular": false
+      },
+      {
+        "id": "professional",
+        "icon": "Layers",
+        "name": "Professional",
+        "description": "Best for established businesses looking for higher growth.",
+        "price": "₹34,999",
+        "period": "/ month",
+        "features": [
+          "Everything in Growth",
+          "Competitor Analysis",
+          "Content Marketing (8 blogs/month)",
+          "Advanced Link Building",
+          "Social Media Management (5 platforms)",
+          "Paid Ad Management (Google & Meta)",
+          "Monthly Strategy Call",
+          "Dedicated Account Manager"
+        ],
+        "cta": "Get Started",
+        "popular": true
+      },
+      {
+        "id": "enterprise",
+        "icon": "Building",
+        "name": "Enterprise",
+        "description": "Customized solutions for large businesses.",
+        "price": "Custom Pricing",
+        "period": "",
+        "features": [
+          "Everything in Professional",
+          "Tailored Digital Strategy",
+          "High-Volume Content Production",
+          "Advanced SEO & Paid Campaigns",
+          "Reputation & Brand Management",
+          "Dedicated Team Support",
+          "Custom Reporting Dashboard"
+        ],
+        "cta": "Let's Talk",
+        "popular": false
+      }
+    ],
+    "features": [
+      {
+        "icon": "Headphones",
+        "title": "Expert Support",
+        "description": "Always here to help"
+      },
+      {
+        "icon": "Settings",
+        "title": "Customized Strategy",
+        "description": "Tailored to your goals"
+      },
+      {
+        "icon": "BarChart2",
+        "title": "Transparent Reporting",
+        "description": "Track your growth"
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "No Long-Term Lock-in",
+        "description": "Flexible and risk-free"
+      }
+    ]
+  },
+  "testimonialsPage": {
+    "subtitle": "Testimonials",
+    "headline": {
+      "part1": "What Our",
+      "highlight": "Clients Say"
+    },
+    "description": "Real stories. Real results. Here's what our clients have to say about working with us.",
+    "items": [
+      {
+        "id": "1",
+        "quote": "Working with this team has been a game-changer for our business. Their strategic approach and dedication helped us achieve results beyond our expectations. Highly professional and easy to work with!",
+        "name": "Sarah Mitchell",
+        "designation": "CEO, BrightWave Solutions",
+        "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&q=80",
+        "featured": false
+      },
+      {
+        "id": "2",
+        "quote": "Their expertise and data-driven strategies significantly improved our online presence. The team understood our goals perfectly and delivered exceptional results. We couldn't be happier with the partnership!",
+        "name": "James Carter",
+        "designation": "Founder, NextGen Labs",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&q=80",
+        "featured": true
+      },
+      {
+        "id": "3",
+        "quote": "From the initial consultation to ongoing support, everything has been seamless. Their innovative ideas and consistent communication made the entire process smooth and effective. I highly recommend their services!",
+        "name": "Emily Rodriguez",
+        "designation": "Marketing Head, Sphere Media",
+        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&q=80",
+        "featured": false
+      }
+    ]
+  },
+  "projectsPage": {
+    "subtitle": "OUR PROJECTS",
+    "headline": {
+      "part1": "Ideas Into",
+      "highlight": "Successful Projects"
+    },
+    "description": "Explore a selection of our recent projects and see how we've helped businesses achieve their goals with strategic digital solutions.",
+    "items": [
+      {
+        "id": "1",
+        "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&auto=format&fit=crop&q=80",
+        "category": "Home Decor",
+        "title": "Modern Furniture Brand Goes Digital",
+        "description": "Helped a home decor brand build a strong online presence through SEO and performance marketing, resulting in higher visibility and increased sales."
+      },
+      {
+        "id": "2",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=80",
+        "category": "E-Commerce",
+        "title": "Scaling an Online Fashion Store",
+        "description": "Developed and executed a data-driven strategy to increase website traffic, generate quality leads, and boost online revenue for a fashion brand."
+      },
+      {
+        "id": "3",
+        "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&auto=format&fit=crop&q=80",
+        "category": "Healthcare",
+        "title": "Increasing Patient Appointments",
+        "description": "Implemented local SEO and targeted ad campaigns to improve search visibility and help the clinic attract more patients."
+      },
+      {
+        "id": "4",
+        "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&auto=format&fit=crop&q=80",
+        "category": "Real Estate",
+        "title": "Generating Quality Leads for a Developer",
+        "description": "Created a complete digital marketing strategy to drive high-intent leads and increase site visits for a real estate developer."
+      },
+      {
+        "id": "5",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80",
+        "category": "SaaS",
+        "title": "Lead Generation for a SaaS Platform",
+        "description": "Ran multi-channel campaigns and optimized landing pages to generate high-quality leads and increase free trial sign-ups."
+      },
+      {
+        "id": "6",
+        "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+        "category": "Food & Beverage",
+        "title": "Boosting Brand Visibility for a Restaurant",
+        "description": "Executed a local SEO and social media strategy to increase brand awareness and drive more customers to their outlets."
+      }
+    ]
+  },
+  "contactPage": {
+    "form": {
+      "title": "Send Us a Message",
+      "description": "Fill out the form below and our team will get back to you shortly.",
+      "fields": [
+        {
+          "name": "fullName",
+          "label": "Full Name *",
+          "type": "text",
+          "icon": "User"
+        },
+        {
+          "name": "email",
+          "label": "Email Address *",
+          "type": "email",
+          "icon": "Mail"
+        },
+        {
+          "name": "phone",
+          "label": "Phone Number",
+          "type": "tel",
+          "icon": "Phone"
+        },
+        {
+          "name": "company",
+          "label": "Company Name",
+          "type": "text",
+          "icon": "Building2"
+        }
+      ],
+      "dropdown": {
+        "label": "How can we help you?",
+        "options": [
+          "SEO Services",
+          "Google Ads (PPC)",
+          "Social Media Marketing",
+          "Website Development",
+          "Other"
+        ]
+      },
+      "submitText": "Send Message",
+      "submitNote": "We typically respond within 24 hours."
+    },
+    "info": {
+      "subtitle": "GET IN TOUCH",
+      "headline": {
+        "part1": "Let's Grow",
+        "highlight": "Together"
+      },
+      "description": "Have a project in mind or want to learn more about our services? We'd love to hear from you. Our team is here to answer your questions and help you find the right solution for your business.",
+      "items": [
+        {
+          "icon": "PhoneCall",
+          "title": "Call Us",
+          "details": [
+            "+91 98765 43210",
+            "Mon - Sat, 9:00 AM - 6:00 PM"
+          ]
+        },
+        {
+          "icon": "Mail",
+          "title": "Email Us",
+          "details": [
+            "hello@rankpilot.com",
+            "We reply within 24 hours"
+          ]
+        },
+        {
+          "icon": "MapPin",
+          "title": "Visit Our Office",
+          "details": [
+            "123 Business Park, Sector 62",
+            "Noida, Uttar Pradesh 201301, India"
+          ]
+        }
+      ],
+      "socials": [
+        {
+          "icon": "Linkedin",
+          "url": "#",
+          "color": "bg-[#0077b5]"
+        },
+        {
+          "icon": "Twitter",
+          "url": "#",
+          "color": "bg-[#14171a]"
+        },
+        {
+          "icon": "Facebook",
+          "url": "#",
+          "color": "bg-[#1877f2]"
+        },
+        {
+          "icon": "Instagram",
+          "url": "#",
+          "color": "bg-[#e4405f]"
+        },
+        {
+          "icon": "Youtube",
+          "url": "#",
+          "color": "bg-[#ff0000]"
+        }
+      ]
+    },
+    "map": {
+      "image": "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1600&auto=format&fit=crop&q=80",
+      "cardTitle": "Find Us Here",
+      "address": "123 Business Park, Sector 62,\nNoida, Uttar Pradesh 201301, India",
+      "cta": "Get Directions"
+    },
+    "office": {
+      "subtitle": "OUR OFFICE",
+      "title": "Visit Our Office",
+      "description": "We're always happy to welcome clients, partners, and collaborators to our office. Feel free to drop by and say hello!",
+      "cards": [
+        {
+          "icon": "Building",
+          "title": "Head Office",
+          "details": [
+            "123 Business Park,",
+            "Sector 62, Noida,",
+            "Uttar Pradesh 201301, India"
+          ]
+        },
+        {
+          "icon": "Clock",
+          "title": "Working Hours",
+          "details": [
+            "Mon - Sat",
+            "9:00 AM - 6:00 PM",
+            "Sunday: Closed"
+          ]
+        },
+        {
+          "icon": "Navigation",
+          "title": "Get Directions",
+          "details": [
+            "Click below to open our",
+            "location in Google Maps."
+          ],
+          "link": "Open in Maps"
+        }
+      ]
+    }
+  },
+  "faqPage": {
+    "subtitle": "FAQS",
+    "headline": {
+      "part1": "Frequently Asked",
+      "highlight": "Questions"
+    },
+    "description": "Find answers to common questions about our services, process, pricing, and more.",
+    "faqs": [
+      {
+        "id": "01",
+        "question": "What digital marketing services do you offer?",
+        "answer": "We offer a complete range of digital marketing services including SEO, social media marketing, content marketing, paid advertising (Google & Meta Ads), email marketing, website optimization, and analytics & reporting — all designed to help your business grow online."
+      },
+      {
+        "id": "02",
+        "question": "How long does it take to see results?",
+        "answer": "SEO and organic growth strategies typically take 3-6 months to show significant results. Paid advertising campaigns (PPC) can generate traffic and leads almost immediately after launch."
+      },
+      {
+        "id": "03",
+        "question": "Do you work with small businesses?",
+        "answer": "Yes, absolutely! We have flexible plans tailored to fit the budgets and goals of small businesses, startups, and established enterprises alike."
+      },
+      {
+        "id": "04",
+        "question": "Can you guarantee #1 rankings on Google?",
+        "answer": "No reputable agency can guarantee a #1 ranking due to Google's ever-changing algorithms. However, we guarantee to apply industry best practices that significantly improve your search visibility and rankings."
+      },
+      {
+        "id": "05",
+        "question": "What is your pricing structure?",
+        "answer": "Our pricing depends on the services required and the scope of the project. We offer pre-packaged monthly plans (Starter, Growth, Professional) as well as custom enterprise solutions."
+      }
+    ],
+    "sidebar": {
+      "subtitle": "STILL HAVE QUESTIONS?",
+      "title": "Let's Talk",
+      "description": "Our team is here to help you with any questions about our services, pricing, or strategy.",
+      "cta": "Contact Us",
+      "image": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=800&auto=format&fit=crop&q=80"
+    }
+  },
+  "getQuotePage": {
+    "subtitle": "GET A QUOTE",
+    "headline": {
+      "part1": "Tell Us Your Requirements",
+      "part2": "Get a",
+      "highlight": "Custom Quote"
+    },
+    "description": "Share a few details about your project and our team will get back to you with a tailored quote that fits your goals.",
+    "features": [
+      {
+        "icon": "FileText",
+        "title": "Quick Response",
+        "description": "We typically respond within 24 hours."
+      },
+      {
+        "icon": "Settings",
+        "title": "Customized Solutions",
+        "description": "Quotes based on your exact needs."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "No Obligation",
+        "description": "Get expert advice, free of cost."
+      }
+    ],
+    "image": "/images/Get-a-Quote.png",
+    "form": {
+      "title": "Request a Quote",
+      "step": "STEP 1 OF 2",
+      "fields": [
+        {
+          "name": "fullName",
+          "label": "Full Name *",
+          "type": "text",
+          "icon": "User"
+        },
+        {
+          "name": "email",
+          "label": "Email Address *",
+          "type": "email",
+          "icon": "Mail"
+        },
+        {
+          "name": "phone",
+          "label": "Phone Number *",
+          "type": "tel",
+          "icon": "Phone"
+        },
+        {
+          "name": "company",
+          "label": "Company Name",
+          "type": "text",
+          "icon": "Building2"
+        }
+      ],
+      "dropdown": {
+        "label": "What service are you interested in? *",
+        "options": [
+          "SEO Services",
+          "Google Ads (PPC)",
+          "Social Media Marketing",
+          "Website Development",
+          "Other"
+        ]
+      },
+      "submitText": "Get My Quote",
+      "secureNote": "Your information is secure and will never be shared."
+    }
+  },
+  "termsPage": {
+    "sections": [
+      {
+        "title": "Use of Our Website",
+        "content": "By accessing and using this website, you agree to comply with these terms and conditions. The content provided on this website is for general information purposes only and may be updated from time to time without prior notice."
+      },
+      {
+        "title": "Services",
+        "content": "Our digital marketing services are provided based on the information and requirements shared by you. We strive to deliver the best possible results; however, specific outcomes cannot be guaranteed, as results may vary based on several factors including industry, competition, and market conditions."
+      },
+      {
+        "title": "Intellectual Property",
+        "content": "All content on this website, including text, images, graphics, and brand elements, is the property of RankPilot or its respective owners. You may not copy, reproduce, distribute, or use any content without prior written permission."
+      },
+      {
+        "title": "User Responsibilities",
+        "content": "You agree to provide accurate and complete information when using our website or services. You are responsible for maintaining the confidentiality of any account details and for all activities that occur under your account."
+      },
+      {
+        "title": "Third-Party Links",
+        "content": "Our website may contain links to third-party websites for your convenience. We are not responsible for the content, policies, or practices of any external websites."
+      },
+      {
+        "title": "Limitation of Liability",
+        "content": "RankPilot shall not be held liable for any direct, indirect, incidental, or consequential damages arising from the use of our website or services. We do not guarantee uninterrupted or error-free access to our website."
+      },
+      {
+        "title": "Changes to Terms",
+        "content": "We reserve the right to update or modify these terms and conditions at any time. Continued use of the website after changes are posted constitutes your acceptance of the revised terms."
+      },
+      {
+        "title": "Contact Us",
+        "content": "If you have any questions about these terms and conditions, feel free to get in touch with our team."
+      }
+    ]
+  },
+  "privacyPolicyPage": {
+    "sections": [
+      {
+        "title": "Use of Our Website",
+        "content": "By accessing and using this website, you agree to comply with these terms and conditions. The content provided on this website is for general information purposes only and may be updated from time to time without prior notice."
+      },
+      {
+        "title": "Services",
+        "content": "Our digital marketing services are provided based on the information and requirements shared by you. We strive to deliver the best possible results; however, specific outcomes cannot be guaranteed, as results may vary based on several factors including industry, competition, and market conditions."
+      },
+      {
+        "title": "Intellectual Property",
+        "content": "All content on this website, including text, images, graphics, and brand elements, is the property of RankPilot or its respective owners. You may not copy, reproduce, distribute, or use any content without prior written permission."
+      },
+      {
+        "title": "User Responsibilities",
+        "content": "You agree to provide accurate and complete information when using our website or services. You are responsible for maintaining the confidentiality of any account details and for all activities that occur under your account."
+      },
+      {
+        "title": "Third-Party Links",
+        "content": "Our website may contain links to third-party websites for your convenience. We are not responsible for the content, policies, or practices of any external websites."
+      },
+      {
+        "title": "Limitation of Liability",
+        "content": "RankPilot shall not be held liable for any direct, indirect, incidental, or consequential damages arising from the use of our website or services. We do not guarantee uninterrupted or error-free access to our website."
+      },
+      {
+        "title": "Changes to Terms",
+        "content": "We reserve the right to update or modify these terms and conditions at any time. Continued use of the website after changes are posted constitutes your acceptance of the revised terms."
+      },
+      {
+        "title": "Contact Us",
+        "content": "If you have any questions about these terms and conditions, feel free to get in touch with our team."
+      }
+    ]
+  },
+  "cookiePolicyPage": {
+    "sections": [
+      {
+        "title": "Use of Our Website",
+        "content": "By accessing and using this website, you agree to comply with these terms and conditions. The content provided on this website is for general information purposes only and may be updated from time to time without prior notice."
+      },
+      {
+        "title": "Services",
+        "content": "Our digital marketing services are provided based on the information and requirements shared by you. We strive to deliver the best possible results; however, specific outcomes cannot be guaranteed, as results may vary based on several factors including industry, competition, and market conditions."
+      },
+      {
+        "title": "Intellectual Property",
+        "content": "All content on this website, including text, images, graphics, and brand elements, is the property of RankPilot or its respective owners. You may not copy, reproduce, distribute, or use any content without prior written permission."
+      },
+      {
+        "title": "User Responsibilities",
+        "content": "You agree to provide accurate and complete information when using our website or services. You are responsible for maintaining the confidentiality of any account details and for all activities that occur under your account."
+      },
+      {
+        "title": "Third-Party Links",
+        "content": "Our website may contain links to third-party websites for your convenience. We are not responsible for the content, policies, or practices of any external websites."
+      },
+      {
+        "title": "Limitation of Liability",
+        "content": "RankPilot shall not be held liable for any direct, indirect, incidental, or consequential damages arising from the use of our website or services. We do not guarantee uninterrupted or error-free access to our website."
+      },
+      {
+        "title": "Changes to Terms",
+        "content": "We reserve the right to update or modify these terms and conditions at any time. Continued use of the website after changes are posted constitutes your acceptance of the revised terms."
+      },
+      {
+        "title": "Contact Us",
+        "content": "If you have any questions about these terms and conditions, feel free to get in touch with our team."
+      }
+    ]
+  },
+  "disclaimerPage": {
+    "sections": [
+      {
+        "title": "Use of Our Website",
+        "content": "By accessing and using this website, you agree to comply with these terms and conditions. The content provided on this website is for general information purposes only and may be updated from time to time without prior notice."
+      },
+      {
+        "title": "Services",
+        "content": "Our digital marketing services are provided based on the information and requirements shared by you. We strive to deliver the best possible results; however, specific outcomes cannot be guaranteed, as results may vary based on several factors including industry, competition, and market conditions."
+      },
+      {
+        "title": "Intellectual Property",
+        "content": "All content on this website, including text, images, graphics, and brand elements, is the property of RankPilot or its respective owners. You may not copy, reproduce, distribute, or use any content without prior written permission."
+      },
+      {
+        "title": "User Responsibilities",
+        "content": "You agree to provide accurate and complete information when using our website or services. You are responsible for maintaining the confidentiality of any account details and for all activities that occur under your account."
+      },
+      {
+        "title": "Third-Party Links",
+        "content": "Our website may contain links to third-party websites for your convenience. We are not responsible for the content, policies, or practices of any external websites."
+      },
+      {
+        "title": "Limitation of Liability",
+        "content": "RankPilot shall not be held liable for any direct, indirect, incidental, or consequential damages arising from the use of our website or services. We do not guarantee uninterrupted or error-free access to our website."
+      },
+      {
+        "title": "Changes to Terms",
+        "content": "We reserve the right to update or modify these terms and conditions at any time. Continued use of the website after changes are posted constitutes your acceptance of the revised terms."
+      },
+      {
+        "title": "Contact Us",
+        "content": "If you have any questions about these terms and conditions, feel free to get in touch with our team."
+      }
+    ]
+  },
+  "sitemapPage": {
+    "categories": [
+      {
+        "title": "Main Pages",
+        "links": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "About Us",
+            "url": "/about"
+          },
+          {
+            "label": "Why Choose Us",
+            "url": "/why-Choose-us"
+          },
+          {
+            "label": "Mission & Vision",
+            "url": "/vision-mission"
+          }
+        ]
+      },
+      {
+        "title": "Services",
+        "links": [
+          {
+            "label": "Services",
+            "url": "/services"
+          },
+          {
+            "label": "Service Details",
+            "url": "/services/seo"
+          },
+          {
+            "label": "Industries We Serve",
+            "url": "#"
+          },
+          {
+            "label": "Industry Detail",
+            "url": "#"
+          }
+        ]
+      },
+      {
+        "title": "Projects & Case Studies",
+        "links": [
+          {
+            "label": "Project",
+            "url": "/projects"
+          },
+          {
+            "label": "Case Studies",
+            "url": "#"
+          },
+          {
+            "label": "Case Study Details",
+            "url": "#"
+          }
+        ]
+      },
+      {
+        "title": "Our People",
+        "links": [
+          {
+            "label": "Our Team",
+            "url": "#"
+          },
+          {
+            "label": "Team Detail",
+            "url": "#"
+          },
+          {
+            "label": "Testimonials",
+            "url": "/testimonials"
+          },
+          {
+            "label": "Clients",
+            "url": "#"
+          }
+        ]
+      },
+      {
+        "title": "Resources",
+        "links": [
+          {
+            "label": "Blog",
+            "url": "#"
+          },
+          {
+            "label": "Blog Detail",
+            "url": "#"
+          },
+          {
+            "label": "FAQ",
+            "url": "/faq"
+          }
+        ]
+      },
+      {
+        "title": "Get in Touch",
+        "links": [
+          {
+            "label": "Contact Us",
+            "url": "/contact"
+          },
+          {
+            "label": "Get a Quote",
+            "url": "/quote"
+          },
+          {
+            "label": "Pricing",
+            "url": "/pricing"
+          }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          {
+            "label": "Privacy Policy",
+            "url": "/privacy-policy"
+          },
+          {
+            "label": "Cookie Policy",
+            "url": "/cookie-policy"
+          },
+          {
+            "label": "Disclaimer",
+            "url": "/disclaimer"
+          },
+          {
+            "label": "Terms & Conditions",
+            "url": "/terms"
+          }
+        ]
+      },
+      {
+        "title": "Other",
+        "links": [
+          {
+            "label": "Sitemap",
+            "url": "/sitemap"
+          },
+          {
+            "label": "404 Page",
+            "url": "/not-found-demo"
+          }
+        ]
+      }
+    ]
+  }
+}

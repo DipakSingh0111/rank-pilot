@@ -1,0 +1,88 @@
+"use client";
+
+import React from "react";
+import Image from "next/image";
+import { motion } from "framer-motion";
+import data from "../../data/data.json";
+
+export default function ProjectsGrid() {
+  const { projectsPage } = data as any;
+
+  return (
+    <section className="relative w-full bg-white py-10 md:py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+      <div className="max-w-[1400px] mx-auto">
+        
+        {/* Header Content */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
+          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16"
+        >
+          {/* Pill label */}
+          <div className="flex items-center gap-3 mb-4">
+            <div className="w-10 h-[2px] bg-[#0066ff]" />
+            <span className="text-[#0066ff] font-bold text-[13px] tracking-widest uppercase">
+              {projectsPage.subtitle}
+            </span>
+            <div className="w-10 h-[2px] bg-[#0066ff]" />
+          </div>
+
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-[#0a192f] leading-[1.2] tracking-tight mb-6">
+            {projectsPage.headline.part1}{" "}
+            <span className="text-[#0066ff]">{projectsPage.headline.highlight}</span>
+          </h2>
+
+          <p className="text-slate-500 text-[15px] md:text-[16px] leading-[1.7] font-medium">
+            {projectsPage.description}
+          </p>
+        </motion.div>
+
+        {/* Grid Container */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {projectsPage.items.map((project: any, index: number) => {
+            return (
+              <motion.div
+                key={project.id}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.5, ease: "easeOut", delay: index * 0.1 }}
+                className="bg-white rounded-2xl border border-slate-100 shadow-[0_8px_30px_-15px_rgba(0,0,0,0.1)] hover:shadow-[0_20px_40px_-15px_rgba(0,102,255,0.15)] transition-all duration-300 flex flex-col group hover:-translate-y-2 overflow-hidden"
+              >
+                {/* Image Section */}
+                <div className="relative w-full aspect-[16/10] overflow-hidden">
+                  <Image
+                    src={project.image}
+                    alt={project.title}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                  />
+                </div>
+                
+                {/* Content Area */}
+                <div className="flex flex-col flex-grow p-6 lg:p-8">
+                  {/* Category Pill */}
+                  <div className="mb-4">
+                    <span className="inline-block px-3 py-1 rounded-full border border-blue-200 text-[#0052ff] bg-blue-50/50 text-[11px] font-bold tracking-wider uppercase">
+                      {project.category}
+                    </span>
+                  </div>
+                  
+                  <h3 className="text-[20px] font-extrabold text-[#0a192f] mb-3 leading-tight group-hover:text-[#0066ff] transition-colors">
+                    {project.title}
+                  </h3>
+                  
+                  <p className="text-slate-500 text-[14px] leading-[1.6] font-medium">
+                    {project.description}
+                  </p>
+                </div>
+              </motion.div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}

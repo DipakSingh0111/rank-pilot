@@ -1,0 +1,183 @@
+"use client";
+
+import React, { useState } from "react";
+import { Star, ArrowLeft, ArrowRight, Quote } from "lucide-react";
+import { motion } from "framer-motion";
+import data from "../../data/data.json";
+
+export default function Testimonials() {
+  const { testimonials } = data;
+  const list = testimonials.list;
+
+  // items array holds the indices of the testimonials to display in order: [left, center, right]
+  const [items, setItems] = useState([0, 1, 2]);
+
+  // The center item is always at index 1 of the `items` array
+  const activeIndex = items[1];
+
+  const handlePrev = () => {
+    setItems((prev) => [prev[2], prev[0], prev[1]]);
+  };
+
+  const handleNext = () => {
+    setItems((prev) => [prev[1], prev[2], prev[0]]);
+  };
+
+  const goToSlide = (idx: number) => {
+    setItems([(idx + 2) % list.length, idx, (idx + 1) % list.length]);
+  };
+
+  return (
+    <section className="relative w-full bg-[#f8fbff] pt-12 md:pt-16 pb-16 md:pb-24 px-6 md:px-12 xl:px-16 overflow-hidden">
+      <div className="max-w-[1400px] mx-auto">
+        {/* Header Section */}
+        <div className="text-center max-w-2xl mx-auto mb-16 space-y-4">
+          {/* Pill Badge */}
+          <div className="inline-block px-4 py-1.5 bg-[#e8f3ff] text-[#0066ff] rounded-full text-[13px] font-bold">
+            {testimonials.badge}
+          </div>
+
+          {/* Heading */}
+          <h2 className="text-4xl md:text-5xl lg:text-[46px] font-black text-[#0a192f] tracking-tight leading-[1.1]">
+            {testimonials.headline.part1}{" "}
+            <span className="text-[#0066ff]">
+              {testimonials.headline.highlight}
+            </span>
+          </h2>
+
+          {/* Subtitle */}
+          <p className="text-slate-500 text-[15px] leading-relaxed font-medium pt-2">
+            {testimonials.description}
+          </p>
+        </div>
+
+        {/* Testimonial Cards Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch relative z-10 px-4 md:px-8 xl:px-16">
+          {items.map((itemIndex, i) => {
+            const item = list[itemIndex];
+            const isFeatured = i === 1; // Center item
+
+            return (
+              <motion.div
+                layout
+                key={item.id}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                onClick={() => goToSlide(itemIndex)}
+                className={`cursor-pointer rounded-[20px] p-8 xl:p-10 flex flex-col justify-between transition-colors duration-500 relative ${
+                  isFeatured
+                    ? "bg-[#0a192f] shadow-[0_20px_50px_-15px_rgba(0,0,0,0.2)] z-20"
+                    : "bg-white border border-slate-100 shadow-[0_5px_15px_-5px_rgba(0,0,0,0.02)] hover:shadow-md"
+                }`}
+                style={{
+                  scale: isFeatured ? 1.03 : 1, // handled by framer-motion layout indirectly, but we can set it as static style for transitions
+                }}
+              >
+                {/* Top Section: Stars & Quote */}
+                <div>
+                  {/* Star Rating */}
+                  <div className="flex items-center gap-1.5 mb-6">
+                    {[...Array(item.stars)].map((_, idx) => (
+                      <Star
+                        key={idx}
+                        className="w-5 h-5 fill-[#fbbf24] text-[#fbbf24]"
+                      />
+                    ))}
+                  </div>
+
+                  {/* Quote Text */}
+                  <p
+                    className={`text-[15px] leading-[1.7] font-medium mb-10 transition-colors duration-500 ${
+                      isFeatured ? "text-slate-300" : "text-[#475569]"
+                    }`}
+                  >
+                    "{item.quote}"
+                  </p>
+                </div>
+
+                {/* Bottom Section: Author & Quote Icon */}
+                <div className="flex items-center justify-between pt-2">
+                  <div className="flex items-center gap-4">
+                    {/* User Avatar */}
+                    <div className="w-[50px] h-[50px] rounded-full overflow-hidden shrink-0 border-2 border-white shadow-sm">
+                      <img
+                        src={item.avatar}
+                        alt={item.name}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+
+                    {/* User Info */}
+                    <div>
+                      <h3
+                        className={`text-[16px] font-extrabold leading-tight mb-1 transition-colors duration-500 ${
+                          isFeatured ? "text-white" : "text-[#0a192f]"
+                        }`}
+                      >
+                        {item.name}
+                      </h3>
+                      <p
+                        className={`text-[13px] font-medium transition-colors duration-500 ${
+                          isFeatured ? "text-[#94a3b8]" : "text-[#64748b]"
+                        }`}
+                      >
+                        {item.role}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Big Quote Icon */}
+                  <Quote
+                    className={`w-10 h-10 rotate-180 transition-colors duration-500 ${
+                      isFeatured
+                        ? "text-[#1e293b] fill-[#1e293b]"
+                        : "text-[#f1f5f9] fill-[#f1f5f9]"
+                    }`}
+                  />
+                </div>
+              </motion.div>
+            );
+          })}
+        </div>
+
+        {/* Bottom Controls (Arrows + Dots) */}
+        <div className="flex items-center justify-between px-4 md:px-8 xl:px-16 mt-4">
+          {/* Left Arrow Button */}
+          <button
+            onClick={handlePrev}
+            className="w-[48px] h-[48px] rounded-full bg-[#e8f3ff] text-[#0a192f] flex items-center justify-center hover:bg-[#dbeafe] transition-colors"
+            aria-label="Previous Testimonial"
+          >
+            <ArrowLeft className="w-5 h-5 stroke-[2]" />
+          </button>
+
+          {/* Pagination Dots */}
+          <div className="flex items-center gap-3">
+            {list.map((_, index) => (
+              <button
+                key={index}
+                onClick={() => goToSlide(index)}
+                className={`rounded-full transition-all duration-300 ${
+                  index === activeIndex
+                    ? "w-3 h-3 bg-[#0066ff]"
+                    : "w-2.5 h-2.5 bg-[#cbd5e1] hover:bg-[#94a3b8]"
+                }`}
+                aria-label={`Go to slide ${index + 1}`}
+              />
+            ))}
+          </div>
+
+          {/* Right Arrow Button */}
+          <button
+            onClick={handleNext}
+            className="w-[48px] h-[48px] rounded-full bg-[#e8f3ff] text-[#0a192f] flex items-center justify-center hover:bg-[#dbeafe] transition-colors"
+            aria-label="Next Testimonial"
+          >
+            <ArrowRight className="w-5 h-5 stroke-[2]" />
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+}
