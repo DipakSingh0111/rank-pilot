@@ -13,6 +13,7 @@ import {
   BarChart3,
 } from "lucide-react";
 import data from "../../data/data.json";
+import Reveal from "./common/Reveal";
 
 const iconMap: Record<string, React.ElementType> = {
   Users,
@@ -34,11 +35,11 @@ export default function WhyChooseUs() {
   const FloatingBadgeIcon = iconMap[whyChooseUs.floatingBadge.icon];
 
   return (
-    <section className="relative w-full bg-white pt-16 md:pt-24 pb-12 md:pb-16 px-6 md:px-12 xl:px-16 overflow-hidden">
+    <section className="relative w-full bg-white pt-16 md:pt-24 pb-12 md:pb-16 site-pad overflow-hidden">
       <div className="max-w-[1400px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 xl:gap-12">
           {/* Left Column: Heading, CTA & Image Box */}
-          <div className="lg:col-span-4 xl:col-span-4 flex flex-col h-full">
+          <Reveal direction="left" className="lg:col-span-4 xl:col-span-4 flex flex-col h-full">
             {/* Top Content (Text & Button) */}
             <div className="space-y-6">
               {/* Pill Badge */}
@@ -101,16 +102,17 @@ export default function WhyChooseUs() {
                 </div>
               </div>
             </div>
-          </div>
+          </Reveal>
 
           {/* Right Column: 6 Features Grid (3 Columns x 2 Rows) */}
           <div className="lg:col-span-8 xl:col-span-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 pt-2">
-            {features.map((feature) => {
+            {features.map((feature, index) => {
               const IconComponent = feature.icon;
 
               return (
-                <div
+                <Reveal
                   key={feature.title}
+                  delay={index * 0.08}
                   className="bg-white rounded-[24px] p-6 xl:p-8 border border-slate-100 shadow-[0_8px_30px_-15px_rgba(0,0,0,0.05)] hover:-translate-y-1 transition-transform duration-300 flex flex-col justify-start"
                 >
                   {/* Icon Circle */}
@@ -129,7 +131,7 @@ export default function WhyChooseUs() {
                   <p className="text-slate-500 text-[14px] leading-relaxed font-medium">
                     {feature.description}
                   </p>
-                </div>
+                </Reveal>
               );
             })}
           </div>

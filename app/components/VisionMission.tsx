@@ -13,7 +13,7 @@ export default function VisionMission() {
   return (
     <div className="w-full">
       {/* Vision Section */}
-      <section className="relative w-full bg-white pt-16 md:pt-24 pb-8 md:pb-12 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+      <section className="relative w-full bg-white pt-16 md:pt-24 pb-8 md:pb-12 site-pad overflow-hidden">
         <div className="max-w-[1400px] mx-auto">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
             
@@ -21,7 +21,7 @@ export default function VisionMission() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
+              viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut" }}
               className="w-full lg:w-1/2 flex flex-col md:flex-row items-start gap-6 md:gap-8"
             >
@@ -62,7 +62,7 @@ export default function VisionMission() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
+              viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut", delay: 0.1 }}
               className="w-full lg:w-1/2"
             >
@@ -81,7 +81,7 @@ export default function VisionMission() {
       </section>
 
       {/* Mission Section */}
-      <section className="relative w-full bg-[#f8fafc] pt-8 md:pt-12 pb-16 md:pb-24 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+      <section className="relative w-full bg-[#f8fafc] pt-8 md:pt-12 pb-16 md:pb-24 site-pad overflow-hidden">
         <div className="max-w-[1400px] mx-auto">
           <div className="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-16">
             
@@ -89,7 +89,7 @@ export default function VisionMission() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
+              viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut", delay: 0.1 }}
               className="w-full lg:w-1/2"
             >
@@ -107,7 +107,7 @@ export default function VisionMission() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
+              viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut" }}
               className="w-full lg:w-1/2 flex flex-col md:flex-row items-start gap-6 md:gap-8"
             >

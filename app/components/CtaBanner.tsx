@@ -1,15 +1,17 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight, Play, X } from "lucide-react";
 import data from "../../data/data.json";
+import Reveal from "./common/Reveal";
 
 export default function CtaBanner() {
+  const [isVideoOpen, setIsVideoOpen] = useState(false);
   const { ctaBanner } = data;
 
   return (
-    <section className="relative w-full flex items-center overflow-hidden py-12 md:py-16 px-6 md:px-16">
+    <section className="relative w-full flex items-center overflow-hidden py-12 md:py-16 site-pad">
       {/* Background Image Container */}
       <div className="absolute inset-0 z-0">
         <img
@@ -21,9 +23,9 @@ export default function CtaBanner() {
           }}
         />
 
-        {/* Frosted Glass Overlay (Fades out to the right) */}
+        {/* Desktop Frosted Glass Overlay (Fades out to the right) */}
         <div
-          className="absolute inset-0 pointer-events-none"
+          className="hidden sm:block absolute inset-0 pointer-events-none"
           style={{
             background:
               "linear-gradient(to right, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.7) 40%, rgba(255,255,255,0) 70%)",
@@ -33,11 +35,14 @@ export default function CtaBanner() {
             maskImage: "linear-gradient(to right, black 40%, transparent 70%)",
           }}
         />
+        
+        {/* Mobile Overlay (Full width frosted glass) */}
+        <div className="sm:hidden absolute inset-0 pointer-events-none bg-white/85 backdrop-blur-[8px]" />
       </div>
 
       {/* Content Container */}
       <div className="relative z-10 max-w-7xl mx-auto w-full">
-        <div className="max-w-xl space-y-6">
+        <Reveal className="max-w-xl space-y-6">
           {/* Pill Badge */}
           <div className="inline-block px-3.5 py-1 bg-blue-100/80 text-blue-600 rounded-full text-[11px] md:text-xs font-semibold tracking-wider uppercase">
             {ctaBanner.badge}
@@ -70,7 +75,7 @@ export default function CtaBanner() {
             {/* Play Video Trigger */}
             <button
               type="button"
-              onClick={() => alert("Video Player Modal Open")}
+              onClick={() => setIsVideoOpen(true)}
               className="inline-flex items-center gap-3 text-[#031535] hover:text-blue-600 font-bold text-xs md:text-sm transition-colors group cursor-pointer"
             >
               <div className="w-9 h-9 rounded-full border-2 border-blue-600 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all shadow-xs">
@@ -79,8 +84,29 @@ export default function CtaBanner() {
               <span>{ctaBanner.secondaryCta.label}</span>
             </button>
           </div>
-        </div>
+        </Reveal>
       </div>
+
+      {/* Video Modal Overlay */}
+      {isVideoOpen && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 px-4 backdrop-blur-sm">
+          <button
+            onClick={() => setIsVideoOpen(false)}
+            className="cursor-pointer absolute right-4 top-4 rounded-full bg-white/10 p-2 text-white transition-colors hover:bg-white/20 md:right-8 md:top-8"
+          >
+            <X className="h-6 w-6" />
+          </button>
+          
+          <div className="relative aspect-video w-full max-w-5xl overflow-hidden rounded-xl bg-black shadow-2xl">
+            <video
+              src="/images/video.mp4"
+              controls
+              autoPlay
+              className="h-full w-full object-contain"
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 }

@@ -50,7 +50,7 @@ export default function ServiceDetails({ slug }: ServiceDetailsProps) {
   return (
     <div className="w-full">
       {/* 1. Overview Section */}
-      <section className="relative w-full bg-white py-10 md:py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+      <section className="relative w-full bg-white py-10 md:py-16 site-pad overflow-hidden">
         <div className="max-w-[1400px] mx-auto">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
             
@@ -58,7 +58,7 @@ export default function ServiceDetails({ slug }: ServiceDetailsProps) {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
+              viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut" }}
               className="w-full lg:w-1/2 flex flex-col items-start gap-5"
             >
@@ -87,7 +87,7 @@ export default function ServiceDetails({ slug }: ServiceDetailsProps) {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
+              viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut", delay: 0.1 }}
               className="w-full lg:w-1/2 relative"
             >
@@ -125,13 +125,13 @@ export default function ServiceDetails({ slug }: ServiceDetailsProps) {
       </section>
 
       {/* 2. Key Benefits Section */}
-      <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+      <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 site-pad overflow-hidden">
         <div className="max-w-[1400px] mx-auto">
           
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-50px" }}
+            viewport={{ once: true, amount: 0.2, margin: "-60px" }}
             transition={{ duration: 0.6, ease: "easeOut" }}
             className="flex flex-col items-start max-w-3xl mb-12"
           >
@@ -156,8 +156,8 @@ export default function ServiceDetails({ slug }: ServiceDetailsProps) {
                   key={index}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-50px" }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
+                  viewport={{ once: true, amount: 0.2, margin: "-60px" }}
+                  transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: index * 0.1 }}
                   className="bg-white rounded-2xl p-8 flex flex-col items-center text-center shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:-translate-y-1 transition-transform"
                 >
                   <div className="w-16 h-16 rounded-full bg-[#f0f7ff] flex items-center justify-center mb-6">
@@ -178,13 +178,13 @@ export default function ServiceDetails({ slug }: ServiceDetailsProps) {
       </section>
 
       {/* 3. Our Process Section */}
-      <section className="relative w-full bg-white py-10 md:py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+      <section className="relative w-full bg-white py-10 md:py-16 site-pad overflow-hidden">
         <div className="max-w-[1400px] mx-auto">
           
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-50px" }}
+            viewport={{ once: true, amount: 0.2, margin: "-60px" }}
             transition={{ duration: 0.6, ease: "easeOut" }}
             className="flex flex-col items-start max-w-3xl mb-16"
           >
@@ -210,8 +210,8 @@ export default function ServiceDetails({ slug }: ServiceDetailsProps) {
                   key={index}
                   initial={{ opacity: 0, x: 20 }}
                   whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true, margin: "-50px" }}
-                  transition={{ duration: 0.5, delay: index * 0.15 }}
+                  viewport={{ once: true, amount: 0.2, margin: "-60px" }}
+                  transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: index * 0.15 }}
                   className="relative flex flex-col items-center text-center group"
                 >
                   {/* Connection Arrow (hidden on mobile, visible on lg) */}

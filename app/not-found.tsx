@@ -4,7 +4,7 @@ import { FileX } from "lucide-react";
 
 export default function NotFound() {
   return (
-    <div className="w-full min-h-[70vh] flex items-center justify-center bg-white px-6 py-20 relative overflow-hidden">
+    <div className="site-pad relative flex min-h-[70vh] w-full items-center justify-center overflow-hidden bg-white py-20">
       
       {/* Background Soft Circles */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-[#f0f7ff] rounded-full blur-3xl opacity-60 pointer-events-none" />

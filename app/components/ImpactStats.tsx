@@ -4,6 +4,7 @@ import React, { useEffect, useRef } from "react";
 import { Users, FileText, BarChart3, Trophy } from "lucide-react";
 import { useInView, useMotionValue, useSpring } from "framer-motion";
 import data from "../../data/data.json";
+import Reveal from "./common/Reveal";
 
 const iconMap: Record<string, React.ElementType> = {
   Users,
@@ -48,7 +49,7 @@ export default function ImpactStats() {
   }));
 
   return (
-    <section className="relative w-full py-12 md:py-16 px-6 md:px-12 xl:px-16 overflow-hidden text-white">
+    <section className="relative w-full py-12 md:py-16 site-pad overflow-hidden text-white">
       {/* Background Image Container */}
       <div className="absolute inset-0 z-0">
         <img
@@ -67,14 +68,14 @@ export default function ImpactStats() {
       {/* Content Container */}
       <div className="relative z-10 max-w-[1400px] mx-auto">
         {/* Top Header Section */}
-        <div className="text-center max-w-4xl mx-auto mb-12 space-y-4">
+        <Reveal className="text-center max-w-4xl mx-auto mb-12 space-y-4">
           {/* Pill Badge */}
           <div className="inline-block px-4 py-1.5 bg-white/10 text-white rounded-full text-[13px] font-semibold tracking-wide">
             {ourImpact.badge}
           </div>
 
           {/* Heading */}
-          <h2 className="text-4xl md:text-5xl lg:text-[50px] font-black text-white tracking-tight leading-[1.1] whitespace-nowrap">
+          <h2 className="text-3xl md:text-5xl lg:text-[50px] font-black text-white tracking-tight leading-[1.1]">
             {ourImpact.headline.part1}{" "}
             <span className="text-[#3b82f6]">
               {ourImpact.headline.highlight}
@@ -85,17 +86,18 @@ export default function ImpactStats() {
           <p className="text-[#94a3b8] text-[15px] leading-relaxed max-w-2xl mx-auto font-medium pt-2 whitespace-normal">
             {ourImpact.description}
           </p>
-        </div>
+        </Reveal>
 
         {/* Stats Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 items-start pt-4">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-4 lg:gap-0 items-start pt-4">
           {stats.map((stat, index) => {
             const IconComponent = stat.icon;
             const isLast = index === stats.length - 1;
 
             return (
-              <div
+              <Reveal
                 key={stat.title}
+                delay={index * 0.1}
                 className={`flex flex-col items-center text-center px-4 xl:px-8 relative ${
                   !isLast ? "lg:border-r lg:border-white/10" : ""
                 }`}
@@ -106,7 +108,7 @@ export default function ImpactStats() {
                 </div>
 
                 {/* Big Number Stat */}
-                <h3 className="text-[40px] xl:text-[44px] font-black text-white tracking-tight mb-2 leading-none">
+                <h3 className="text-[28px] md:text-[36px] xl:text-[44px] font-black text-white tracking-tight mb-2 leading-none">
                   <Counter value={stat.value} suffix={stat.suffix} />
                 </h3>
 
@@ -119,7 +121,7 @@ export default function ImpactStats() {
                 <p className="text-[#94a3b8] text-[14px] leading-relaxed max-w-[240px] font-medium">
                   {stat.description}
                 </p>
-              </div>
+              </Reveal>
             );
           })}
         </div>

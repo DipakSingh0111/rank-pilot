@@ -13,7 +13,7 @@ export default function AboutPage() {
           { label: "About Us" },
         ]}
       />
-      <AboutSection />
+      <AboutSection showCTA={false} />
       <ImpactStats />
       <WhyChooseUs />
     </div>

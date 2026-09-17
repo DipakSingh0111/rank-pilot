@@ -12,7 +12,7 @@ export default function TermsPage() {
       <TermsSection />
       
       {/* Bottom CTA Section specific to Terms Page */}
-      <section className="w-full bg-[#f4f9ff] py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden relative border-t border-[#e2f0ff]">
+      <section className="w-full bg-[#f4f9ff] py-16 site-pad overflow-hidden relative border-t border-[#e2f0ff]">
         {/* Soft circle decorations */}
         <div className="absolute -left-24 -bottom-24 w-64 h-64 border-[40px] border-[#e2f0ff] rounded-full opacity-50" />
         <div className="absolute -right-24 -bottom-24 w-64 h-64 border-[40px] border-[#e2f0ff] rounded-full opacity-50" />

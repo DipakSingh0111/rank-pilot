@@ -32,21 +32,45 @@ export default function ServicesSection() {
   }));
 
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [visibleCards, setVisibleCards] = useState(4);
+  const [lastClicked, setLastClicked] = useState<"prev" | "next">("next");
 
-  // Items visible per screen (4 on desktop, 2 on tablet, 1 on mobile)
-  const visibleCards = 4;
+  // Handle responsive visible cards
+  React.useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth < 640) setVisibleCards(1);
+      else if (window.innerWidth < 1024) setVisibleCards(2);
+      else setVisibleCards(4);
+    };
+    
+    // Set initial value
+    handleResize();
+    
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   const maxIndex = Math.max(0, services.length - visibleCards);
 
   const handlePrev = () => {
+    setLastClicked("prev");
     setCurrentIndex((prev) => Math.max(0, prev - 1));
   };
 
   const handleNext = () => {
+    setLastClicked("next");
     setCurrentIndex((prev) => Math.min(maxIndex, prev + 1));
   };
 
+  const getTranslateX = () => {
+    if (currentIndex === 0) return "translateX(0)";
+    if (visibleCards === 1) return `translateX(calc(-${currentIndex} * (100% + 24px)))`; 
+    if (visibleCards === 2) return `translateX(calc(-${currentIndex} * (50% + 12px)))`;  
+    return `translateX(calc(-${currentIndex} * (25% + 6px)))`;                           
+  };
+
   return (
-    <section className="relative w-full bg-[#f8fbff] py-16 md:py-24 px-4 pl-14 md:px-12 md:pl-24 lg:px-16 lg:pl-28 xl:px-20 xl:pl-32 overflow-hidden">
+    <section className="relative w-full bg-[#f8fbff] pt-10 pb-16 md:pt-16 md:pb-24 site-pad overflow-hidden">
       
       {/* Top Right Decorative Element */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#f8fbff] rotate-45 translate-x-1/3 -translate-y-1/3 z-0 pointer-events-none" />
@@ -64,7 +88,7 @@ export default function ServicesSection() {
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-50px" }}
+        viewport={{ once: true, amount: 0.2, margin: "-60px" }}
         transition={{ duration: 0.6, ease: "easeOut" }}
         className="max-w-[1400px] mx-auto relative z-10"
       >
@@ -113,7 +137,9 @@ export default function ServicesSection() {
               className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 ${
                 currentIndex === 0
                   ? "bg-[#f1f5f9] text-slate-400 cursor-not-allowed"
-                  : "bg-[#f0f7ff] hover:bg-[#e0efff] text-[#0f172a] shadow-sm"
+                  : lastClicked === "prev"
+                  ? "bg-[#0066ff] hover:bg-blue-700 text-white shadow-[0_8px_16px_-6px_rgba(0,102,255,0.4)] hover:-translate-y-0.5"
+                  : "bg-white hover:bg-slate-50 text-[#0f172a] shadow-sm hover:-translate-y-0.5"
               }`}
             >
               <ArrowLeft className="w-5 h-5 stroke-[2.5]" />
@@ -126,7 +152,9 @@ export default function ServicesSection() {
               className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 ${
                 currentIndex >= maxIndex
                   ? "bg-blue-300 text-white cursor-not-allowed"
-                  : "bg-[#0066ff] hover:bg-blue-700 text-white shadow-[0_8px_16px_-6px_rgba(0,102,255,0.4)] hover:-translate-y-0.5"
+                  : lastClicked === "next"
+                  ? "bg-[#0066ff] hover:bg-blue-700 text-white shadow-[0_8px_16px_-6px_rgba(0,102,255,0.4)] hover:-translate-y-0.5"
+                  : "bg-white hover:bg-slate-50 text-[#0f172a] shadow-sm hover:-translate-y-0.5"
               }`}
             >
               <ArrowRight className="w-5 h-5 stroke-[2.5]" />
@@ -139,7 +167,7 @@ export default function ServicesSection() {
           <div
             className="flex transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] gap-6"
             style={{
-              transform: `translateX(-${currentIndex * (100 / visibleCards)}%)`,
+              transform: getTranslateX(),
             }}
           >
             {services.map((service) => {

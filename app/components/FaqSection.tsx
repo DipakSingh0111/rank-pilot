@@ -15,14 +15,14 @@ export default function FaqSection() {
   };
 
   return (
-    <section className="relative w-full bg-[#f8fafc] py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden pb-24">
+    <section className="relative w-full bg-[#f8fafc] py-12 md:py-16 lg:py-20 site-pad overflow-hidden min-h-screen">
       <div className="max-w-[1400px] mx-auto">
         
         {/* Header Content */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
+          viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
           className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16"
         >
@@ -57,8 +57,8 @@ export default function FaqSection() {
                   key={faq.id}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: idx * 0.05 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: idx * 0.05 }}
                   className={`overflow-hidden rounded-[16px] transition-all duration-300 ${
                     isOpen 
                       ? "bg-[#f0f7ff] border border-[#d6eaff]" 
@@ -115,7 +115,7 @@ export default function FaqSection() {
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6 }}
             className="lg:col-span-5"
           >

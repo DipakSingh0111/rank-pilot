@@ -33,14 +33,14 @@ export default function ServicesGrid() {
   const { servicesPage } = data;
 
   return (
-    <section className="relative w-full bg-[#f8fafc] py-16 md:py-24 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+    <section className="relative w-full bg-[#f8fafc] py-16 md:py-24 site-pad overflow-hidden">
       <div className="max-w-[1400px] mx-auto">
         
         {/* Header Content */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
+          viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
           className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16"
         >
@@ -72,7 +72,7 @@ export default function ServicesGrid() {
                 key={service.id}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-50px" }}
+                viewport={{ once: true, amount: 0.2, margin: "-60px" }}
                 transition={{ duration: 0.5, ease: "easeOut", delay: index * 0.1 }}
                 className="relative bg-white rounded-2xl p-6 lg:p-8 border border-slate-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_15px_40px_-10px_rgba(0,102,255,0.15)] transition-all duration-300 flex flex-col h-full group hover:-translate-y-1"
               >

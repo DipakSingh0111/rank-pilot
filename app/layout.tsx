@@ -4,6 +4,7 @@ import "./globals.css";
 import TopBar from "./components/common/Topbar";
 import Header from "./components/common/Header";
 import Footer from "./components/common/Footer";
+import MotionProvider from "./components/common/MotionProvider";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -23,14 +24,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${poppins.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col font-sans">
-        <div className="sticky top-0 z-50 w-full flex flex-col shadow-sm">
-          <TopBar />
-          <Header />
-        </div>
-        <main className="flex-grow">{children}</main>
-        <Footer />
+    <html lang="en" className={`${poppins.variable} h-full scroll-smooth antialiased`}>
+      <body className="flex min-h-full w-full flex-col overflow-x-hidden font-sans">
+        <MotionProvider>
+          <div className="sticky top-0 z-50 flex w-full flex-col shadow-sm">
+            <TopBar />
+            <Header />
+          </div>
+          <main className="flex-grow">{children}</main>
+          <Footer />
+        </MotionProvider>
       </body>
     </html>
   );

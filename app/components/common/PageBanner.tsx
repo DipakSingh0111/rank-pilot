@@ -17,7 +17,7 @@ interface PageBannerProps {
 
 export default function PageBanner({ title, breadcrumbs }: PageBannerProps) {
   return (
-    <section className="relative w-full bg-[#f4f2ff] py-16 md:py-20 lg:py-24 px-4 overflow-hidden flex items-center justify-center">
+    <section className="site-pad relative flex w-full items-center justify-center overflow-hidden bg-[#f4f2ff] py-16 md:py-20 lg:py-24">
       {/* Background Soft Gradients */}
       <div className="absolute top-0 left-0 w-[400px] h-[400px] bg-purple-200/50 rounded-full blur-[100px] -translate-y-1/2 -translate-x-1/2 pointer-events-none" />
       <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-pink-100/50 rounded-full blur-[100px] translate-y-1/2 translate-x-1/2 pointer-events-none" />
@@ -42,29 +42,31 @@ export default function PageBanner({ title, breadcrumbs }: PageBannerProps) {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, ease: "easeOut" }}
+        transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
         className="relative z-10 flex flex-col items-center justify-center text-center max-w-4xl mx-auto space-y-4"
       >
         <h1 className="text-4xl md:text-5xl lg:text-[56px] font-extrabold text-[#0b1220] tracking-tight">
           {title}
         </h1>
         
-        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-[14px] md:text-[15px] font-semibold text-slate-600">
-          {breadcrumbs.map((crumb, index) => {
-            const isLast = index === breadcrumbs.length - 1;
-            return (
-              <React.Fragment key={crumb.label}>
-                {crumb.href ? (
-                  <Link href={crumb.href} className="hover:text-[#0066ff] transition-colors">
-                    {crumb.label}
-                  </Link>
-                ) : (
-                  <span className="text-[#0b1220] font-bold">{crumb.label}</span>
-                )}
-                {!isLast && <ChevronRight className="w-4 h-4 text-slate-400 stroke-[3]" />}
-              </React.Fragment>
-            );
-          })}
+        <nav aria-label="Breadcrumb" className="w-full">
+          <ul className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-2 text-[14px] md:text-[15px] font-semibold text-slate-600 px-4">
+            {breadcrumbs.map((crumb, index) => {
+              const isLast = index === breadcrumbs.length - 1;
+              return (
+                <li key={crumb.label} className="flex items-center gap-x-1.5">
+                  {crumb.href ? (
+                    <Link href={crumb.href} className="whitespace-nowrap hover:text-[#0066ff] transition-colors">
+                      {crumb.label}
+                    </Link>
+                  ) : (
+                    <span className="whitespace-nowrap text-[#0b1220] font-bold">{crumb.label}</span>
+                  )}
+                  {!isLast && <ChevronRight className="w-4 h-4 text-slate-400 stroke-[3] shrink-0" />}
+                </li>
+              );
+            })}
+          </ul>
         </nav>
       </motion.div>
     </section>

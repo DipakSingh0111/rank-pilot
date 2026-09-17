@@ -1,95 +1,175 @@
 "use client";
 
-import React from "react";
 import Link from "next/link";
 import { Calendar, User, ArrowRight } from "lucide-react";
 import data from "../../data/data.json";
+import Reveal from "./common/Reveal";
 
-export default function BlogNews() {
-  const { blogNews } = data;
-  const blogs = blogNews.blogs;
+type BlogItem = {
+  id: number;
+  image: string;
+  date: string;
+  author: string;
+  title: string;
+  description: string;
+  link: string;
+  category?: string;
+};
+
+type Category = {
+  name: string;
+  slug: string;
+};
+
+export default function BlogNews({
+  category,
+  showFilters = false,
+}: {
+  category?: string;
+  showFilters?: boolean;
+}) {
+  const { blogNews, blogDetails } = data as {
+    blogNews: {
+      badge: string;
+      headline: { part1: string; highlight: string };
+      description: string;
+      blogs: BlogItem[];
+    };
+    blogDetails: { categories: Category[] };
+  };
+
+  const allBlogs = category
+    ? blogNews.blogs.filter((b) => b.category === category)
+    : blogNews.blogs;
+
+  // Only show 3 blogs on the home page (when showFilters is false)
+  const blogs = showFilters ? allBlogs : allBlogs.slice(0, 3);
+
+  const activeCategoryName = blogDetails.categories.find(
+    (c) => c.slug === category
+  )?.name;
 
   return (
-    <section className="relative w-full bg-[#f8fbff] py-12 md:py-16 px-6 md:px-12 xl:px-16 overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
-        {/* Header Section */}
-        <div className="text-center max-w-2xl mx-auto mb-10 space-y-4">
-          {/* Pill Badge */}
-          <div className="inline-block px-4 py-1.5 bg-[#e8f3ff] text-[#0066ff] rounded-full text-[13px] font-bold">
+    <section className="relative w-full overflow-hidden bg-[#f8fbff] site-pad py-12 md:py-16">
+      <div className="mx-auto max-w-[1400px]">
+        <Reveal className="mx-auto mb-10 max-w-2xl space-y-4 text-center">
+          <div className="inline-block rounded-full bg-[#e8f3ff] px-4 py-1.5 text-[13px] font-bold text-[#0066ff]">
             {blogNews.badge}
           </div>
 
-          {/* Heading */}
-          <h2 className="text-4xl md:text-5xl lg:text-[46px] font-black text-[#0a192f] tracking-tight leading-[1.1]">
+          <h2 className="text-4xl font-black leading-[1.1] tracking-tight text-[#0a192f] md:text-5xl lg:text-[46px]">
             {blogNews.headline.part1}{" "}
             <span className="text-[#0066ff]">
               {blogNews.headline.highlight}
             </span>
           </h2>
 
-          {/* Subtitle */}
-          <p className="text-slate-500 text-[15px] leading-relaxed font-medium pt-2">
-            {blogNews.description}
+          <p className="pt-2 text-[15px] font-medium leading-relaxed text-slate-500">
+            {activeCategoryName
+              ? `Showing posts in “${activeCategoryName}”.`
+              : blogNews.description}
           </p>
-        </div>
 
-        {/* Blog Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-2">
-          {blogs.map((blog) => (
-            <article
-              key={blog.id}
-              className="bg-white rounded-[24px] overflow-hidden border border-slate-100 shadow-[0_8px_30px_-15px_rgba(0,0,0,0.06)] hover:shadow-[0_15px_40px_-15px_rgba(0,0,0,0.1)] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group"
+          {category && (
+            <Link
+              href="/blogs"
+              className="inline-flex text-[14px] font-bold text-[#0066ff] hover:underline"
             >
-              {/* Image Section */}
-              <div className="relative w-full h-[240px] overflow-hidden bg-slate-100">
-                <img
-                  src={blog.image}
-                  alt={blog.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out"
-                />
-              </div>
+              Clear filter
+            </Link>
+          )}
+        </Reveal>
 
-              {/* Card Body */}
-              <div className="p-8 xl:p-10 flex flex-col justify-between flex-grow">
-                <div className="space-y-4">
-                  {/* Meta Details (Date & Author) */}
-                  <div className="flex items-center gap-4 text-[13px] font-semibold text-[#64748b] mb-4">
-                    <div className="flex items-center gap-2 text-[#0066ff]">
-                      <Calendar className="w-4 h-4 stroke-[2.5]" />
-                      <span className="text-[#64748b]">{blog.date}</span>
+        {showFilters && (
+          <div className="mb-8 flex flex-wrap justify-center gap-2">
+            <Link
+              href="/blogs"
+              className={`rounded-full px-4 py-2 text-[13px] font-semibold transition-colors ${
+                !category
+                  ? "bg-[#0066ff] text-white"
+                  : "bg-white text-[#475569] hover:text-[#0066ff]"
+              }`}
+            >
+              All
+            </Link>
+            {blogDetails.categories.map((cat) => (
+              <Link
+                key={cat.slug}
+                href={`/blogs?category=${cat.slug}`}
+                className={`rounded-full px-4 py-2 text-[13px] font-semibold transition-colors ${
+                  category === cat.slug
+                    ? "bg-[#0066ff] text-white"
+                    : "bg-white text-[#475569] hover:text-[#0066ff]"
+                }`}
+              >
+                {cat.name}
+              </Link>
+            ))}
+          </div>
+        )}
+
+        {blogs.length === 0 ? (
+          <div className="rounded-2xl border border-slate-100 bg-white px-6 py-16 text-center">
+            <p className="text-[15px] font-medium text-slate-500">
+              No posts found in this category yet.
+            </p>
+            <Link
+              href="/blogs"
+              className="mt-4 inline-flex font-bold text-[#0066ff]"
+            >
+              View all blogs
+            </Link>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-8 px-2 md:grid-cols-2 lg:grid-cols-3">
+            {blogs.map((blog, index) => (
+              <Reveal key={blog.id} delay={index * 0.08} className="group flex flex-col justify-between overflow-hidden rounded-[24px] border border-slate-100 bg-white shadow-[0_8px_30px_-15px_rgba(0,0,0,0.06)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_15px_40px_-15px_rgba(0,0,0,0.1)]">
+                <div className="relative h-[240px] w-full overflow-hidden bg-slate-100">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={blog.image}
+                    alt={blog.title}
+                    className="h-full w-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105"
+                  />
+                </div>
+
+                <div className="flex flex-grow flex-col justify-between p-8 xl:p-10">
+                  <div className="space-y-4">
+                    <div className="mb-4 flex items-center gap-4 text-[13px] font-semibold text-[#64748b]">
+                      <div className="flex items-center gap-2 text-[#0066ff]">
+                        <Calendar className="h-4 w-4 stroke-[2.5]" />
+                        <span className="text-[#64748b]">{blog.date}</span>
+                      </div>
+                      <span className="text-slate-200">|</span>
+                      <div className="flex items-center gap-2 text-[#0066ff]">
+                        <User className="h-4 w-4 stroke-[2.5]" />
+                        <span className="text-[#64748b]">{blog.author}</span>
+                      </div>
                     </div>
-                    <span className="text-slate-200">|</span>
-                    <div className="flex items-center gap-2 text-[#0066ff]">
-                      <User className="w-4 h-4 stroke-[2.5]" />
-                      <span className="text-[#64748b]">{blog.author}</span>
-                    </div>
+
+                    <h3 className="line-clamp-2 text-[19px] font-extrabold leading-snug text-[#0a192f] transition-colors group-hover:text-[#0066ff]">
+                      {blog.title}
+                    </h3>
+
+                    <p className="line-clamp-3 text-[14px] font-medium leading-relaxed text-slate-500">
+                      {blog.description}
+                    </p>
                   </div>
 
-                  {/* Blog Title */}
-                  <h3 className="text-[19px] font-extrabold text-[#0a192f] leading-snug group-hover:text-[#0066ff] transition-colors line-clamp-2">
-                    {blog.title}
-                  </h3>
-
-                  {/* Description */}
-                  <p className="text-slate-500 font-medium text-[14px] leading-relaxed line-clamp-3">
-                    {blog.description}
-                  </p>
+                  <div className="mt-auto pt-6">
+                    <Link
+                      href={blog.link}
+                      className="group/link inline-flex items-center gap-2 text-[14px] font-bold text-[#0066ff] transition-all hover:text-blue-700"
+                    >
+                      <span>Read More</span>
+                      <ArrowRight className="h-4 w-4 stroke-[2.5] transition-transform group-hover/link:translate-x-1" />
+                    </Link>
+                  </div>
                 </div>
-
-                {/* Read More Link */}
-                <div className="pt-6 mt-auto">
-                  <Link
-                    href={blog.link}
-                    className="inline-flex items-center gap-2 text-[14px] font-bold text-[#0066ff] hover:text-blue-700 transition-all group/link"
-                  >
-                    <span>Read More</span>
-                    <ArrowRight className="w-4 h-4 stroke-[2.5] transition-transform group-hover/link:translate-x-1" />
-                  </Link>
-                </div>
-              </div>
-            </article>
-          ))}
-        </div>
+              </Reveal>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

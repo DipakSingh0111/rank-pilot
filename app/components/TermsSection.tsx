@@ -8,15 +8,15 @@ export default function TermsSection({ dataKey = "termsPage" }: { dataKey?: stri
   const pageData = (data as any)[dataKey] || (data as any).termsPage;
 
   return (
-    <section className="w-full bg-white py-12 md:py-16 px-6 md:px-12 lg:px-16 xl:px-20 min-h-screen">
+    <section className="w-full bg-white py-12 md:py-16 site-pad min-h-screen">
       <div className="max-w-[1000px] mx-auto space-y-8">
         {pageData.sections.map((section: any, idx: number) => (
           <motion.div
             key={idx}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: idx * 0.1 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: idx * 0.1 }}
             className="border-b border-slate-100 pb-8 last:border-0 last:pb-0"
           >
             <h3 className="text-xl md:text-2xl font-bold text-[#0a192f] mb-3">

@@ -8,22 +8,22 @@
     "socials": [
       {
         "platform": "linkedin",
-        "url": "#",
+        "url": "https://www.linkedin.com",
         "label": "LinkedIn"
       },
       {
         "platform": "instagram",
-        "url": "#",
+        "url": "https://www.instagram.com",
         "label": "Instagram"
       },
       {
         "platform": "facebook",
-        "url": "#",
+        "url": "https://www.facebook.com",
         "label": "Facebook"
       },
       {
         "platform": "youtube",
-        "url": "#",
+        "url": "https://www.youtube.com",
         "label": "YouTube"
       }
     ],
@@ -53,6 +53,10 @@
           {
             "label": "About Us",
             "url": "/about"
+          },
+          {
+            "label": "Our Team",
+            "url": "/team"
           },
           {
             "label": "Why Choose Us",
@@ -104,6 +108,10 @@
           {
             "label": "Website Development",
             "url": "/services/web-dev"
+          },
+          {
+            "label": "Industries We Serve",
+            "url": "/industries"
           }
         ]
       },
@@ -122,7 +130,7 @@
     ],
     "cta": {
       "label": "Get a Free Quote",
-      "url": "/get-quote"
+      "url": "/quote"
     }
   },
   "heroBanner": {
@@ -285,23 +293,23 @@
       "socials": [
         {
           "name": "facebook",
-          "url": "#"
+          "url": "https://facebook.com"
         },
         {
           "name": "instagram",
-          "url": "#"
+          "url": "https://instagram.com"
         },
         {
           "name": "linkedin",
-          "url": "#"
+          "url": "https://linkedin.com"
         },
         {
           "name": "youtube",
-          "url": "#"
+          "url": "https://youtube.com"
         },
         {
           "name": "twitter",
-          "url": "#"
+          "url": "https://twitter.com"
         }
       ]
     },
@@ -319,12 +327,12 @@
         "url": "/services"
       },
       {
-        "label": "Our Work",
-        "url": "/work"
+        "label": "How It Works",
+        "url": "/#how-it-works"
       },
       {
         "label": "Blog & News",
-        "url": "/blog"
+        "url": "/blogs"
       },
       {
         "label": "Contact Us",
@@ -604,7 +612,42 @@
         "author": "Alex Carey",
         "title": "Stay Ahead with Expert Insight & Industry Trends",
         "description": "Discover actionable strategies, thought leadership, and the latest development in digital marketing.",
-        "link": "/blog/stay-ahead-with-expert-insight"
+        "link": "/blog/stay-ahead-with-expert-insight",
+        "detailedContent": {
+          "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+          "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
+          "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
+          "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
+          "strategies": [
+            {
+              "number": "01",
+              "title": "Search Engine Optimization (SEO)",
+              "description": "Optimize your website and content to rank higher on search engines and drive organic traffic."
+            },
+            {
+              "number": "02",
+              "title": "Content Marketing",
+              "description": "Create valuable, relevant, and engaging content that educates and builds trust with your audience."
+            },
+            {
+              "number": "03",
+              "title": "Social Media Marketing",
+              "description": "Leverage platforms like Instagram, LinkedIn, and YouTube to increase brand awareness and engagement."
+            },
+            {
+              "number": "04",
+              "title": "Paid Advertising",
+              "description": "Run targeted ad campaigns on Google and social media to reach potential customers quickly."
+            },
+            {
+              "number": "05",
+              "title": "Data & Analytics",
+              "description": "Use data-driven insights to make smarter decisions and improve your marketing performance."
+            }
+          ],
+          "conclusion": "Digital marketing in 2026 is all about being strategic, consistent, and customer-focused. By leveraging the right mix of SEO, content, social media, paid advertising, and analytics, your business can achieve sustainable growth and stay ahead in the competitive digital landscape. Start by identifying your ideal audience, choosing the channels that matter most, and measuring what drives real results. Consistency, testing, and continuous improvement will help your brand stay competitive while building trust with customers across every digital touchpoint."
+        },
+        "category": "digital-marketing"
       },
       {
         "id": 2,
@@ -613,7 +656,42 @@
         "author": "Alex Carey",
         "title": "Unlocking Business Potential: Expert Insights & Strategies",
         "description": "Explore our blog for the latest insights, innovative strategies, and practical tips to accelerate your business growth.",
-        "link": "/blog/unlocking-business-potential"
+        "link": "/blog/unlocking-business-potential",
+        "detailedContent": {
+          "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+          "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
+          "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
+          "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
+          "strategies": [
+            {
+              "number": "01",
+              "title": "Search Engine Optimization (SEO)",
+              "description": "Optimize your website and content to rank higher on search engines and drive organic traffic."
+            },
+            {
+              "number": "02",
+              "title": "Content Marketing",
+              "description": "Create valuable, relevant, and engaging content that educates and builds trust with your audience."
+            },
+            {
+              "number": "03",
+              "title": "Social Media Marketing",
+              "description": "Leverage platforms like Instagram, LinkedIn, and YouTube to increase brand awareness and engagement."
+            },
+            {
+              "number": "04",
+              "title": "Paid Advertising",
+              "description": "Run targeted ad campaigns on Google and social media to reach potential customers quickly."
+            },
+            {
+              "number": "05",
+              "title": "Data & Analytics",
+              "description": "Use data-driven insights to make smarter decisions and improve your marketing performance."
+            }
+          ],
+          "conclusion": "Digital marketing in 2026 is all about being strategic, consistent, and customer-focused. By leveraging the right mix of SEO, content, social media, paid advertising, and analytics, your business can achieve sustainable growth and stay ahead in the competitive digital landscape. Start by identifying your ideal audience, choosing the channels that matter most, and measuring what drives real results. Consistency, testing, and continuous improvement will help your brand stay competitive while building trust with customers across every digital touchpoint."
+        },
+        "category": "seo"
       },
       {
         "id": 3,
@@ -622,7 +700,174 @@
         "author": "Alex Carey",
         "title": "Explore our latest articles for actionable strategies, industry",
         "description": "This heading aims to highlight the value of your blog content and encourage more readers to explore.",
-        "link": "/blog/explore-latest-articles"
+        "link": "/blog/explore-latest-articles",
+        "detailedContent": {
+          "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+          "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
+          "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
+          "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
+          "strategies": [
+            {
+              "number": "01",
+              "title": "Search Engine Optimization (SEO)",
+              "description": "Optimize your website and content to rank higher on search engines and drive organic traffic."
+            },
+            {
+              "number": "02",
+              "title": "Content Marketing",
+              "description": "Create valuable, relevant, and engaging content that educates and builds trust with your audience."
+            },
+            {
+              "number": "03",
+              "title": "Social Media Marketing",
+              "description": "Leverage platforms like Instagram, LinkedIn, and YouTube to increase brand awareness and engagement."
+            },
+            {
+              "number": "04",
+              "title": "Paid Advertising",
+              "description": "Run targeted ad campaigns on Google and social media to reach potential customers quickly."
+            },
+            {
+              "number": "05",
+              "title": "Data & Analytics",
+              "description": "Use data-driven insights to make smarter decisions and improve your marketing performance."
+            }
+          ],
+          "conclusion": "Digital marketing in 2026 is all about being strategic, consistent, and customer-focused. By leveraging the right mix of SEO, content, social media, paid advertising, and analytics, your business can achieve sustainable growth and stay ahead in the competitive digital landscape. Start by identifying your ideal audience, choosing the channels that matter most, and measuring what drives real results. Consistency, testing, and continuous improvement will help your brand stay competitive while building trust with customers across every digital touchpoint."
+        },
+        "category": "social-media"
+      },
+      {
+        "id": 4,
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+        "date": "8 December 2024",
+        "author": "Alex Carey",
+        "title": "Stay Ahead with Expert Insight & Industry Trends",
+        "description": "Discover actionable strategies, thought leadership, and the latest development in digital marketing.",
+        "link": "/blog/stay-ahead-with-expert-insight",
+        "detailedContent": {
+          "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+          "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
+          "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
+          "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
+          "strategies": [
+            {
+              "number": "01",
+              "title": "Search Engine Optimization (SEO)",
+              "description": "Optimize your website and content to rank higher on search engines and drive organic traffic."
+            },
+            {
+              "number": "02",
+              "title": "Content Marketing",
+              "description": "Create valuable, relevant, and engaging content that educates and builds trust with your audience."
+            },
+            {
+              "number": "03",
+              "title": "Social Media Marketing",
+              "description": "Leverage platforms like Instagram, LinkedIn, and YouTube to increase brand awareness and engagement."
+            },
+            {
+              "number": "04",
+              "title": "Paid Advertising",
+              "description": "Run targeted ad campaigns on Google and social media to reach potential customers quickly."
+            },
+            {
+              "number": "05",
+              "title": "Data & Analytics",
+              "description": "Use data-driven insights to make smarter decisions and improve your marketing performance."
+            }
+          ],
+          "conclusion": "Digital marketing in 2026 is all about being strategic, consistent, and customer-focused. By leveraging the right mix of SEO, content, social media, paid advertising, and analytics, your business can achieve sustainable growth and stay ahead in the competitive digital landscape. Start by identifying your ideal audience, choosing the channels that matter most, and measuring what drives real results. Consistency, testing, and continuous improvement will help your brand stay competitive while building trust with customers across every digital touchpoint."
+        },
+        "category": "content-marketing"
+      },
+      {
+        "id": 5,
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+        "date": "8 December 2024",
+        "author": "Alex Carey",
+        "title": "Unlocking Business Potential: Expert Insights & Strategies",
+        "description": "Explore our blog for the latest insights, innovative strategies, and practical tips to accelerate your business growth.",
+        "link": "/blog/unlocking-business-potential",
+        "detailedContent": {
+          "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+          "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
+          "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
+          "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
+          "strategies": [
+            {
+              "number": "01",
+              "title": "Search Engine Optimization (SEO)",
+              "description": "Optimize your website and content to rank higher on search engines and drive organic traffic."
+            },
+            {
+              "number": "02",
+              "title": "Content Marketing",
+              "description": "Create valuable, relevant, and engaging content that educates and builds trust with your audience."
+            },
+            {
+              "number": "03",
+              "title": "Social Media Marketing",
+              "description": "Leverage platforms like Instagram, LinkedIn, and YouTube to increase brand awareness and engagement."
+            },
+            {
+              "number": "04",
+              "title": "Paid Advertising",
+              "description": "Run targeted ad campaigns on Google and social media to reach potential customers quickly."
+            },
+            {
+              "number": "05",
+              "title": "Data & Analytics",
+              "description": "Use data-driven insights to make smarter decisions and improve your marketing performance."
+            }
+          ],
+          "conclusion": "Digital marketing in 2026 is all about being strategic, consistent, and customer-focused. By leveraging the right mix of SEO, content, social media, paid advertising, and analytics, your business can achieve sustainable growth and stay ahead in the competitive digital landscape. Start by identifying your ideal audience, choosing the channels that matter most, and measuring what drives real results. Consistency, testing, and continuous improvement will help your brand stay competitive while building trust with customers across every digital touchpoint."
+        },
+        "category": "paid-advertising"
+      },
+      {
+        "id": 6,
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+        "date": "8 December 2024",
+        "author": "Alex Carey",
+        "title": "Explore our latest articles for actionable strategies, industry",
+        "description": "This heading aims to highlight the value of your blog content and encourage more readers to explore.",
+        "link": "/blog/explore-latest-articles",
+        "detailedContent": {
+          "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+          "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
+          "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
+          "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
+          "strategies": [
+            {
+              "number": "01",
+              "title": "Search Engine Optimization (SEO)",
+              "description": "Optimize your website and content to rank higher on search engines and drive organic traffic."
+            },
+            {
+              "number": "02",
+              "title": "Content Marketing",
+              "description": "Create valuable, relevant, and engaging content that educates and builds trust with your audience."
+            },
+            {
+              "number": "03",
+              "title": "Social Media Marketing",
+              "description": "Leverage platforms like Instagram, LinkedIn, and YouTube to increase brand awareness and engagement."
+            },
+            {
+              "number": "04",
+              "title": "Paid Advertising",
+              "description": "Run targeted ad campaigns on Google and social media to reach potential customers quickly."
+            },
+            {
+              "number": "05",
+              "title": "Data & Analytics",
+              "description": "Use data-driven insights to make smarter decisions and improve your marketing performance."
+            }
+          ],
+          "conclusion": "Digital marketing in 2026 is all about being strategic, consistent, and customer-focused. By leveraging the right mix of SEO, content, social media, paid advertising, and analytics, your business can achieve sustainable growth and stay ahead in the competitive digital landscape. Start by identifying your ideal audience, choosing the channels that matter most, and measuring what drives real results. Consistency, testing, and continuous improvement will help your brand stay competitive while building trust with customers across every digital touchpoint."
+        },
+        "category": "marketing-strategy"
       }
     ]
   },
@@ -1897,27 +2142,27 @@
       "socials": [
         {
           "icon": "Linkedin",
-          "url": "#",
+          "url": "https://linkedin.com",
           "color": "bg-[#0077b5]"
         },
         {
           "icon": "Twitter",
-          "url": "#",
+          "url": "https://twitter.com",
           "color": "bg-[#14171a]"
         },
         {
           "icon": "Facebook",
-          "url": "#",
+          "url": "https://facebook.com",
           "color": "bg-[#1877f2]"
         },
         {
           "icon": "Instagram",
-          "url": "#",
+          "url": "https://instagram.com",
           "color": "bg-[#e4405f]"
         },
         {
           "icon": "Youtube",
-          "url": "#",
+          "url": "https://youtube.com",
           "color": "bg-[#ff0000]"
         }
       ]
@@ -2030,7 +2275,7 @@
         "description": "Get expert advice, free of cost."
       }
     ],
-    "image": "/images/Get-a-Quote.png",
+    "image": "/images/quote-workspace.png",
     "form": {
       "title": "Request a Quote",
       "step": "STEP 1 OF 2",
@@ -2223,150 +2468,2131 @@
       {
         "title": "Main Pages",
         "links": [
-          {
-            "label": "Home",
-            "url": "/"
-          },
-          {
-            "label": "About Us",
-            "url": "/about"
-          },
-          {
-            "label": "Why Choose Us",
-            "url": "/why-Choose-us"
-          },
-          {
-            "label": "Mission & Vision",
-            "url": "/vision-mission"
-          }
+          { "label": "Home", "url": "/" },
+          { "label": "About Us", "url": "/about" },
+          { "label": "Why Choose Us", "url": "/why-Choose-us" },
+          { "label": "Mission & Vision", "url": "/vision-mission" }
         ]
       },
       {
         "title": "Services",
         "links": [
-          {
-            "label": "Services",
-            "url": "/services"
-          },
-          {
-            "label": "Service Details",
-            "url": "/services/seo"
-          },
-          {
-            "label": "Industries We Serve",
-            "url": "#"
-          },
-          {
-            "label": "Industry Detail",
-            "url": "#"
-          }
+          { "label": "Services", "url": "/services" },
+          { "label": "Industries We Serve", "url": "/industries" }
         ]
       },
       {
         "title": "Projects & Case Studies",
         "links": [
-          {
-            "label": "Project",
-            "url": "/projects"
-          },
-          {
-            "label": "Case Studies",
-            "url": "#"
-          },
-          {
-            "label": "Case Study Details",
-            "url": "#"
-          }
+          { "label": "Project", "url": "/projects" },
+          { "label": "Case Studies", "url": "/case-studies" }
         ]
       },
       {
         "title": "Our People",
         "links": [
-          {
-            "label": "Our Team",
-            "url": "#"
-          },
-          {
-            "label": "Team Detail",
-            "url": "#"
-          },
-          {
-            "label": "Testimonials",
-            "url": "/testimonials"
-          },
-          {
-            "label": "Clients",
-            "url": "#"
-          }
+          { "label": "Our Team", "url": "/team" },
+          { "label": "Testimonials", "url": "/testimonials" }
         ]
       },
       {
         "title": "Resources",
         "links": [
-          {
-            "label": "Blog",
-            "url": "#"
-          },
-          {
-            "label": "Blog Detail",
-            "url": "#"
-          },
-          {
-            "label": "FAQ",
-            "url": "/faq"
-          }
+          { "label": "Blog", "url": "/blogs" },
+          { "label": "FAQ", "url": "/faq" }
         ]
       },
       {
         "title": "Get in Touch",
         "links": [
-          {
-            "label": "Contact Us",
-            "url": "/contact"
-          },
-          {
-            "label": "Get a Quote",
-            "url": "/quote"
-          },
-          {
-            "label": "Pricing",
-            "url": "/pricing"
-          }
+          { "label": "Contact Us", "url": "/contact" },
+          { "label": "Get a Quote", "url": "/quote" },
+          { "label": "Pricing", "url": "/pricing" }
         ]
       },
       {
         "title": "Legal",
         "links": [
-          {
-            "label": "Privacy Policy",
-            "url": "/privacy-policy"
-          },
-          {
-            "label": "Cookie Policy",
-            "url": "/cookie-policy"
-          },
-          {
-            "label": "Disclaimer",
-            "url": "/disclaimer"
-          },
-          {
-            "label": "Terms & Conditions",
-            "url": "/terms"
-          }
+          { "label": "Privacy Policy", "url": "/privacy-policy" },
+          { "label": "Cookie Policy", "url": "/cookie-policy" },
+          { "label": "Disclaimer", "url": "/disclaimer" },
+          { "label": "Terms & Conditions", "url": "/terms" }
         ]
+      }
+    ]
+  },
+  "teamPage": {
+    "header": {
+      "title": "Our Team",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "label": "Our Team",
+          "url": "/team"
+        }
+      ]
+    },
+    "teamSection": {
+      "badge": "OUR TEAM",
+      "headline": {
+        "part1": "The People Behind",
+        "highlight": "Your Growth"
+      },
+      "description": "A passionate team of strategists, creators, and problem-solvers dedicated to helping your business succeed in the digital world.",
+      "members": [
+        {
+          "id": "rahul-mehta",
+          "name": "Rahul Mehta",
+          "role": "Founder & CEO",
+          "description": "Rahul is the Founder & CEO, leading the company with a clear vision to help businesses grow through innovative digital solutions. With over 10 years of experience in digital marketing and business strategy, he has worked with startups, SMEs, and global brands to create measurable growth and long-term success. He focuses on building high-performing teams, crafting result-driven campaigns, and delivering strategies that turn online visibility into real business opportunities.",
+          "image": "/images/team_01.jpg",
+          "socials": {
+            "linkedin": "https://linkedin.com",
+            "twitter": "https://twitter.com",
+            "email": "mailto:rahul@rankpilot.com"
+          },
+          "longDescription": [
+            "Rahul Mehta believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
+            "Under his leadership, the company has helped 500+ businesses across industries improve their online presence, generate quality leads, and achieve sustainable growth."
+          ],
+          "quote": "My goal is to build digital solutions that not only deliver results today but also create opportunities for tomorrow.",
+          "experienceBadge": {
+            "value": "10+",
+            "text": "Years of\\nExperience"
+          },
+          "subtitle": "Visionary Leader | Digital Growth Strategist",
+          "strengths": [
+            {
+              "icon": "Users",
+              "label": "Strategic Leadership"
+            },
+            {
+              "icon": "TrendingUp",
+              "label": "Business Growth"
+            },
+            {
+              "icon": "Lightbulb",
+              "label": "Innovation Driven"
+            },
+            {
+              "icon": "Handshake",
+              "label": "Client Success"
+            }
+          ],
+          "coreExpertise": [
+            "Digital Strategy",
+            "Team Leadership",
+            "SEO & Performance Marketing",
+            "Client Relationship Management",
+            "Business Development",
+            "Market Trends & Analysis"
+          ],
+          "education": [
+            {
+              "icon": "GraduationCap",
+              "degree": "MBA – Marketing",
+              "institution": "IIM Ahmedabad"
+            },
+            {
+              "icon": "Award",
+              "degree": "Google Ads Certified",
+              "institution": "Google"
+            }
+          ]
+        },
+        {
+          "id": "priya-sharma",
+          "name": "Priya Sharma",
+          "role": "Head of Strategy",
+          "description": "Priya leads strategy with a sharp focus on turning business goals into clear, measurable digital roadmaps. With deep experience across SEO, paid media, and growth planning, she helps brands identify the right opportunities and build campaigns that deliver consistent results. She works closely with clients to align marketing efforts with revenue goals, optimize performance at every stage, and create strategies that scale with confidence.",
+          "image": "/images/team_02.jpg",
+          "socials": {
+            "linkedin": "https://linkedin.com",
+            "twitter": "https://twitter.com",
+            "email": "mailto:priya@rankpilot.com"
+          },
+          "longDescription": [
+            "Priya Sharma believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. Her approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
+            "Under her leadership, the strategy team has helped businesses across industries improve their online presence, generate quality leads, and achieve sustainable growth."
+          ],
+          "quote": "Great strategy is not about doing more — it is about doing what matters most for growth.",
+          "experienceBadge": {
+            "value": "8+",
+            "text": "Years of\\nExperience"
+          },
+          "subtitle": "Growth Strategist | Performance Marketing Expert",
+          "strengths": [
+            {
+              "icon": "Users",
+              "label": "Strategic Leadership"
+            },
+            {
+              "icon": "TrendingUp",
+              "label": "Business Growth"
+            },
+            {
+              "icon": "Lightbulb",
+              "label": "Innovation Driven"
+            },
+            {
+              "icon": "Handshake",
+              "label": "Client Success"
+            }
+          ],
+          "coreExpertise": [
+            "Digital Strategy",
+            "Team Leadership",
+            "SEO & Performance Marketing",
+            "Client Relationship Management",
+            "Business Development",
+            "Market Trends & Analysis"
+          ],
+          "education": [
+            {
+              "icon": "GraduationCap",
+              "degree": "MBA – Marketing",
+              "institution": "IIM Ahmedabad"
+            },
+            {
+              "icon": "Award",
+              "degree": "Google Ads Certified",
+              "institution": "Google"
+            }
+          ]
+        },
+        {
+          "id": "arjun-kapoor",
+          "name": "Arjun Kapoor",
+          "role": "Creative Director",
+          "description": "Arjun brings brands to life with impactful designs and compelling digital experiences. As Creative Director, he shapes visual storytelling across websites, campaigns, and social platforms so every brand feels distinctive and memorable. He blends creativity with strategy to craft designs that not only look premium but also guide users toward action and stronger brand recall.",
+          "image": "/images/team_03.jpg",
+          "socials": {
+            "linkedin": "https://linkedin.com",
+            "twitter": "https://twitter.com",
+            "email": "mailto:arjun@rankpilot.com"
+          },
+          "longDescription": [
+            "Arjun Kapoor believes great design is more than aesthetics — it is a powerful tool for communication, trust, and conversion. His creative process starts with understanding the brand story and ends with experiences that feel intentional and engaging.",
+            "From campaign creatives to full digital brand systems, he has helped businesses stand out in crowded markets and build stronger emotional connections with their audiences."
+          ],
+          "quote": "Design should inspire first impressions and convert lasting ones.",
+          "experienceBadge": {
+            "value": "9+",
+            "text": "Years of\\nExperience"
+          },
+          "subtitle": "Creative Visionary | Brand Experience Designer",
+          "strengths": [
+            {
+              "icon": "Users",
+              "label": "Strategic Leadership"
+            },
+            {
+              "icon": "TrendingUp",
+              "label": "Business Growth"
+            },
+            {
+              "icon": "Lightbulb",
+              "label": "Innovation Driven"
+            },
+            {
+              "icon": "Handshake",
+              "label": "Client Success"
+            }
+          ],
+          "coreExpertise": [
+            "Digital Strategy",
+            "Team Leadership",
+            "SEO & Performance Marketing",
+            "Client Relationship Management",
+            "Business Development",
+            "Market Trends & Analysis"
+          ],
+          "education": [
+            {
+              "icon": "GraduationCap",
+              "degree": "MBA – Marketing",
+              "institution": "IIM Ahmedabad"
+            },
+            {
+              "icon": "Award",
+              "degree": "Google Ads Certified",
+              "institution": "Google"
+            }
+          ]
+        },
+        {
+          "id": "neha-verma",
+          "name": "Neha Verma",
+          "role": "SEO Lead",
+          "description": "Neha is passionate about search, data, and performance marketing to drive sustainable growth. As SEO Lead, she builds organic visibility strategies that attract the right audience and improve rankings over time. She focuses on technical SEO, content optimization, and continuous performance tracking so brands gain long-term traffic, better leads, and measurable ROI from search.",
+          "image": "/images/team_04.jpg",
+          "socials": {
+            "linkedin": "https://linkedin.com",
+            "twitter": "https://twitter.com",
+            "email": "mailto:neha@rankpilot.com"
+          },
+          "longDescription": [
+            "Neha Verma believes sustainable growth comes from smart SEO foundations and consistent optimization. Her approach combines keyword research, technical excellence, and content strategy to help brands earn visibility that lasts.",
+            "She has helped businesses across industries improve search rankings, increase qualified organic traffic, and convert visitors into long-term customers."
+          ],
+          "quote": "SEO is not a shortcut — it is a long-term growth engine when done right.",
+          "experienceBadge": {
+            "value": "7+",
+            "text": "Years of\\nExperience"
+          },
+          "subtitle": "SEO Specialist | Organic Growth Expert",
+          "strengths": [
+            {
+              "icon": "Users",
+              "label": "Strategic Leadership"
+            },
+            {
+              "icon": "TrendingUp",
+              "label": "Business Growth"
+            },
+            {
+              "icon": "Lightbulb",
+              "label": "Innovation Driven"
+            },
+            {
+              "icon": "Handshake",
+              "label": "Client Success"
+            }
+          ],
+          "coreExpertise": [
+            "Digital Strategy",
+            "Team Leadership",
+            "SEO & Performance Marketing",
+            "Client Relationship Management",
+            "Business Development",
+            "Market Trends & Analysis"
+          ],
+          "education": [
+            {
+              "icon": "GraduationCap",
+              "degree": "MBA – Marketing",
+              "institution": "IIM Ahmedabad"
+            },
+            {
+              "icon": "Award",
+              "degree": "Google Ads Certified",
+              "institution": "Google"
+            }
+          ]
+        },
+        {
+          "id": "vikram-singh",
+          "name": "Vikram Singh",
+          "role": "Technical Lead",
+          "description": "Expert in building scalable web architectures and robust technical solutions.",
+          "image": "/images/team_01.jpg",
+          "socials": {
+            "linkedin": "https://linkedin.com",
+            "twitter": "https://twitter.com",
+            "email": "mailto:vikram@rankpilot.com"
+          },
+          "longDescription": [
+            "Vikram Singh believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
+            "Under his leadership, the company has helped 500+ businesses across industries improve their online presence, generate quality leads, and achieve sustainable growth."
+          ],
+          "quote": "My goal is to build digital solutions that not only deliver results today but also create opportunities for tomorrow.",
+          "experienceBadge": {
+            "value": "10+",
+            "text": "Years of\\nExperience"
+          },
+          "subtitle": "Visionary Leader | Digital Growth Strategist",
+          "strengths": [
+            {
+              "icon": "Users",
+              "label": "Strategic Leadership"
+            },
+            {
+              "icon": "TrendingUp",
+              "label": "Business Growth"
+            },
+            {
+              "icon": "Lightbulb",
+              "label": "Innovation Driven"
+            },
+            {
+              "icon": "Handshake",
+              "label": "Client Success"
+            }
+          ],
+          "coreExpertise": [
+            "Digital Strategy",
+            "Team Leadership",
+            "SEO & Performance Marketing",
+            "Client Relationship Management",
+            "Business Development",
+            "Market Trends & Analysis"
+          ],
+          "education": [
+            {
+              "icon": "GraduationCap",
+              "degree": "MBA – Marketing",
+              "institution": "IIM Ahmedabad"
+            },
+            {
+              "icon": "Award",
+              "degree": "Google Ads Certified",
+              "institution": "Google"
+            }
+          ]
+        },
+        {
+          "id": "sneha-patel",
+          "name": "Sneha Patel",
+          "role": "Content Manager",
+          "description": "Crafts compelling narratives that engage audiences and drive brand loyalty.",
+          "image": "/images/team_02.jpg",
+          "socials": {
+            "linkedin": "https://linkedin.com",
+            "twitter": "https://twitter.com",
+            "email": "mailto:sneha@rankpilot.com"
+          },
+          "longDescription": [
+            "Sneha Patel believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
+            "Under his leadership, the company has helped 500+ businesses across industries improve their online presence, generate quality leads, and achieve sustainable growth."
+          ],
+          "quote": "My goal is to build digital solutions that not only deliver results today but also create opportunities for tomorrow.",
+          "experienceBadge": {
+            "value": "10+",
+            "text": "Years of\\nExperience"
+          },
+          "subtitle": "Visionary Leader | Digital Growth Strategist",
+          "strengths": [
+            {
+              "icon": "Users",
+              "label": "Strategic Leadership"
+            },
+            {
+              "icon": "TrendingUp",
+              "label": "Business Growth"
+            },
+            {
+              "icon": "Lightbulb",
+              "label": "Innovation Driven"
+            },
+            {
+              "icon": "Handshake",
+              "label": "Client Success"
+            }
+          ],
+          "coreExpertise": [
+            "Digital Strategy",
+            "Team Leadership",
+            "SEO & Performance Marketing",
+            "Client Relationship Management",
+            "Business Development",
+            "Market Trends & Analysis"
+          ],
+          "education": [
+            {
+              "icon": "GraduationCap",
+              "degree": "MBA – Marketing",
+              "institution": "IIM Ahmedabad"
+            },
+            {
+              "icon": "Award",
+              "degree": "Google Ads Certified",
+              "institution": "Google"
+            }
+          ]
+        },
+        {
+          "id": "rohit-gupta",
+          "name": "Rohit Gupta",
+          "role": "PPC Specialist",
+          "description": "Data-obsessed marketer maximizing ROI through targeted ad campaigns.",
+          "image": "/images/team_03.jpg",
+          "socials": {
+            "linkedin": "https://linkedin.com",
+            "twitter": "https://twitter.com",
+            "email": "mailto:rohit@rankpilot.com"
+          },
+          "longDescription": [
+            "Rohit Gupta believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
+            "Under his leadership, the company has helped 500+ businesses across industries improve their online presence, generate quality leads, and achieve sustainable growth."
+          ],
+          "quote": "My goal is to build digital solutions that not only deliver results today but also create opportunities for tomorrow.",
+          "experienceBadge": {
+            "value": "10+",
+            "text": "Years of\\nExperience"
+          },
+          "subtitle": "Visionary Leader | Digital Growth Strategist",
+          "strengths": [
+            {
+              "icon": "Users",
+              "label": "Strategic Leadership"
+            },
+            {
+              "icon": "TrendingUp",
+              "label": "Business Growth"
+            },
+            {
+              "icon": "Lightbulb",
+              "label": "Innovation Driven"
+            },
+            {
+              "icon": "Handshake",
+              "label": "Client Success"
+            }
+          ],
+          "coreExpertise": [
+            "Digital Strategy",
+            "Team Leadership",
+            "SEO & Performance Marketing",
+            "Client Relationship Management",
+            "Business Development",
+            "Market Trends & Analysis"
+          ],
+          "education": [
+            {
+              "icon": "GraduationCap",
+              "degree": "MBA – Marketing",
+              "institution": "IIM Ahmedabad"
+            },
+            {
+              "icon": "Award",
+              "degree": "Google Ads Certified",
+              "institution": "Google"
+            }
+          ]
+        },
+        {
+          "id": "kavya-nair",
+          "name": "Kavya Nair",
+          "role": "Social Media Lead",
+          "description": "Builds vibrant online communities and trending social media campaigns.",
+          "image": "/images/team_04.jpg",
+          "socials": {
+            "linkedin": "https://linkedin.com",
+            "twitter": "https://twitter.com",
+            "email": "mailto:kavya@rankpilot.com"
+          },
+          "longDescription": [
+            "Kavya Nair believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
+            "Under his leadership, the company has helped 500+ businesses across industries improve their online presence, generate quality leads, and achieve sustainable growth."
+          ],
+          "quote": "My goal is to build digital solutions that not only deliver results today but also create opportunities for tomorrow.",
+          "experienceBadge": {
+            "value": "10+",
+            "text": "Years of\\nExperience"
+          },
+          "subtitle": "Visionary Leader | Digital Growth Strategist",
+          "strengths": [
+            {
+              "icon": "Users",
+              "label": "Strategic Leadership"
+            },
+            {
+              "icon": "TrendingUp",
+              "label": "Business Growth"
+            },
+            {
+              "icon": "Lightbulb",
+              "label": "Innovation Driven"
+            },
+            {
+              "icon": "Handshake",
+              "label": "Client Success"
+            }
+          ],
+          "coreExpertise": [
+            "Digital Strategy",
+            "Team Leadership",
+            "SEO & Performance Marketing",
+            "Client Relationship Management",
+            "Business Development",
+            "Market Trends & Analysis"
+          ],
+          "education": [
+            {
+              "icon": "GraduationCap",
+              "degree": "MBA – Marketing",
+              "institution": "IIM Ahmedabad"
+            },
+            {
+              "icon": "Award",
+              "degree": "Google Ads Certified",
+              "institution": "Google"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "blogDetails": {
+    "categories": [
+      {
+        "name": "Digital Marketing",
+        "slug": "digital-marketing",
+        "count": 12
       },
       {
-        "title": "Other",
-        "links": [
+        "name": "SEO",
+        "slug": "seo",
+        "count": 8
+      },
+      {
+        "name": "Social Media",
+        "slug": "social-media",
+        "count": 10
+      },
+      {
+        "name": "Content Marketing",
+        "slug": "content-marketing",
+        "count": 7
+      },
+      {
+        "name": "Paid Advertising",
+        "slug": "paid-advertising",
+        "count": 6
+      },
+      {
+        "name": "Email Marketing",
+        "slug": "email-marketing",
+        "count": 5
+      },
+      {
+        "name": "Analytics & Data",
+        "slug": "analytics-data",
+        "count": 4
+      },
+      {
+        "name": "Marketing Strategy",
+        "slug": "marketing-strategy",
+        "count": 9
+      }
+    ],
+    "recentPosts": [
+      {
+        "title": "Stay Ahead with Expert Insight & Industry Trends",
+        "date": "Jan 10, 2026",
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+        "link": "/blog/stay-ahead-with-expert-insight"
+      },
+      {
+        "title": "Unlocking Business Potential: Expert Insights & Strategies",
+        "date": "Jan 08, 2026",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+        "link": "/blog/unlocking-business-potential"
+      },
+      {
+        "title": "Explore our latest articles for actionable strategies, industry",
+        "date": "Jan 05, 2026",
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+        "link": "/blog/explore-latest-articles"
+      },
+      {
+        "title": "Top Content Marketing Trends to Watch",
+        "date": "Dec 28, 2025",
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+        "link": "/blog/stay-ahead-with-expert-insight"
+      },
+      {
+        "title": "A Beginner's Guide to Google Ads",
+        "date": "Dec 20, 2025",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+        "link": "/blog/unlocking-business-potential"
+      }
+    ]
+  },
+  "caseStudiesPage": {
+    "subtitle": "CASE STUDIES",
+    "headline": {
+      "part1": "Real Strategies.",
+      "highlight": "Real Results."
+    },
+    "description": "Explore how we've helped businesses across industries grow, scale, and achieve their goals with data-driven digital marketing solutions.",
+    "items": [
+      {
+        "id": "lifestyle-brand-ecommerce",
+        "slug": "boosting-online-sales-lifestyle-brand",
+        "category": "E-Commerce",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=80",
+        "title": "Boosting Online Sales for a Lifestyle Brand",
+        "description": "Helped a lifestyle e-commerce brand improve SEO visibility and conversion rates, resulting in higher traffic and increased online sales.",
+        "metrics": [
           {
-            "label": "Sitemap",
-            "url": "/sitemap"
+            "value": "+220%",
+            "label": "Organic Traffic"
           },
           {
-            "label": "404 Page",
-            "url": "/not-found-demo"
+            "value": "+150%",
+            "label": "Online Sales"
+          },
+          {
+            "value": "3.8x",
+            "label": "ROI"
           }
-        ]
+        ],
+        "details": {
+          "aboutLabel": "ABOUT THE CLIENT",
+          "aboutTitle": "A Modern Home Decor Brand",
+          "aboutDescription": [
+            "HomeNest is a modern home decor brand offering stylish furniture and lifestyle products through their e-commerce platform. Despite having a strong product range, the brand struggled to gain visibility and convert website visitors into customers.",
+            "They approached RankPilot to improve their online presence, increase organic traffic, and drive consistent sales growth through a complete digital marketing strategy."
+          ],
+          "infoCards": [
+            {
+              "icon": "Building2",
+              "label": "Industry",
+              "value": "Home Decor"
+            },
+            {
+              "icon": "ShoppingBag",
+              "label": "Business Type",
+              "value": "E-Commerce"
+            },
+            {
+              "icon": "MapPin",
+              "label": "Location",
+              "value": "India"
+            }
+          ],
+          "challengeLabel": "THE CHALLENGE",
+          "challengeTitle": "Key Challenges",
+          "challengeDescription": "The brand faced several digital challenges that limited growth:",
+          "challenges": [
+            "Low visibility on search engines",
+            "Limited organic traffic",
+            "High competition in the home decor niche",
+            "Lack of a strong digital marketing strategy"
+          ],
+          "solutionLabel": "OUR SOLUTION",
+          "solutionTitle": "Our Approach",
+          "solutions": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improved website structure, keywords, and content for better rankings."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Google Ads",
+              "description": "Ran targeted campaigns to drive high-intent traffic and sales."
+            },
+            {
+              "icon": "FileText",
+              "title": "Content Marketing",
+              "description": "Created blogs and guides to attract and educate customers."
+            },
+            {
+              "icon": "TrendingUp",
+              "title": "Conversion Optimization",
+              "description": "Optimized product pages and checkout flow to increase sales."
+            }
+          ],
+          "resultsLabel": "THE RESULTS",
+          "resultsTitle": "Remarkable Growth in 6 Months",
+          "resultStats": [
+            {
+              "icon": "BarChart3",
+              "value": "+220%",
+              "label": "Organic Traffic"
+            },
+            {
+              "icon": "ShoppingCart",
+              "value": "+150%",
+              "label": "Online Sales"
+            },
+            {
+              "icon": "Users",
+              "value": "+120%",
+              "label": "New Customers"
+            },
+            {
+              "icon": "LineChart",
+              "value": "3.8x",
+              "label": "Return on Investment"
+            }
+          ],
+          "galleryLabel": "PROJECT GALLERY",
+          "galleryTitle": "A Closer Look",
+          "gallery": [
+            "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+          ],
+          "feedbackLabel": "CLIENT FEEDBACK",
+          "feedbackTitle": "What the Client Says",
+          "feedback": "RankPilot completely transformed our online presence. Within a few months, we saw a massive increase in traffic and sales. Their team is professional, strategic, and truly result-driven.",
+          "client": {
+            "name": "Rahul Mehta",
+            "role": "Founder, HomeNest",
+            "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+          }
+        }
+      },
+      {
+        "id": "saas-signups",
+        "slug": "growing-signups-saas-platform",
+        "category": "SaaS",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=80",
+        "title": "Growing Sign-Ups for a SaaS Platform",
+        "description": "Developed a complete digital strategy to increase brand awareness, generate quality leads, and boost free trial sign-ups for a SaaS company.",
+        "metrics": [
+          {
+            "value": "+180%",
+            "label": "Website Traffic"
+          },
+          {
+            "value": "+95%",
+            "label": "Free Trials"
+          },
+          {
+            "value": "4.2x",
+            "label": "ROI"
+          }
+        ],
+        "details": {
+          "aboutLabel": "ABOUT THE CLIENT",
+          "aboutTitle": "Growing Sign-Ups for a SaaS Platform",
+          "aboutDescription": [
+            "a SaaS Platform partnered with RankPilot to accelerate digital growth and improve measurable outcomes across key channels.",
+            "Developed a complete digital strategy to increase brand awareness, generate quality leads, and boost free trial sign-ups for a SaaS company."
+          ],
+          "infoCards": [
+            {
+              "icon": "Building2",
+              "label": "Industry",
+              "value": "SaaS"
+            },
+            {
+              "icon": "ShoppingBag",
+              "label": "Business Type",
+              "value": "SaaS"
+            },
+            {
+              "icon": "MapPin",
+              "label": "Location",
+              "value": "India"
+            }
+          ],
+          "challengeLabel": "THE CHALLENGE",
+          "challengeTitle": "Key Challenges",
+          "challengeDescription": "The brand faced several digital challenges that limited growth:",
+          "challenges": [
+            "Low visibility on search engines",
+            "Limited organic traffic",
+            "High competition in the home decor niche",
+            "Lack of a strong digital marketing strategy"
+          ],
+          "solutionLabel": "OUR SOLUTION",
+          "solutionTitle": "Our Approach",
+          "solutions": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improved website structure, keywords, and content for better rankings."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Google Ads",
+              "description": "Ran targeted campaigns to drive high-intent traffic and sales."
+            },
+            {
+              "icon": "FileText",
+              "title": "Content Marketing",
+              "description": "Created blogs and guides to attract and educate customers."
+            },
+            {
+              "icon": "TrendingUp",
+              "title": "Conversion Optimization",
+              "description": "Optimized product pages and checkout flow to increase sales."
+            }
+          ],
+          "resultsLabel": "THE RESULTS",
+          "resultsTitle": "Remarkable Growth in 6 Months",
+          "resultStats": [
+            {
+              "icon": "BarChart3",
+              "value": "+180%",
+              "label": "Website Traffic"
+            },
+            {
+              "icon": "ShoppingCart",
+              "value": "+95%",
+              "label": "Free Trials"
+            },
+            {
+              "icon": "Users",
+              "value": "4.2x",
+              "label": "ROI"
+            }
+          ],
+          "galleryLabel": "PROJECT GALLERY",
+          "galleryTitle": "A Closer Look",
+          "gallery": [
+            "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+          ],
+          "feedbackLabel": "CLIENT FEEDBACK",
+          "feedbackTitle": "What the Client Says",
+          "feedback": "RankPilot completely transformed our online presence. Within a few months, we saw a massive increase in traffic and sales. Their team is professional, strategic, and truly result-driven.",
+          "client": {
+            "name": "Rahul Mehta",
+            "role": "Founder, SaaS Brand",
+            "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+          }
+        }
+      },
+      {
+        "id": "healthcare-clinic",
+        "slug": "building-online-presence-clinic",
+        "category": "Healthcare",
+        "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=900&auto=format&fit=crop&q=80",
+        "title": "Building Online Presence for a Clinic",
+        "description": "Implemented local SEO and targeted campaigns to improve search visibility and help the clinic attract more patients online.",
+        "metrics": [
+          {
+            "value": "+160%",
+            "label": "Local Searches"
+          },
+          {
+            "value": "+110%",
+            "label": "Appointments"
+          },
+          {
+            "value": "3.5x",
+            "label": "ROI"
+          }
+        ],
+        "details": {
+          "aboutLabel": "ABOUT THE CLIENT",
+          "aboutTitle": "Building Online Presence for a Clinic",
+          "aboutDescription": [
+            "a Clinic partnered with RankPilot to accelerate digital growth and improve measurable outcomes across key channels.",
+            "Implemented local SEO and targeted campaigns to improve search visibility and help the clinic attract more patients online."
+          ],
+          "infoCards": [
+            {
+              "icon": "Building2",
+              "label": "Industry",
+              "value": "Healthcare"
+            },
+            {
+              "icon": "ShoppingBag",
+              "label": "Business Type",
+              "value": "Healthcare"
+            },
+            {
+              "icon": "MapPin",
+              "label": "Location",
+              "value": "India"
+            }
+          ],
+          "challengeLabel": "THE CHALLENGE",
+          "challengeTitle": "Key Challenges",
+          "challengeDescription": "The brand faced several digital challenges that limited growth:",
+          "challenges": [
+            "Low visibility on search engines",
+            "Limited organic traffic",
+            "High competition in the home decor niche",
+            "Lack of a strong digital marketing strategy"
+          ],
+          "solutionLabel": "OUR SOLUTION",
+          "solutionTitle": "Our Approach",
+          "solutions": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improved website structure, keywords, and content for better rankings."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Google Ads",
+              "description": "Ran targeted campaigns to drive high-intent traffic and sales."
+            },
+            {
+              "icon": "FileText",
+              "title": "Content Marketing",
+              "description": "Created blogs and guides to attract and educate customers."
+            },
+            {
+              "icon": "TrendingUp",
+              "title": "Conversion Optimization",
+              "description": "Optimized product pages and checkout flow to increase sales."
+            }
+          ],
+          "resultsLabel": "THE RESULTS",
+          "resultsTitle": "Remarkable Growth in 6 Months",
+          "resultStats": [
+            {
+              "icon": "BarChart3",
+              "value": "+160%",
+              "label": "Local Searches"
+            },
+            {
+              "icon": "ShoppingCart",
+              "value": "+110%",
+              "label": "Appointments"
+            },
+            {
+              "icon": "Users",
+              "value": "3.5x",
+              "label": "ROI"
+            }
+          ],
+          "galleryLabel": "PROJECT GALLERY",
+          "galleryTitle": "A Closer Look",
+          "gallery": [
+            "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+          ],
+          "feedbackLabel": "CLIENT FEEDBACK",
+          "feedbackTitle": "What the Client Says",
+          "feedback": "RankPilot completely transformed our online presence. Within a few months, we saw a massive increase in traffic and sales. Their team is professional, strategic, and truly result-driven.",
+          "client": {
+            "name": "Rahul Mehta",
+            "role": "Founder, Healthcare Brand",
+            "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+          }
+        }
+      },
+      {
+        "id": "real-estate-leads",
+        "slug": "qualified-leads-real-estate",
+        "category": "Real Estate",
+        "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&auto=format&fit=crop&q=80",
+        "title": "Generating Qualified Leads for a Real Estate Developer",
+        "description": "Created a performance-driven campaign to attract high-intent buyers and generate quality leads for a real estate project.",
+        "metrics": [
+          {
+            "value": "+200%",
+            "label": "Qualified Leads"
+          },
+          {
+            "value": "+85%",
+            "label": "Site Visits"
+          },
+          {
+            "value": "3.2x",
+            "label": "ROI"
+          }
+        ],
+        "details": {
+          "aboutLabel": "ABOUT THE CLIENT",
+          "aboutTitle": "Generating Qualified Leads for a Real Estate Developer",
+          "aboutDescription": [
+            "a Real Estate Developer partnered with RankPilot to accelerate digital growth and improve measurable outcomes across key channels.",
+            "Created a performance-driven campaign to attract high-intent buyers and generate quality leads for a real estate project."
+          ],
+          "infoCards": [
+            {
+              "icon": "Building2",
+              "label": "Industry",
+              "value": "Real Estate"
+            },
+            {
+              "icon": "ShoppingBag",
+              "label": "Business Type",
+              "value": "Real Estate"
+            },
+            {
+              "icon": "MapPin",
+              "label": "Location",
+              "value": "India"
+            }
+          ],
+          "challengeLabel": "THE CHALLENGE",
+          "challengeTitle": "Key Challenges",
+          "challengeDescription": "The brand faced several digital challenges that limited growth:",
+          "challenges": [
+            "Low visibility on search engines",
+            "Limited organic traffic",
+            "High competition in the home decor niche",
+            "Lack of a strong digital marketing strategy"
+          ],
+          "solutionLabel": "OUR SOLUTION",
+          "solutionTitle": "Our Approach",
+          "solutions": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improved website structure, keywords, and content for better rankings."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Google Ads",
+              "description": "Ran targeted campaigns to drive high-intent traffic and sales."
+            },
+            {
+              "icon": "FileText",
+              "title": "Content Marketing",
+              "description": "Created blogs and guides to attract and educate customers."
+            },
+            {
+              "icon": "TrendingUp",
+              "title": "Conversion Optimization",
+              "description": "Optimized product pages and checkout flow to increase sales."
+            }
+          ],
+          "resultsLabel": "THE RESULTS",
+          "resultsTitle": "Remarkable Growth in 6 Months",
+          "resultStats": [
+            {
+              "icon": "BarChart3",
+              "value": "+200%",
+              "label": "Qualified Leads"
+            },
+            {
+              "icon": "ShoppingCart",
+              "value": "+85%",
+              "label": "Site Visits"
+            },
+            {
+              "icon": "Users",
+              "value": "3.2x",
+              "label": "ROI"
+            }
+          ],
+          "galleryLabel": "PROJECT GALLERY",
+          "galleryTitle": "A Closer Look",
+          "gallery": [
+            "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+          ],
+          "feedbackLabel": "CLIENT FEEDBACK",
+          "feedbackTitle": "What the Client Says",
+          "feedback": "RankPilot completely transformed our online presence. Within a few months, we saw a massive increase in traffic and sales. Their team is professional, strategic, and truly result-driven.",
+          "client": {
+            "name": "Rahul Mehta",
+            "role": "Founder, Real Estate Brand",
+            "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+          }
+        }
+      },
+      {
+        "id": "education-enrollments",
+        "slug": "increasing-enrollments-learning-platform",
+        "category": "Education",
+        "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&auto=format&fit=crop&q=80",
+        "title": "Increasing Enrollments for an Online Learning Platform",
+        "description": "Used SEO, content marketing, and paid ads to increase course visibility and drive higher student enrollments.",
+        "metrics": [
+          {
+            "value": "+175%",
+            "label": "Organic Traffic"
+          },
+          {
+            "value": "+130%",
+            "label": "Enrollments"
+          },
+          {
+            "value": "4.0x",
+            "label": "ROI"
+          }
+        ],
+        "details": {
+          "aboutLabel": "ABOUT THE CLIENT",
+          "aboutTitle": "Increasing Enrollments for an Online Learning Platform",
+          "aboutDescription": [
+            "an Online Learning Platform partnered with RankPilot to accelerate digital growth and improve measurable outcomes across key channels.",
+            "Used SEO, content marketing, and paid ads to increase course visibility and drive higher student enrollments."
+          ],
+          "infoCards": [
+            {
+              "icon": "Building2",
+              "label": "Industry",
+              "value": "Education"
+            },
+            {
+              "icon": "ShoppingBag",
+              "label": "Business Type",
+              "value": "Education"
+            },
+            {
+              "icon": "MapPin",
+              "label": "Location",
+              "value": "India"
+            }
+          ],
+          "challengeLabel": "THE CHALLENGE",
+          "challengeTitle": "Key Challenges",
+          "challengeDescription": "The brand faced several digital challenges that limited growth:",
+          "challenges": [
+            "Low visibility on search engines",
+            "Limited organic traffic",
+            "High competition in the home decor niche",
+            "Lack of a strong digital marketing strategy"
+          ],
+          "solutionLabel": "OUR SOLUTION",
+          "solutionTitle": "Our Approach",
+          "solutions": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improved website structure, keywords, and content for better rankings."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Google Ads",
+              "description": "Ran targeted campaigns to drive high-intent traffic and sales."
+            },
+            {
+              "icon": "FileText",
+              "title": "Content Marketing",
+              "description": "Created blogs and guides to attract and educate customers."
+            },
+            {
+              "icon": "TrendingUp",
+              "title": "Conversion Optimization",
+              "description": "Optimized product pages and checkout flow to increase sales."
+            }
+          ],
+          "resultsLabel": "THE RESULTS",
+          "resultsTitle": "Remarkable Growth in 6 Months",
+          "resultStats": [
+            {
+              "icon": "BarChart3",
+              "value": "+175%",
+              "label": "Organic Traffic"
+            },
+            {
+              "icon": "ShoppingCart",
+              "value": "+130%",
+              "label": "Enrollments"
+            },
+            {
+              "icon": "Users",
+              "value": "4.0x",
+              "label": "ROI"
+            }
+          ],
+          "galleryLabel": "PROJECT GALLERY",
+          "galleryTitle": "A Closer Look",
+          "gallery": [
+            "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+          ],
+          "feedbackLabel": "CLIENT FEEDBACK",
+          "feedbackTitle": "What the Client Says",
+          "feedback": "RankPilot completely transformed our online presence. Within a few months, we saw a massive increase in traffic and sales. Their team is professional, strategic, and truly result-driven.",
+          "client": {
+            "name": "Rahul Mehta",
+            "role": "Founder, Education Brand",
+            "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+          }
+        }
+      },
+      {
+        "id": "restaurant-footfall",
+        "slug": "driving-footfall-restaurant-chain",
+        "category": "Local Business",
+        "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&auto=format&fit=crop&q=80",
+        "title": "Driving Footfall for a Restaurant Chain",
+        "description": "Executed a local SEO and social media strategy to increase brand awareness and drive more customers to their outlets.",
+        "metrics": [
+          {
+            "value": "+140%",
+            "label": "Local Searches"
+          },
+          {
+            "value": "+90%",
+            "label": "Footfall"
+          },
+          {
+            "value": "3.6x",
+            "label": "ROI"
+          }
+        ],
+        "details": {
+          "aboutLabel": "ABOUT THE CLIENT",
+          "aboutTitle": "Driving Footfall for a Restaurant Chain",
+          "aboutDescription": [
+            "a Restaurant Chain partnered with RankPilot to accelerate digital growth and improve measurable outcomes across key channels.",
+            "Executed a local SEO and social media strategy to increase brand awareness and drive more customers to their outlets."
+          ],
+          "infoCards": [
+            {
+              "icon": "Building2",
+              "label": "Industry",
+              "value": "Local Business"
+            },
+            {
+              "icon": "ShoppingBag",
+              "label": "Business Type",
+              "value": "Local Business"
+            },
+            {
+              "icon": "MapPin",
+              "label": "Location",
+              "value": "India"
+            }
+          ],
+          "challengeLabel": "THE CHALLENGE",
+          "challengeTitle": "Key Challenges",
+          "challengeDescription": "The brand faced several digital challenges that limited growth:",
+          "challenges": [
+            "Low visibility on search engines",
+            "Limited organic traffic",
+            "High competition in the home decor niche",
+            "Lack of a strong digital marketing strategy"
+          ],
+          "solutionLabel": "OUR SOLUTION",
+          "solutionTitle": "Our Approach",
+          "solutions": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improved website structure, keywords, and content for better rankings."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Google Ads",
+              "description": "Ran targeted campaigns to drive high-intent traffic and sales."
+            },
+            {
+              "icon": "FileText",
+              "title": "Content Marketing",
+              "description": "Created blogs and guides to attract and educate customers."
+            },
+            {
+              "icon": "TrendingUp",
+              "title": "Conversion Optimization",
+              "description": "Optimized product pages and checkout flow to increase sales."
+            }
+          ],
+          "resultsLabel": "THE RESULTS",
+          "resultsTitle": "Remarkable Growth in 6 Months",
+          "resultStats": [
+            {
+              "icon": "BarChart3",
+              "value": "+140%",
+              "label": "Local Searches"
+            },
+            {
+              "icon": "ShoppingCart",
+              "value": "+90%",
+              "label": "Footfall"
+            },
+            {
+              "icon": "Users",
+              "value": "3.6x",
+              "label": "ROI"
+            }
+          ],
+          "galleryLabel": "PROJECT GALLERY",
+          "galleryTitle": "A Closer Look",
+          "gallery": [
+            "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+          ],
+          "feedbackLabel": "CLIENT FEEDBACK",
+          "feedbackTitle": "What the Client Says",
+          "feedback": "RankPilot completely transformed our online presence. Within a few months, we saw a massive increase in traffic and sales. Their team is professional, strategic, and truly result-driven.",
+          "client": {
+            "name": "Rahul Mehta",
+            "role": "Founder, Local Business Brand",
+            "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+          }
+        }
+      }
+    ]
+  },
+  "industriesPage": {
+
+    "subtitle": "INDUSTRY WE SERVE",
+    "headline": {
+      "part1": "Digital Solutions for",
+      "highlight": "Every Industry"
+    },
+    "description": "We help businesses across industries grow with customized digital marketing strategies designed to deliver real results.",
+    "items": [
+      {
+        "slug": "ecommerce",
+        "title": "E-Commerce",
+        "icon": "ShoppingCart",
+        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&auto=format&fit=crop&q=80",
+        "description": "Drive more traffic, increase conversions, and boost online sales with data-driven digital strategies.",
+        "details": {
+          "overviewLabel": "INDUSTRY OVERVIEW",
+          "overviewTitle": "The E-Commerce Opportunity",
+          "overviewDescription": "E-commerce is growing rapidly, and customers expect seamless online shopping experiences. Brands need strong digital strategies to stand out, attract traffic, and convert visitors into loyal customers.",
+          "features": [
+            {
+              "icon": "Users",
+              "title": "Growing Digital Buyers",
+              "description": "More customers prefer shopping online every year."
+            },
+            {
+              "icon": "Target",
+              "title": "Competitive Marketplace",
+              "description": "Brands need strong visibility to stay ahead."
+            },
+            {
+              "icon": "Share2",
+              "title": "Multi-Channel Presence",
+              "description": "Success depends on website + marketplace + social."
+            },
+            {
+              "icon": "BarChart3",
+              "title": "Data-Driven Growth",
+              "description": "Smart insights help improve sales and ROI."
+            }
+          ],
+          "sideCard": {
+            "title": "Transforming Online Stores into Successful Brands",
+            "description": "From strategy to execution, we help e-commerce businesses grow, engage, and retain customers.",
+            "points": [
+              "Increase website traffic",
+              "Generate quality leads & sales",
+              "Improve brand visibility",
+              "Build long-term customer loyalty"
+            ],
+            "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=900&auto=format&fit=crop&q=80"
+          },
+          "servicesLabel": "OUR SERVICES",
+          "servicesTitle": "How We Help E-Commerce Brands Grow",
+          "services": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improve search rankings and drive organic traffic to your online store."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Paid Advertising",
+              "description": "Run high-performing Google Ads and social media campaigns."
+            },
+            {
+              "icon": "ShoppingBag",
+              "title": "Marketplace Optimization",
+              "description": "Increase visibility and sales on Amazon, Flipkart and other marketplaces."
+            },
+            {
+              "icon": "PieChart",
+              "title": "Conversion Optimization",
+              "description": "Enhance user experience to turn visitors into loyal customers."
+            }
+          ],
+          "processLabel": "OUR PROCESS",
+          "processTitle": "A Strategic Approach to E-Commerce Growth",
+          "process": [
+            {
+              "number": "01",
+              "icon": "FilePenLine",
+              "title": "Analyze",
+              "description": "Understand your business, competition, and goals."
+            },
+            {
+              "number": "02",
+              "icon": "Target",
+              "title": "Plan",
+              "description": "Create a customized digital strategy."
+            },
+            {
+              "number": "03",
+              "icon": "Settings",
+              "title": "Execute",
+              "description": "Implement strategies across channels."
+            },
+            {
+              "number": "04",
+              "icon": "BarChart3",
+              "title": "Grow",
+              "description": "Monitor performance and scale results."
+            }
+          ],
+          "overviewExtra": "From product discovery to checkout, customers expect fast, trustworthy online experiences. A strong mix of SEO, paid ads, marketplace optimization, and conversion-focused design helps brands stand out, win more sales, and build long-term loyalty in a crowded digital market."
+        }
+      },
+      {
+        "slug": "healthcare",
+        "title": "Healthcare",
+        "icon": "HeartPulse",
+        "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&auto=format&fit=crop&q=80",
+        "description": "Build trust and attract more patients with local SEO, content marketing, and targeted campaigns.",
+        "details": {
+          "overviewLabel": "INDUSTRY OVERVIEW",
+          "overviewTitle": "The Healthcare Opportunity",
+          "overviewDescription": "Build trust and attract more patients with local SEO, content marketing, and targeted campaigns.",
+          "features": [
+            {
+              "icon": "Users",
+              "title": "Growing Digital Buyers",
+              "description": "More customers prefer shopping online every year."
+            },
+            {
+              "icon": "Target",
+              "title": "Competitive Marketplace",
+              "description": "Brands need strong visibility to stay ahead."
+            },
+            {
+              "icon": "Share2",
+              "title": "Multi-Channel Presence",
+              "description": "Success depends on website + marketplace + social."
+            },
+            {
+              "icon": "BarChart3",
+              "title": "Data-Driven Growth",
+              "description": "Smart insights help improve sales and ROI."
+            }
+          ],
+          "sideCard": {
+            "title": "Transforming Healthcare Businesses into Growth Brands",
+            "description": "From strategy to execution, we help healthcare businesses grow, engage, and retain customers.",
+            "points": [
+              "Increase website traffic",
+              "Generate quality leads & sales",
+              "Improve brand visibility",
+              "Build long-term customer loyalty"
+            ],
+            "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+          },
+          "servicesLabel": "OUR SERVICES",
+          "servicesTitle": "How We Help Healthcare Brands Grow",
+          "services": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improve search rankings and drive organic traffic to your online store."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Paid Advertising",
+              "description": "Run high-performing Google Ads and social media campaigns."
+            },
+            {
+              "icon": "ShoppingBag",
+              "title": "Marketplace Optimization",
+              "description": "Increase visibility and sales on Amazon, Flipkart and other marketplaces."
+            },
+            {
+              "icon": "PieChart",
+              "title": "Conversion Optimization",
+              "description": "Enhance user experience to turn visitors into loyal customers."
+            }
+          ],
+          "processLabel": "OUR PROCESS",
+          "processTitle": "A Strategic Approach to Healthcare Growth",
+          "process": [
+            {
+              "number": "01",
+              "icon": "FilePenLine",
+              "title": "Analyze",
+              "description": "Understand your business, competition, and goals."
+            },
+            {
+              "number": "02",
+              "icon": "Target",
+              "title": "Plan",
+              "description": "Create a customized digital strategy."
+            },
+            {
+              "number": "03",
+              "icon": "Settings",
+              "title": "Execute",
+              "description": "Implement strategies across channels."
+            },
+            {
+              "number": "04",
+              "icon": "BarChart3",
+              "title": "Grow",
+              "description": "Monitor performance and scale results."
+            }
+          ],
+          "overviewExtra": "Patients increasingly search online before choosing a clinic or healthcare provider. Local SEO, trusted content, and targeted campaigns help you build credibility, improve discovery, and convert more appointment inquiries into booked consultations."
+        }
+      },
+      {
+        "slug": "real-estate",
+        "title": "Real Estate",
+        "icon": "Building2",
+        "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&auto=format&fit=crop&q=80",
+        "description": "Generate high-quality leads and increase property inquiries with performance marketing.",
+        "details": {
+          "overviewLabel": "INDUSTRY OVERVIEW",
+          "overviewTitle": "The Real Estate Opportunity",
+          "overviewDescription": "Generate high-quality leads and increase property inquiries with performance marketing.",
+          "features": [
+            {
+              "icon": "Users",
+              "title": "Growing Digital Buyers",
+              "description": "More customers prefer shopping online every year."
+            },
+            {
+              "icon": "Target",
+              "title": "Competitive Marketplace",
+              "description": "Brands need strong visibility to stay ahead."
+            },
+            {
+              "icon": "Share2",
+              "title": "Multi-Channel Presence",
+              "description": "Success depends on website + marketplace + social."
+            },
+            {
+              "icon": "BarChart3",
+              "title": "Data-Driven Growth",
+              "description": "Smart insights help improve sales and ROI."
+            }
+          ],
+          "sideCard": {
+            "title": "Transforming Real Estate Businesses into Growth Brands",
+            "description": "From strategy to execution, we help real estate businesses grow, engage, and retain customers.",
+            "points": [
+              "Increase website traffic",
+              "Generate quality leads & sales",
+              "Improve brand visibility",
+              "Build long-term customer loyalty"
+            ],
+            "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+          },
+          "servicesLabel": "OUR SERVICES",
+          "servicesTitle": "How We Help Real Estate Brands Grow",
+          "services": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improve search rankings and drive organic traffic to your online store."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Paid Advertising",
+              "description": "Run high-performing Google Ads and social media campaigns."
+            },
+            {
+              "icon": "ShoppingBag",
+              "title": "Marketplace Optimization",
+              "description": "Increase visibility and sales on Amazon, Flipkart and other marketplaces."
+            },
+            {
+              "icon": "PieChart",
+              "title": "Conversion Optimization",
+              "description": "Enhance user experience to turn visitors into loyal customers."
+            }
+          ],
+          "processLabel": "OUR PROCESS",
+          "processTitle": "A Strategic Approach to Real Estate Growth",
+          "process": [
+            {
+              "number": "01",
+              "icon": "FilePenLine",
+              "title": "Analyze",
+              "description": "Understand your business, competition, and goals."
+            },
+            {
+              "number": "02",
+              "icon": "Target",
+              "title": "Plan",
+              "description": "Create a customized digital strategy."
+            },
+            {
+              "number": "03",
+              "icon": "Settings",
+              "title": "Execute",
+              "description": "Implement strategies across channels."
+            },
+            {
+              "number": "04",
+              "icon": "BarChart3",
+              "title": "Grow",
+              "description": "Monitor performance and scale results."
+            }
+          ],
+          "overviewExtra": "Buyers and investors research properties online before making decisions. High-intent ads, landing pages, and lead nurturing help developers and agencies attract serious inquiries and convert interest into site visits and closed deals."
+        }
+      },
+      {
+        "slug": "education",
+        "title": "Education",
+        "icon": "GraduationCap",
+        "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&auto=format&fit=crop&q=80",
+        "description": "Increase course enrollments and brand visibility through SEO and digital campaigns.",
+        "details": {
+          "overviewLabel": "INDUSTRY OVERVIEW",
+          "overviewTitle": "The Education Opportunity",
+          "overviewDescription": "Increase course enrollments and brand visibility through SEO and digital campaigns.",
+          "features": [
+            {
+              "icon": "Users",
+              "title": "Growing Digital Buyers",
+              "description": "More customers prefer shopping online every year."
+            },
+            {
+              "icon": "Target",
+              "title": "Competitive Marketplace",
+              "description": "Brands need strong visibility to stay ahead."
+            },
+            {
+              "icon": "Share2",
+              "title": "Multi-Channel Presence",
+              "description": "Success depends on website + marketplace + social."
+            },
+            {
+              "icon": "BarChart3",
+              "title": "Data-Driven Growth",
+              "description": "Smart insights help improve sales and ROI."
+            }
+          ],
+          "sideCard": {
+            "title": "Transforming Education Businesses into Growth Brands",
+            "description": "From strategy to execution, we help education businesses grow, engage, and retain customers.",
+            "points": [
+              "Increase website traffic",
+              "Generate quality leads & sales",
+              "Improve brand visibility",
+              "Build long-term customer loyalty"
+            ],
+            "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+          },
+          "servicesLabel": "OUR SERVICES",
+          "servicesTitle": "How We Help Education Brands Grow",
+          "services": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improve search rankings and drive organic traffic to your online store."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Paid Advertising",
+              "description": "Run high-performing Google Ads and social media campaigns."
+            },
+            {
+              "icon": "ShoppingBag",
+              "title": "Marketplace Optimization",
+              "description": "Increase visibility and sales on Amazon, Flipkart and other marketplaces."
+            },
+            {
+              "icon": "PieChart",
+              "title": "Conversion Optimization",
+              "description": "Enhance user experience to turn visitors into loyal customers."
+            }
+          ],
+          "processLabel": "OUR PROCESS",
+          "processTitle": "A Strategic Approach to Education Growth",
+          "process": [
+            {
+              "number": "01",
+              "icon": "FilePenLine",
+              "title": "Analyze",
+              "description": "Understand your business, competition, and goals."
+            },
+            {
+              "number": "02",
+              "icon": "Target",
+              "title": "Plan",
+              "description": "Create a customized digital strategy."
+            },
+            {
+              "number": "03",
+              "icon": "Settings",
+              "title": "Execute",
+              "description": "Implement strategies across channels."
+            },
+            {
+              "number": "04",
+              "icon": "BarChart3",
+              "title": "Grow",
+              "description": "Monitor performance and scale results."
+            }
+          ],
+          "overviewExtra": "Students compare courses and institutes online before enrolling. SEO, content marketing, and performance campaigns help education brands increase visibility, generate quality leads, and improve enrollment conversion across programs."
+        }
+      },
+      {
+        "slug": "hospitality",
+        "title": "Hospitality",
+        "icon": "Hotel",
+        "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&auto=format&fit=crop&q=80",
+        "description": "Attract more bookings and improve brand presence with local and social strategies.",
+        "details": {
+          "overviewLabel": "INDUSTRY OVERVIEW",
+          "overviewTitle": "The Hospitality Opportunity",
+          "overviewDescription": "Attract more bookings and improve brand presence with local and social strategies.",
+          "features": [
+            {
+              "icon": "Users",
+              "title": "Growing Digital Buyers",
+              "description": "More customers prefer shopping online every year."
+            },
+            {
+              "icon": "Target",
+              "title": "Competitive Marketplace",
+              "description": "Brands need strong visibility to stay ahead."
+            },
+            {
+              "icon": "Share2",
+              "title": "Multi-Channel Presence",
+              "description": "Success depends on website + marketplace + social."
+            },
+            {
+              "icon": "BarChart3",
+              "title": "Data-Driven Growth",
+              "description": "Smart insights help improve sales and ROI."
+            }
+          ],
+          "sideCard": {
+            "title": "Transforming Hospitality Businesses into Growth Brands",
+            "description": "From strategy to execution, we help hospitality businesses grow, engage, and retain customers.",
+            "points": [
+              "Increase website traffic",
+              "Generate quality leads & sales",
+              "Improve brand visibility",
+              "Build long-term customer loyalty"
+            ],
+            "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+          },
+          "servicesLabel": "OUR SERVICES",
+          "servicesTitle": "How We Help Hospitality Brands Grow",
+          "services": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improve search rankings and drive organic traffic to your online store."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Paid Advertising",
+              "description": "Run high-performing Google Ads and social media campaigns."
+            },
+            {
+              "icon": "ShoppingBag",
+              "title": "Marketplace Optimization",
+              "description": "Increase visibility and sales on Amazon, Flipkart and other marketplaces."
+            },
+            {
+              "icon": "PieChart",
+              "title": "Conversion Optimization",
+              "description": "Enhance user experience to turn visitors into loyal customers."
+            }
+          ],
+          "processLabel": "OUR PROCESS",
+          "processTitle": "A Strategic Approach to Hospitality Growth",
+          "process": [
+            {
+              "number": "01",
+              "icon": "FilePenLine",
+              "title": "Analyze",
+              "description": "Understand your business, competition, and goals."
+            },
+            {
+              "number": "02",
+              "icon": "Target",
+              "title": "Plan",
+              "description": "Create a customized digital strategy."
+            },
+            {
+              "number": "03",
+              "icon": "Settings",
+              "title": "Execute",
+              "description": "Implement strategies across channels."
+            },
+            {
+              "number": "04",
+              "icon": "BarChart3",
+              "title": "Grow",
+              "description": "Monitor performance and scale results."
+            }
+          ],
+          "overviewExtra": "Travelers discover hotels and experiences through search and social platforms. Local visibility, engaging content, and conversion-ready booking funnels help hospitality brands attract more guests and increase direct bookings."
+        }
+      },
+      {
+        "slug": "technology",
+        "title": "Technology",
+        "icon": "Cpu",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&auto=format&fit=crop&q=80",
+        "description": "Scale product awareness and lead generation with modern digital growth strategies.",
+        "details": {
+          "overviewLabel": "INDUSTRY OVERVIEW",
+          "overviewTitle": "The Technology Opportunity",
+          "overviewDescription": "Scale product awareness and lead generation with modern digital growth strategies.",
+          "features": [
+            {
+              "icon": "Users",
+              "title": "Growing Digital Buyers",
+              "description": "More customers prefer shopping online every year."
+            },
+            {
+              "icon": "Target",
+              "title": "Competitive Marketplace",
+              "description": "Brands need strong visibility to stay ahead."
+            },
+            {
+              "icon": "Share2",
+              "title": "Multi-Channel Presence",
+              "description": "Success depends on website + marketplace + social."
+            },
+            {
+              "icon": "BarChart3",
+              "title": "Data-Driven Growth",
+              "description": "Smart insights help improve sales and ROI."
+            }
+          ],
+          "sideCard": {
+            "title": "Transforming Technology Businesses into Growth Brands",
+            "description": "From strategy to execution, we help technology businesses grow, engage, and retain customers.",
+            "points": [
+              "Increase website traffic",
+              "Generate quality leads & sales",
+              "Improve brand visibility",
+              "Build long-term customer loyalty"
+            ],
+            "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+          },
+          "servicesLabel": "OUR SERVICES",
+          "servicesTitle": "How We Help Technology Brands Grow",
+          "services": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improve search rankings and drive organic traffic to your online store."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Paid Advertising",
+              "description": "Run high-performing Google Ads and social media campaigns."
+            },
+            {
+              "icon": "ShoppingBag",
+              "title": "Marketplace Optimization",
+              "description": "Increase visibility and sales on Amazon, Flipkart and other marketplaces."
+            },
+            {
+              "icon": "PieChart",
+              "title": "Conversion Optimization",
+              "description": "Enhance user experience to turn visitors into loyal customers."
+            }
+          ],
+          "processLabel": "OUR PROCESS",
+          "processTitle": "A Strategic Approach to Technology Growth",
+          "process": [
+            {
+              "number": "01",
+              "icon": "FilePenLine",
+              "title": "Analyze",
+              "description": "Understand your business, competition, and goals."
+            },
+            {
+              "number": "02",
+              "icon": "Target",
+              "title": "Plan",
+              "description": "Create a customized digital strategy."
+            },
+            {
+              "number": "03",
+              "icon": "Settings",
+              "title": "Execute",
+              "description": "Implement strategies across channels."
+            },
+            {
+              "number": "04",
+              "icon": "BarChart3",
+              "title": "Grow",
+              "description": "Monitor performance and scale results."
+            }
+          ],
+          "overviewExtra": "Tech brands need clear positioning and consistent demand generation. Content, SEO, and multi-channel campaigns help SaaS and tech companies build awareness, capture qualified leads, and accelerate pipeline growth."
+        }
+      },
+      {
+        "slug": "food-beverage",
+        "title": "Food & Beverage",
+        "icon": "UtensilsCrossed",
+        "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+        "description": "Increase footfall and online orders with local SEO and engaging social campaigns.",
+        "details": {
+          "overviewLabel": "INDUSTRY OVERVIEW",
+          "overviewTitle": "The Food & Beverage Opportunity",
+          "overviewDescription": "Increase footfall and online orders with local SEO and engaging social campaigns.",
+          "features": [
+            {
+              "icon": "Users",
+              "title": "Growing Digital Buyers",
+              "description": "More customers prefer shopping online every year."
+            },
+            {
+              "icon": "Target",
+              "title": "Competitive Marketplace",
+              "description": "Brands need strong visibility to stay ahead."
+            },
+            {
+              "icon": "Share2",
+              "title": "Multi-Channel Presence",
+              "description": "Success depends on website + marketplace + social."
+            },
+            {
+              "icon": "BarChart3",
+              "title": "Data-Driven Growth",
+              "description": "Smart insights help improve sales and ROI."
+            }
+          ],
+          "sideCard": {
+            "title": "Transforming Food & Beverage Businesses into Growth Brands",
+            "description": "From strategy to execution, we help food & beverage businesses grow, engage, and retain customers.",
+            "points": [
+              "Increase website traffic",
+              "Generate quality leads & sales",
+              "Improve brand visibility",
+              "Build long-term customer loyalty"
+            ],
+            "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+          },
+          "servicesLabel": "OUR SERVICES",
+          "servicesTitle": "How We Help Food & Beverage Brands Grow",
+          "services": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improve search rankings and drive organic traffic to your online store."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Paid Advertising",
+              "description": "Run high-performing Google Ads and social media campaigns."
+            },
+            {
+              "icon": "ShoppingBag",
+              "title": "Marketplace Optimization",
+              "description": "Increase visibility and sales on Amazon, Flipkart and other marketplaces."
+            },
+            {
+              "icon": "PieChart",
+              "title": "Conversion Optimization",
+              "description": "Enhance user experience to turn visitors into loyal customers."
+            }
+          ],
+          "processLabel": "OUR PROCESS",
+          "processTitle": "A Strategic Approach to Food & Beverage Growth",
+          "process": [
+            {
+              "number": "01",
+              "icon": "FilePenLine",
+              "title": "Analyze",
+              "description": "Understand your business, competition, and goals."
+            },
+            {
+              "number": "02",
+              "icon": "Target",
+              "title": "Plan",
+              "description": "Create a customized digital strategy."
+            },
+            {
+              "number": "03",
+              "icon": "Settings",
+              "title": "Execute",
+              "description": "Implement strategies across channels."
+            },
+            {
+              "number": "04",
+              "icon": "BarChart3",
+              "title": "Grow",
+              "description": "Monitor performance and scale results."
+            }
+          ],
+          "overviewExtra": "From local discovery to online ordering, food brands need visibility where customers are searching and scrolling. Local SEO, social engagement, and conversion-focused campaigns help increase footfall, delivery orders, and repeat customers."
+        }
+      },
+      {
+        "slug": "manufacturing",
+        "title": "Manufacturing",
+        "icon": "Factory",
+        "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&auto=format&fit=crop&q=80",
+        "description": "Generate B2B leads and strengthen brand authority with targeted digital marketing.",
+        "details": {
+          "overviewLabel": "INDUSTRY OVERVIEW",
+          "overviewTitle": "The Manufacturing Opportunity",
+          "overviewDescription": "Generate B2B leads and strengthen brand authority with targeted digital marketing.",
+          "features": [
+            {
+              "icon": "Users",
+              "title": "Growing Digital Buyers",
+              "description": "More customers prefer shopping online every year."
+            },
+            {
+              "icon": "Target",
+              "title": "Competitive Marketplace",
+              "description": "Brands need strong visibility to stay ahead."
+            },
+            {
+              "icon": "Share2",
+              "title": "Multi-Channel Presence",
+              "description": "Success depends on website + marketplace + social."
+            },
+            {
+              "icon": "BarChart3",
+              "title": "Data-Driven Growth",
+              "description": "Smart insights help improve sales and ROI."
+            }
+          ],
+          "sideCard": {
+            "title": "Transforming Manufacturing Businesses into Growth Brands",
+            "description": "From strategy to execution, we help manufacturing businesses grow, engage, and retain customers.",
+            "points": [
+              "Increase website traffic",
+              "Generate quality leads & sales",
+              "Improve brand visibility",
+              "Build long-term customer loyalty"
+            ],
+            "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+          },
+          "servicesLabel": "OUR SERVICES",
+          "servicesTitle": "How We Help Manufacturing Brands Grow",
+          "services": [
+            {
+              "icon": "Search",
+              "title": "SEO Optimization",
+              "description": "Improve search rankings and drive organic traffic to your online store."
+            },
+            {
+              "icon": "Megaphone",
+              "title": "Paid Advertising",
+              "description": "Run high-performing Google Ads and social media campaigns."
+            },
+            {
+              "icon": "ShoppingBag",
+              "title": "Marketplace Optimization",
+              "description": "Increase visibility and sales on Amazon, Flipkart and other marketplaces."
+            },
+            {
+              "icon": "PieChart",
+              "title": "Conversion Optimization",
+              "description": "Enhance user experience to turn visitors into loyal customers."
+            }
+          ],
+          "processLabel": "OUR PROCESS",
+          "processTitle": "A Strategic Approach to Manufacturing Growth",
+          "process": [
+            {
+              "number": "01",
+              "icon": "FilePenLine",
+              "title": "Analyze",
+              "description": "Understand your business, competition, and goals."
+            },
+            {
+              "number": "02",
+              "icon": "Target",
+              "title": "Plan",
+              "description": "Create a customized digital strategy."
+            },
+            {
+              "number": "03",
+              "icon": "Settings",
+              "title": "Execute",
+              "description": "Implement strategies across channels."
+            },
+            {
+              "number": "04",
+              "icon": "BarChart3",
+              "title": "Grow",
+              "description": "Monitor performance and scale results."
+            }
+          ],
+          "overviewExtra": "B2B buyers research suppliers online before requesting quotes. Strong digital presence, targeted outreach, and educational content help manufacturing brands generate qualified leads and build authority in competitive markets."
+        }
       }
     ]
   }

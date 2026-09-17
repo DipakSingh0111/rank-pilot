@@ -11,6 +11,7 @@ import {
   BarChart2,
 } from "lucide-react";
 import data from "../../data/data.json";
+import Reveal from "./common/Reveal";
 
 const iconMap: Record<string, React.ElementType> = {
   Lightbulb,
@@ -20,7 +21,7 @@ const iconMap: Record<string, React.ElementType> = {
   BarChart2,
 };
 
-export default function AboutSection() {
+export default function AboutSection({ showCTA = true }: { showCTA?: boolean } = {}) {
   const { aboutUs } = data;
   const features = aboutUs.features.map((f) => ({
     ...f,
@@ -28,7 +29,7 @@ export default function AboutSection() {
   }));
 
   return (
-    <section className="relative w-full bg-white pt-16 md:pt-24 pb-8 md:pb-12 px-8 pl-14 md:px-12 md:pl-24 lg:px-16 lg:pl-28 xl:px-20 xl:pl-32 overflow-hidden">
+    <section className="relative w-full bg-white pt-12 pb-6 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12 site-pad overflow-hidden" id="about">
       {/* Background Decorative Elements */}
       {/* Right side light blue abstract arrow/shape */}
       <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-[#f0f7ff] opacity-60 rounded-full blur-[100px] pointer-events-none" />
@@ -36,21 +37,14 @@ export default function AboutSection() {
       {/* Left side soft light blue blob behind images */}
       <div className="absolute top-10 left-0 w-[500px] h-[500px] bg-[#f0f7ff] rounded-[80px] -rotate-12 -z-10" />
 
-      {/* Dot Pattern on the far left */}
-      <div className="absolute top-40 left-6 hidden xl:grid grid-cols-2 gap-3 opacity-60 pointer-events-none z-0">
-        {[...Array(12)].map((_, i) => (
-          <div key={i} className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-        ))}
-      </div>
-
       <div className="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 xl:gap-20 items-stretch">
         {/* Left Column: Image Gallery Grid */}
-        <div className="lg:col-span-6 xl:col-span-6 relative z-10 h-full flex flex-col justify-center">
+        <Reveal direction="left" className="lg:col-span-6 xl:col-span-6 relative z-10 h-full flex flex-col justify-center">
           {/* Background Shape */}
-          <div className="absolute top-4 -bottom-8 -left-6 md:-left-12 w-[85%] bg-[#f0f7ff] rounded-[40px] -z-10" />
+          <div className="absolute top-4 -bottom-8 left-0 w-[85%] bg-[#f0f7ff] rounded-[40px] -z-10" />
 
           {/* Dot Pattern */}
-          <div className="absolute top-16 -left-2 md:-left-6 grid grid-cols-3 gap-3 z-0">
+          <div className="absolute top-16 left-4 grid grid-cols-3 gap-3 z-0">
             {[...Array(15)].map((_, i) => (
               <div
                 key={i}
@@ -137,10 +131,10 @@ export default function AboutSection() {
               </p>
             </div>
           </div>
-        </div>
+        </Reveal>
 
         {/* Right Column: About Content */}
-        <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-between pt-10 lg:pt-0 py-2">
+        <Reveal direction="right" className="lg:col-span-6 xl:col-span-6 flex flex-col justify-between pt-10 lg:pt-0 py-2">
           <div className="space-y-4">
             {/* Badge Tag */}
             <div className="inline-block px-4 py-1.5 bg-[#f0f7ff] text-blue-600 rounded-full text-[13px] font-bold">
@@ -207,16 +201,18 @@ export default function AboutSection() {
           </div>
 
           {/* CTA Button */}
-          <div className="pt-6">
-            <Link
-              href={aboutUs.cta.url}
-              className="inline-flex items-center justify-center gap-2 bg-[#0088ff] hover:bg-[#0070df] text-white font-semibold text-[15px] px-8 py-3.5 rounded-full shadow-[0_8px_20px_-6px_rgba(0,136,255,0.5)] transition-all duration-300 hover:-translate-y-0.5 group"
-            >
-              <span>{aboutUs.cta.label}</span>
-              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-            </Link>
-          </div>
-        </div>
+          {showCTA && (
+            <div className="pt-6">
+              <Link
+                href={aboutUs.cta.url}
+                className="inline-flex items-center justify-center gap-2 bg-[#0088ff] hover:bg-[#0070df] text-white font-semibold text-[15px] px-8 py-3.5 rounded-full shadow-[0_8px_20px_-6px_rgba(0,136,255,0.5)] transition-all duration-300 hover:-translate-y-0.5 group"
+              >
+                <span>{aboutUs.cta.label}</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </Link>
+            </div>
+          )}
+        </Reveal>
       </div>
     </section>
   );

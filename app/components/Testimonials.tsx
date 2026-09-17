@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { Star, ArrowLeft, ArrowRight, Quote } from "lucide-react";
 import { motion } from "framer-motion";
 import data from "../../data/data.json";
+import Reveal from "./common/Reveal";
 
 export default function Testimonials() {
   const { testimonials } = data;
@@ -28,10 +29,10 @@ export default function Testimonials() {
   };
 
   return (
-    <section className="relative w-full bg-[#f8fbff] pt-12 md:pt-16 pb-16 md:pb-24 px-6 md:px-12 xl:px-16 overflow-hidden">
+    <section className="relative w-full bg-[#f8fbff] pt-12 md:pt-16 pb-16 md:pb-24 site-pad overflow-hidden">
       <div className="max-w-[1400px] mx-auto">
         {/* Header Section */}
-        <div className="text-center max-w-2xl mx-auto mb-16 space-y-4">
+        <Reveal className="text-center max-w-2xl mx-auto mb-16 space-y-4">
           {/* Pill Badge */}
           <div className="inline-block px-4 py-1.5 bg-[#e8f3ff] text-[#0066ff] rounded-full text-[13px] font-bold">
             {testimonials.badge}
@@ -49,10 +50,10 @@ export default function Testimonials() {
           <p className="text-slate-500 text-[15px] leading-relaxed font-medium pt-2">
             {testimonials.description}
           </p>
-        </div>
+        </Reveal>
 
         {/* Testimonial Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch relative z-10 px-4 md:px-8 xl:px-16">
+        <div className="flex md:grid overflow-x-auto snap-x snap-mandatory scroll-smooth scrollbar-hide md:overflow-visible gap-6 md:grid-cols-3 items-stretch relative z-10 pb-8 md:pb-0 px-4 md:px-0 -mx-4 md:mx-0">
           {items.map((itemIndex, i) => {
             const item = list[itemIndex];
             const isFeatured = i === 1; // Center item
@@ -65,7 +66,7 @@ export default function Testimonials() {
                 animate={{ opacity: 1 }}
                 transition={{ type: "spring", stiffness: 300, damping: 30 }}
                 onClick={() => goToSlide(itemIndex)}
-                className={`cursor-pointer rounded-[20px] p-8 xl:p-10 flex flex-col justify-between transition-colors duration-500 relative ${
+                className={`snap-center shrink-0 w-[85vw] md:w-auto cursor-pointer rounded-[20px] p-8 xl:p-10 flex flex-col justify-between transition-colors duration-500 relative ${
                   isFeatured
                     ? "bg-[#0a192f] shadow-[0_20px_50px_-15px_rgba(0,0,0,0.2)] z-20"
                     : "bg-white border border-slate-100 shadow-[0_5px_15px_-5px_rgba(0,0,0,0.02)] hover:shadow-md"
@@ -142,7 +143,7 @@ export default function Testimonials() {
         </div>
 
         {/* Bottom Controls (Arrows + Dots) */}
-        <div className="flex items-center justify-between px-4 md:px-8 xl:px-16 mt-4">
+        <div className="flex items-center justify-between mt-4">
           {/* Left Arrow Button */}
           <button
             onClick={handlePrev}

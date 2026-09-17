@@ -4,12 +4,13 @@ import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { User, Mail, Phone, Building2, ChevronDown, PhoneCall, MapPin, Building, Clock, Navigation, Share2 } from "lucide-react";
-import { FaLinkedin, FaTwitter, FaFacebook, FaInstagram, FaYoutube } from "react-icons/fa";
+import { FaLinkedin, FaFacebook, FaInstagram, FaYoutube } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import data from "../../data/data.json";
 
 const iconMap: any = {
   User, Mail, Phone, Building2, PhoneCall, MapPin, 
-  Linkedin: FaLinkedin, Twitter: FaTwitter, Facebook: FaFacebook, Instagram: FaInstagram, Youtube: FaYoutube, 
+  Linkedin: FaLinkedin, Twitter: FaXTwitter, Facebook: FaFacebook, Instagram: FaInstagram, Youtube: FaYoutube, 
   Building, Clock, Navigation
 };
 
@@ -20,14 +21,14 @@ export default function ContactSection() {
   return (
     <div className="w-full bg-[#f8fafc]">
       {/* 1. Form and Info Section */}
-      <section className="relative w-full py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+      <section className="relative w-full py-12 md:py-16 lg:py-20 site-pad overflow-hidden">
         <div className="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
           
           {/* Left: Contact Form */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6 }}
             className="bg-white p-8 lg:p-10 rounded-2xl shadow-[0_15px_40px_-15px_rgba(0,0,0,0.05)] border border-slate-100"
           >
@@ -86,7 +87,7 @@ export default function ContactSection() {
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6 }}
             className="flex flex-col justify-center"
           >
@@ -146,12 +147,12 @@ export default function ContactSection() {
       </section>
 
       {/* 2. Map Section */}
-      <section className="relative w-full px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden pb-16">
+      <section className="relative w-full site-pad overflow-hidden pb-16">
         <div className="max-w-[1400px] mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6 }}
             className="relative w-full h-[350px] md:h-[450px] rounded-3xl overflow-hidden shadow-xl"
           >
@@ -189,13 +190,13 @@ export default function ContactSection() {
       </section>
 
       {/* 3. Visit Our Office Section */}
-      <section className="relative w-full bg-white py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+      <section className="relative w-full bg-white py-16 site-pad overflow-hidden">
         <div className="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
           
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6 }}
             className="lg:col-span-4 flex flex-col justify-center"
           >
@@ -221,8 +222,8 @@ export default function ContactSection() {
                   key={idx}
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: idx * 0.1 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: idx * 0.1 }}
                   className="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm hover:shadow-[0_15px_30px_-15px_rgba(0,0,0,0.1)] transition-all flex flex-col h-full"
                 >
                   <div className="w-12 h-12 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0 mb-6">

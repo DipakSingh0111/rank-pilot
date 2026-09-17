@@ -80,8 +80,8 @@ function FooterLink({
     <motion.li
       initial={{ opacity: 0, x: -8 }}
       whileInView={{ opacity: 1, x: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.35, delay: 0.08 + index * 0.04 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: 0.08 + index * 0.04 }}
     >
       <Link
         href={href}
@@ -156,7 +156,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="relative overflow-hidden bg-[#020b1f] px-6 pb-8 pt-16 text-sm text-slate-300 md:px-12 lg:px-16">
+    <footer className="relative overflow-hidden bg-[#020b1f] site-pad pb-8 pt-16 text-sm text-slate-300">
       {/* Soft glow accents */}
       <div
         aria-hidden
@@ -168,10 +168,10 @@ export default function Footer() {
       />
 
       <div className="relative mx-auto max-w-[1400px]">
-        <div className="grid grid-cols-1 gap-12 pb-14 sm:grid-cols-2 lg:grid-cols-5 lg:gap-8 xl:gap-10">
+        <div className="grid grid-cols-2 gap-y-12 gap-x-6 pb-14 sm:grid-cols-2 lg:grid-cols-5 lg:gap-8 xl:gap-10">
           {/* Brand */}
           <motion.div
-            className="space-y-5"
+            className="space-y-5 col-span-2 lg:col-span-1"
             custom={0}
             variants={columnVariants}
             initial="hidden"
@@ -184,7 +184,7 @@ export default function Footer() {
                 alt={footer.brand.logo.alt}
                 width={280}
                 height={140}
-                className="h-[58px] w-auto object-contain object-left md:h-[68px]"
+                className="h-[58px] w-auto object-contain object-left md:h-[64px] lg:h-[68px]"
                 priority
               />
             </Link>
@@ -204,7 +204,7 @@ export default function Footer() {
                   className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#1a2f55] bg-[#0b1c3d] text-[#3b9bff] transition-colors hover:border-[#0066FF] hover:bg-[#0066FF] hover:text-white"
                   initial={{ opacity: 0, scale: 0.7 }}
                   whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, amount: 0.2 }}
                   transition={{ delay: 0.25 + idx * 0.06, duration: 0.35 }}
                   whileHover={reduceMotion ? undefined : { scale: 1.12, y: -2 }}
                   whileTap={{ scale: 0.95 }}
@@ -217,6 +217,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <motion.div
+            className="col-span-1"
             custom={1}
             variants={columnVariants}
             initial="hidden"
@@ -238,6 +239,7 @@ export default function Footer() {
 
           {/* Our Services */}
           <motion.div
+            className="col-span-1"
             custom={2}
             variants={columnVariants}
             initial="hidden"
@@ -259,6 +261,7 @@ export default function Footer() {
 
           {/* Useful Links */}
           <motion.div
+            className="col-span-1"
             custom={3}
             variants={columnVariants}
             initial="hidden"
@@ -278,8 +281,9 @@ export default function Footer() {
             </ul>
           </motion.div>
 
-          {/* Get In Touch */}
+          {/* Contact Info */}
           <motion.div
+            className="col-span-1"
             custom={4}
             variants={columnVariants}
             initial="hidden"
@@ -296,7 +300,7 @@ export default function Footer() {
                     className="flex items-start gap-3"
                     initial={{ opacity: 0, y: 10 }}
                     whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
+                    viewport={{ once: true, amount: 0.2 }}
                     transition={{ delay: 0.2 + idx * 0.08, duration: 0.4 }}
                   >
                     <motion.div
@@ -318,8 +322,8 @@ export default function Footer() {
           className="flex flex-col items-center justify-between gap-5 border-t border-[#1a2a45] pt-6 text-[12px] text-[#8b98ab] md:flex-row md:gap-4"
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.2 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
         >
           <div>{footer.bottom.copyright}</div>
           <div className="flex items-center gap-4">

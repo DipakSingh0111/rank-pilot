@@ -9,14 +9,14 @@ export default function ProjectsGrid() {
   const { projectsPage } = data as any;
 
   return (
-    <section className="relative w-full bg-white py-10 md:py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+    <section className="relative w-full bg-white py-10 md:py-16 site-pad overflow-hidden">
       <div className="max-w-[1400px] mx-auto">
         
         {/* Header Content */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
+          viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
           className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16"
         >
@@ -47,7 +47,7 @@ export default function ProjectsGrid() {
                 key={project.id}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-50px" }}
+                viewport={{ once: true, amount: 0.2, margin: "-60px" }}
                 transition={{ duration: 0.5, ease: "easeOut", delay: index * 0.1 }}
                 className="bg-white rounded-2xl border border-slate-100 shadow-[0_8px_30px_-15px_rgba(0,0,0,0.1)] hover:shadow-[0_20px_40px_-15px_rgba(0,102,255,0.15)] transition-all duration-300 flex flex-col group hover:-translate-y-2 overflow-hidden"
               >

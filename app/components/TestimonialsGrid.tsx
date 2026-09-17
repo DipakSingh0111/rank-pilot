@@ -10,13 +10,13 @@ export default function TestimonialsGrid() {
   const { testimonialsPage } = data as any;
 
   return (
-    <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 px-6 md:px-12 lg:px-16 xl:px-20 overflow-hidden">
+    <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 site-pad overflow-hidden">
       <div className="max-w-[1400px] mx-auto">
         {/* Header Content */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
+          viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
           className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16"
         >
@@ -40,20 +40,20 @@ export default function TestimonialsGrid() {
         </motion.div>
 
         {/* Grid Container */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="flex md:grid overflow-x-auto snap-x snap-mandatory scroll-smooth scrollbar-hide md:overflow-visible gap-6 md:grid-cols-2 lg:grid-cols-3 pb-8 md:pb-0 px-4 md:px-0 -mx-4 md:mx-0">
           {testimonialsPage.items.map((testimonial: any, index: number) => {
             return (
               <motion.div
                 key={testimonial.id}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-50px" }}
+                viewport={{ once: true, amount: 0.2, margin: "-60px" }}
                 transition={{
                   duration: 0.5,
                   ease: "easeOut",
                   delay: index * 0.1,
                 }}
-                className="group relative rounded-[20px] p-8 lg:p-10 flex flex-col h-full overflow-hidden shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-15px_rgba(10,25,47,0.4)] border border-slate-100 hover:border-[#0a192f] bg-white hover:bg-[#0a192f] text-[#0a192f] hover:text-white hover:-translate-y-2 transition-all duration-300"
+                className="snap-center shrink-0 w-[85vw] md:w-auto group relative rounded-[20px] p-8 lg:p-10 flex flex-col h-full overflow-hidden shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-15px_rgba(10,25,47,0.4)] border border-slate-100 hover:border-[#0a192f] bg-white hover:bg-[#0a192f] text-[#0a192f] hover:text-white hover:-translate-y-2 transition-all duration-300"
               >
                 {/* Large Background Quote Icon */}
                 <div className="absolute -bottom-4 -right-4 z-0 opacity-10">

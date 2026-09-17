@@ -21,14 +21,14 @@ export default function PricingGrid() {
   const [isYearly, setIsYearly] = useState(false);
 
   return (
-    <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 px-6 md:px-8 lg:px-12 xl:px-16 overflow-hidden">
+    <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 site-pad overflow-hidden">
       <div className="max-w-[1400px] mx-auto">
         
         {/* Header Content */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
+          viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
           className="flex flex-col items-center text-center max-w-3xl mx-auto mb-10"
         >
@@ -86,7 +86,7 @@ export default function PricingGrid() {
                 key={plan.id}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-50px" }}
+                viewport={{ once: true, amount: 0.2, margin: "-60px" }}
                 transition={{ duration: 0.5, ease: "easeOut", delay: index * 0.1 }}
                 className="group relative bg-white rounded-3xl p-8 flex flex-col border border-slate-100 shadow-[0_15px_40px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_25px_50px_-15px_rgba(10,25,47,0.3)] hover:bg-[#003399] transition-all duration-500 overflow-hidden"
               >
@@ -143,7 +143,7 @@ export default function PricingGrid() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
+          viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut", delay: 0.2 }}
           className="bg-white rounded-2xl p-6 lg:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 md:gap-4 border border-slate-100 shadow-sm"
         >

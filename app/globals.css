@@ -4,6 +4,7 @@
   --background: #ffffff;
   --foreground: #0b1220;
   --brand: #0066ff;
+  --site-header-offset: 140px;
 }
 
 @theme inline {
@@ -13,8 +14,73 @@
   --font-sans: var(--font-poppins);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Align content with header logo edge */
+.site-pad {
+  padding-left: 1.5rem; /* px-6 */
+  padding-right: 1.5rem; /* px-6 */
+}
+
+@media (min-width: 768px) {
+  .site-pad {
+    padding-left: 2.5rem; /* md:px-10 */
+    padding-right: 2.5rem; /* md:px-10 */
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-pad {
+    padding-left: 4rem; /* lg:px-16 */
+    padding-right: 4rem; /* lg:px-16 */
+  }
+}
+
+@media (min-width: 1280px) {
+  .site-pad {
+    padding-left: 5rem; /* xl:px-20 */
+    padding-right: 5rem; /* xl:px-20 */
+  }
+}
+
+.site-container {
+  width: 100%;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Sticky header: keep in-page anchors visible */
+[id] {
+  scroll-margin-top: var(--site-header-offset);
+}
+
+a,
+button,
+summary {
+  transition-property: color, background-color, border-color, opacity, transform, box-shadow, filter;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  transition-duration: 300ms;
 }

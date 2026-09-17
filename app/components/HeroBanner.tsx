@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -9,8 +10,10 @@ import {
   Users,
   Target,
   ShieldCheck,
+  X,
 } from "lucide-react";
 import data from "../../data/data.json";
+import Reveal from "./common/Reveal";
 
 const iconMap: Record<string, React.ElementType> = {
   BarChart3,
@@ -20,6 +23,7 @@ const iconMap: Record<string, React.ElementType> = {
 };
 
 export default function HeroBanner() {
+  const [isVideoOpen, setIsVideoOpen] = useState(false);
   const { heroBanner } = data;
   const features = heroBanner.features.map((f) => ({
     icon: iconMap[f.icon],
@@ -42,9 +46,9 @@ export default function HeroBanner() {
           className="h-auto w-full select-none"
         />
 
-        <div className="absolute inset-0 z-10">
-          <div className="mx-auto flex h-full w-full max-w-[1400px] items-center px-8 pl-14 md:px-12 md:pl-24 lg:px-16 lg:pl-28 xl:px-20 xl:pl-32">
-            <div className="w-[65%] max-w-[560px] space-y-4 md:space-y-5 lg:w-[50%] lg:space-y-6">
+        <div className="absolute inset-0 z-10 site-pad">
+          <div className="mx-auto flex h-full w-full max-w-[1400px] items-center">
+            <Reveal className="w-[65%] max-w-[560px] space-y-4 md:space-y-5 lg:w-[50%] lg:space-y-6">
               <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#8a94a6] lg:text-[12px]">
                 {badgePart1} <span className="mx-1 text-[#c5cad3]">|</span>{" "}
                 {badgePart2} <span className="mx-1 text-[#c5cad3]">|</span>{" "}
@@ -88,7 +92,8 @@ export default function HeroBanner() {
 
                 <button
                   type="button"
-                  className="group inline-flex items-center gap-3 text-[14px] font-semibold text-[#4b5563] transition-colors hover:text-[#0066FF] lg:text-[15px]"
+                  onClick={() => setIsVideoOpen(true)}
+                  className="group cursor-pointer inline-flex items-center gap-3 text-[14px] font-semibold text-[#4b5563] transition-colors hover:text-[#0066FF] lg:text-[15px]"
                 >
                   <span className="flex h-10 w-10 items-center justify-center rounded-full border-[1.5px] border-[#0066FF] text-[#0066FF] transition-all group-hover:bg-[#0066FF] group-hover:text-white lg:h-11 lg:w-11">
                     <Play className="ml-0.5 h-4 w-4 fill-current" />
@@ -97,7 +102,7 @@ export default function HeroBanner() {
                 </button>
               </div>
 
-              <div className="flex flex-wrap items-start gap-x-3 gap-y-3 pt-2 md:gap-x-5 md:pt-4 lg:gap-x-7 lg:pt-6">
+              <div className="flex flex-wrap items-start gap-x-4 gap-y-4 pt-4 md:gap-x-6 md:ml-4 lg:gap-x-8 lg:ml-8 lg:pt-6">
                 {features.map(({ icon: Icon, label }) => (
                   <div
                     key={label}
@@ -107,7 +112,7 @@ export default function HeroBanner() {
                       className="h-4 w-4 shrink-0 text-[#0066FF] md:h-5 md:w-5 lg:h-[22px] lg:w-[22px]"
                       strokeWidth={2}
                     />
-                    <span className="max-w-[70px] text-[10px] font-bold leading-tight text-[#0b1220] md:text-[11px] lg:text-[13px]">
+                    <span className="text-[10px] font-bold leading-tight text-[#0b1220] md:text-[11px] lg:text-[13px]">
                       {label.split(" ")[0]}
                       <br />
                       {label.split(" ").slice(1).join(" ")}
@@ -115,14 +120,14 @@ export default function HeroBanner() {
                   </div>
                 ))}
               </div>
-            </div>
+            </Reveal>
           </div>
         </div>
       </div>
 
       {/* Mobile: stacked layout so image isn't cropped */}
       <div className="flex flex-col md:hidden">
-        <div className="space-y-5 px-6 py-10">
+        <Reveal className="site-pad space-y-5 py-10">
           <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#8a94a6]">
             {badgePart1} <span className="mx-1 text-[#c5cad3]">|</span>{" "}
             {badgePart2} <span className="mx-1 text-[#c5cad3]">|</span>{" "}
@@ -166,7 +171,8 @@ export default function HeroBanner() {
 
             <button
               type="button"
-              className="inline-flex w-fit items-center gap-3 text-[15px] font-semibold text-[#4b5563]"
+              onClick={() => setIsVideoOpen(true)}
+              className="cursor-pointer inline-flex w-fit items-center gap-3 text-[15px] font-semibold text-[#4b5563]"
             >
               <span className="flex h-11 w-11 items-center justify-center rounded-full border-[1.5px] border-[#0066FF] text-[#0066FF]">
                 <Play className="ml-0.5 h-4 w-4 fill-current" />
@@ -188,7 +194,7 @@ export default function HeroBanner() {
               </div>
             ))}
           </div>
-        </div>
+        </Reveal>
 
         <div className="relative w-full">
           <Image
@@ -203,6 +209,27 @@ export default function HeroBanner() {
           />
         </div>
       </div>
+
+      {/* Video Modal Overlay */}
+      {isVideoOpen && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 px-4 backdrop-blur-sm">
+          <button
+            onClick={() => setIsVideoOpen(false)}
+            className="cursor-pointer absolute right-4 top-4 rounded-full bg-white/10 p-2 text-white transition-colors hover:bg-white/20 md:right-8 md:top-8"
+          >
+            <X className="h-6 w-6" />
+          </button>
+          
+          <div className="relative aspect-video w-full max-w-5xl overflow-hidden rounded-xl bg-black shadow-2xl">
+            <video
+              src="/images/video.mp4"
+              controls
+              autoPlay
+              className="h-full w-full object-contain"
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 }

@@ -9,6 +9,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import data from "../../data/data.json";
+import Reveal from "./common/Reveal";
 
 const iconMap: Record<string, React.ElementType> = {
   MessageSquareShare,
@@ -25,17 +26,17 @@ export default function HowItWorks() {
   }));
 
   return (
-    <section className="relative w-full bg-[#f8fbff] py-12 md:py-16 px-6 md:px-12 xl:px-16 overflow-hidden">
+    <section id="how-it-works" className="relative w-full bg-[#f8fbff] py-12 md:py-16 site-pad overflow-hidden">
       <div className="max-w-[1400px] mx-auto">
         {/* Header Section */}
-        <div className="text-center max-w-4xl mx-auto mb-12 space-y-4">
+        <Reveal className="text-center max-w-4xl mx-auto mb-12 space-y-4">
           {/* Badge */}
           <div className="inline-block px-5 py-2 bg-[#e8f3ff] text-[#0066ff] rounded-full text-[14px] font-bold">
             {howItWorks.badge}
           </div>
 
           {/* Heading */}
-          <h2 className="text-4xl md:text-5xl lg:text-[50px] xl:text-[54px] font-black text-[#0a192f] tracking-tight leading-[1.1] whitespace-nowrap">
+          <h2 className="text-3xl md:text-5xl lg:text-[50px] xl:text-[54px] font-black text-[#0a192f] tracking-tight leading-[1.1]">
             {howItWorks.headline.part1}{" "}
             <span className="text-[#0066ff]">
               {howItWorks.headline.highlight}
@@ -46,7 +47,7 @@ export default function HowItWorks() {
           <p className="text-slate-500 text-[16px] leading-relaxed max-w-2xl mx-auto font-medium pt-2 whitespace-normal">
             {howItWorks.description}
           </p>
-        </div>
+        </Reveal>
 
         {/* Process Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-12 xl:gap-16 relative">
@@ -60,7 +61,7 @@ export default function HowItWorks() {
             const isLast = index === steps.length - 1;
 
             return (
-              <div key={step.number} className="relative flex flex-col z-10">
+              <Reveal key={step.number} delay={index * 0.1} className="relative flex flex-col z-10">
                 {/* Process Card */}
                 <div className="w-full bg-white rounded-[24px] p-8 lg:p-9 shadow-[0_15px_40px_-15px_rgba(0,0,0,0.05)] border border-slate-50 flex flex-col justify-between h-full hover:-translate-y-1 transition-transform duration-300">
                   {/* Top Header inside Card (Icon + Number) */}
@@ -94,7 +95,7 @@ export default function HowItWorks() {
                     <ArrowRight className="w-4 h-4 stroke-[2.5]" />
                   </div>
                 )}
-              </div>
+              </Reveal>
             );
           })}
         </div>
