@@ -8,7 +8,7 @@ import { ArrowRight, Eye, Flag } from "lucide-react";
 import data from "../../data/data.json";
 
 export default function VisionMission() {
-  const { visionMission } = data;
+  const visionMission = data.categories.RankPilot.sections.VisionMission.variants.RankPilotVisionMission1;
 
   return (
     <div className="w-full">

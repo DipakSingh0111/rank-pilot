@@ -7,7 +7,7 @@ import { Plus, Minus } from "lucide-react";
 import data from "../../data/data.json";
 
 export default function FaqSection() {
-  const { faqPage } = data as any;
+  const faqPage = data.categories.RankPilot.sections.FaqPage.variants.RankPilotFaqPage1;
   const [openId, setOpenId] = useState<string>("01");
 
   const toggleFaq = (id: string) => {

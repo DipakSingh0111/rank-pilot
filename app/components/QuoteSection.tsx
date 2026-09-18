@@ -47,22 +47,7 @@ type QuoteFeature = {
 };
 
 export default function QuoteSection() {
-  const { getQuotePage } = data as {
-    getQuotePage: {
-      subtitle: string;
-      headline: { part1: string; part2: string; highlight: string };
-      description: string;
-      features: QuoteFeature[];
-      form: {
-        title: string;
-        step: string;
-        fields: QuoteField[];
-        dropdown: { label: string; options: string[] };
-        submitText: string;
-        secureNote: string;
-      };
-    };
-  };
+  const getQuotePage = data.categories.RankPilot.sections.GetQuotePage.variants.RankPilotGetQuotePage1;
 
   const [projectText, setProjectText] = useState("");
   const maxChars = 500;

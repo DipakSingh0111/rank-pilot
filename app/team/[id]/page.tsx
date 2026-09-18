@@ -12,7 +12,7 @@ interface PageProps {
 
 export default async function TeamMemberPage({ params }: PageProps) {
   const resolvedParams = await params;
-  const { teamSection } = (data as any).teamPage;
+  const { teamSection } = data.categories.RankPilot.sections.TeamPage.variants.RankPilotTeamPage1;
   const member = teamSection.members.find((m: any) => m.id === resolvedParams.id);
 
   if (!member) {

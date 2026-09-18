@@ -111,7 +111,7 @@ const columnVariants: Variants = {
 };
 
 export default function Footer() {
-  const { footer } = data;
+  const footer = data.categories.RankPilot.sections.Footer.variants.RankPilotFooter1;
   const reduceMotion = useReducedMotion();
 
   const scrollToTop = () => {

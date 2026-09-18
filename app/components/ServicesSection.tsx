@@ -25,7 +25,7 @@ const iconMap: Record<string, React.ElementType> = {
 };
 
 export default function ServicesSection() {
-  const { services: servicesData } = data;
+  const servicesData = data.categories.RankPilot.sections.Services.variants.RankPilotServices1;
   const services = servicesData.items.map(s => ({
     ...s,
     icon: iconMap[s.icon]

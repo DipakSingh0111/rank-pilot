@@ -8,7 +8,7 @@ import Reveal from "./common/Reveal";
 
 export default function CtaBanner() {
   const [isVideoOpen, setIsVideoOpen] = useState(false);
-  const { ctaBanner } = data;
+  const ctaBanner = data.categories.RankPilot.sections.CtaBanner.variants.RankPilotCtaBanner1;
 
   return (
     <section className="relative w-full flex items-center overflow-hidden py-12 md:py-16 site-pad">

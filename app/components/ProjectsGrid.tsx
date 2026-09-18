@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import data from "../../data/data.json";
 
 export default function ProjectsGrid() {
-  const { projectsPage } = data as any;
+  const projectsPage = data.categories.RankPilot.sections.ProjectsPage.variants.RankPilotProjectsPage1;
 
   return (
     <section className="relative w-full bg-white py-10 md:py-16 site-pad overflow-hidden">

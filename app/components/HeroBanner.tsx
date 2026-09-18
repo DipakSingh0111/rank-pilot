@@ -24,7 +24,8 @@ const iconMap: Record<string, React.ElementType> = {
 
 export default function HeroBanner() {
   const [isVideoOpen, setIsVideoOpen] = useState(false);
-  const { heroBanner } = data;
+  const heroBanner =
+    data.categories.RankPilot.sections.HeroBanner.variants.RankPilotHeroBanner1;
   const features = heroBanner.features.map((f) => ({
     icon: iconMap[f.icon],
     label: f.label,
@@ -219,7 +220,7 @@ export default function HeroBanner() {
           >
             <X className="h-6 w-6" />
           </button>
-          
+
           <div className="relative aspect-video w-full max-w-5xl overflow-hidden rounded-xl bg-black shadow-2xl">
             <video
               src="/images/video.mp4"

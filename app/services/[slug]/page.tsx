@@ -13,8 +13,8 @@ interface PageProps {
 export default async function ServiceDetailsPage({ params }: PageProps) {
   // Await the params object according to the latest Next.js conventions
   const { slug } = await params;
-  const allServices = (data as any).serviceDetails || {};
-  const service = allServices[slug];
+  const allServices = data.categories.RankPilot.sections.ServiceDetails.variants.RankPilotServiceDetails1 || {};
+  const service = (allServices as any)[slug];
 
   if (!service) {
     notFound();
@@ -36,7 +36,7 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
 }
 
 export function generateStaticParams() {
-  const allServices = (data as any).serviceDetails || {};
+  const allServices = data.categories.RankPilot.sections.ServiceDetails.variants.RankPilotServiceDetails1 || {};
   return Object.keys(allServices).map((slug) => ({
     slug,
   }));

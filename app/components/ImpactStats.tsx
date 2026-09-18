@@ -42,7 +42,7 @@ function Counter({ value, suffix }: { value: number; suffix: string }) {
 }
 
 export default function ImpactStats() {
-  const { ourImpact } = data;
+  const ourImpact = data.categories.RankPilot.sections.OurImpact.variants.RankPilotOurImpact1;
   const stats = ourImpact.stats.map((stat) => ({
     ...stat,
     icon: iconMap[stat.icon],

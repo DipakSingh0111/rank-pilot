@@ -7,7 +7,7 @@ import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
 
 export default function Testimonials() {
-  const { testimonials } = data;
+  const testimonials = data.categories.RankPilot.sections.Testimonials.variants.RankPilotTestimonials1;
   const list = testimonials.list;
 
   // items array holds the indices of the testimonials to display in order: [left, center, right]

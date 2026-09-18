@@ -12,7 +12,7 @@ interface PageProps {
 export default async function BlogDetailsPage({ params }: PageProps) {
   const resolvedParams = await params;
   const fullPath = `/blog/${resolvedParams.slug}`;
-  const blog = (data as { blogNews: { blogs: Array<{ link: string }> } }).blogNews.blogs.find(
+  const blog = data.categories.RankPilot.sections.BlogNews.variants.RankPilotBlogNews1.blogs.find(
     (b) => b.link === fullPath
   );
 

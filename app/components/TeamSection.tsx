@@ -9,7 +9,7 @@ import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
 
 export default function TeamSection() {
-  const { teamSection } = (data as any).teamPage;
+  const { teamSection } = data.categories.RankPilot.sections.TeamPage.variants.RankPilotTeamPage1;
   const team = teamSection.members;
 
   const [currentIndex, setCurrentIndex] = useState(0);

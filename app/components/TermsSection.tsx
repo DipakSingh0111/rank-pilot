@@ -5,7 +5,8 @@ import { motion } from "framer-motion";
 import data from "../../data/data.json";
 
 export default function TermsSection({ dataKey = "termsPage" }: { dataKey?: string }) {
-  const pageData = (data as any)[dataKey] || (data as any).termsPage;
+  const sections = data.categories.RankPilot.sections as any;
+  const pageData = sections[dataKey.charAt(0).toUpperCase() + dataKey.slice(1)]?.variants[`RankPilot${dataKey.charAt(0).toUpperCase() + dataKey.slice(1)}1`] || sections.TermsPage.variants.RankPilotTermsPage1;
 
   return (
     <section className="w-full bg-white py-12 md:py-16 site-pad min-h-screen">

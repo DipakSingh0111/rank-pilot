@@ -26,7 +26,7 @@ const iconMap: Record<string, React.ElementType> = {
 };
 
 export default function WhyChooseUs() {
-  const { whyChooseUs } = data;
+  const whyChooseUs = data.categories.RankPilot.sections.WhyChooseUs.variants.RankPilotWhyChooseUs1;
   const features = whyChooseUs.features.map((feature) => ({
     ...feature,
     icon: iconMap[feature.icon],

@@ -19,7 +19,7 @@ const iconMap: Record<string, React.ElementType> = {
 };
 
 export default function HowItWorks() {
-  const { howItWorks } = data;
+  const howItWorks = data.categories.RankPilot.sections.HowItWorks.variants.RankPilotHowItWorks1;
   const steps = howItWorks.steps.map((step) => ({
     ...step,
     icon: iconMap[step.icon],

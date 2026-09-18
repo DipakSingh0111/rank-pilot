@@ -28,15 +28,8 @@ export default function BlogNews({
   category?: string;
   showFilters?: boolean;
 }) {
-  const { blogNews, blogDetails } = data as {
-    blogNews: {
-      badge: string;
-      headline: { part1: string; highlight: string };
-      description: string;
-      blogs: BlogItem[];
-    };
-    blogDetails: { categories: Category[] };
-  };
+  const blogNews = data.categories.RankPilot.sections.BlogNews.variants.RankPilotBlogNews1;
+  const blogDetails = data.categories.RankPilot.sections.BlogDetails.variants.RankPilotBlogDetails1;
 
   const allBlogs = category
     ? blogNews.blogs.filter((b) => b.category === category)

@@ -35,14 +35,7 @@ type Industry = {
 };
 
 export default function IndustriesGrid() {
-  const { industriesPage } = data as {
-    industriesPage: {
-      subtitle: string;
-      headline: { part1: string; highlight: string };
-      description: string;
-      items: Industry[];
-    };
-  };
+  const industriesPage = data.categories.RankPilot.sections.IndustriesPage.variants.RankPilotIndustriesPage1;
 
   return (
     <section className="relative w-full overflow-hidden bg-white site-pad py-12 md:py-14">

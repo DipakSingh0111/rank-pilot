@@ -9,8 +9,7 @@ type PageProps = {
 
 export default async function CaseStudyDetailsPage({ params }: PageProps) {
   const { slug } = await params;
-  const items = (data as { caseStudiesPage: { items: Array<{ slug: string; details?: unknown }> } })
-    .caseStudiesPage.items;
+  const items = data.categories.RankPilot.sections.CaseStudiesPage.variants.RankPilotCaseStudiesPage1.items as Array<{ slug: string; details?: unknown }>;
 
   const study = items.find((item) => item.slug === slug);
 

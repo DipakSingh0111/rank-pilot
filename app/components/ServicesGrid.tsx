@@ -30,7 +30,7 @@ const iconMap: Record<string, React.ElementType> = {
 };
 
 export default function ServicesGrid() {
-  const { servicesPage } = data;
+  const servicesPage = data.categories.RankPilot.sections.ServicesPage.variants.RankPilotServicesPage1;
 
   return (
     <section className="relative w-full bg-[#f8fafc] py-16 md:py-24 site-pad overflow-hidden">

@@ -15,7 +15,7 @@ const iconMap: any = {
 };
 
 export default function ContactSection() {
-  const { contactPage } = data as any;
+  const contactPage = data.categories.RankPilot.sections.ContactPage.variants.RankPilotContactPage1;
   const { form, info, map, office } = contactPage;
 
   return (

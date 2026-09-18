@@ -17,7 +17,7 @@ const iconMap: any = {
 };
 
 export default function PricingGrid() {
-  const { pricingPage } = data as any;
+  const pricingPage = data.categories.RankPilot.sections.PricingPage.variants.RankPilotPricingPage1;
   const [isYearly, setIsYearly] = useState(false);
 
   return (

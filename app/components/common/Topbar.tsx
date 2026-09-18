@@ -60,7 +60,7 @@ const TwitterIcon = () => (
 );
 
 export default function TopBar() {
-  const { topbar } = data;
+  const topbar = data.categories.RankPilot.sections.Topbar.variants.RankPilotTopbar1;
 
   const renderSocialIcon = (platform: string) => {
     switch (platform) {
@@ -99,7 +99,7 @@ export default function TopBar() {
 
           {/* Social Icons */}
           <div className="flex items-center gap-4 text-[#0f172a] ml-1">
-            {data.footer.brand.socials.map((social) => (
+            {(data.categories.RankPilot.sections.Footer.variants.RankPilotFooter1).brand.socials.map((social) => (
               <a key={social.name} href={social.url} className="hover:text-blue-600 transition-colors" aria-label={social.name}>
                 {renderSocialIcon(social.name)}
               </a>

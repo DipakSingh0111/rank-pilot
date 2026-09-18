@@ -18,14 +18,7 @@ type CaseStudy = {
 };
 
 export default function CaseStudiesGrid() {
-  const { caseStudiesPage } = data as {
-    caseStudiesPage: {
-      subtitle: string;
-      headline: { part1: string; highlight: string };
-      description: string;
-      items: CaseStudy[];
-    };
-  };
+  const caseStudiesPage = data.categories.RankPilot.sections.CaseStudiesPage.variants.RankPilotCaseStudiesPage1;
 
   return (
     <section className="relative w-full overflow-hidden bg-white site-pad py-14 md:py-20">

@@ -14,7 +14,7 @@ export default function Header() {
     string | null
   >(null);
   const pathname = usePathname();
-  const { header } = data;
+  const header = data.categories.RankPilot.sections.Header.variants.RankPilotHeader1;
 
   const isLinkActive = (url?: string, subLinks?: { url: string }[]) => {
     if (url) {

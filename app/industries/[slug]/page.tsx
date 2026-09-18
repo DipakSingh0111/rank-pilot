@@ -9,13 +9,7 @@ type PageProps = {
 
 export default async function IndustryDetailsPage({ params }: PageProps) {
   const { slug } = await params;
-  const items = (
-    data as {
-      industriesPage: {
-        items: Array<{ slug: string; title: string; details?: unknown }>;
-      };
-    }
-  ).industriesPage.items;
+  const items = data.categories.RankPilot.sections.IndustriesPage.variants.RankPilotIndustriesPage1.items;
 
   const industry = items.find((item) => item.slug === slug);
 

@@ -7,7 +7,9 @@ import { Star, Quote } from "lucide-react";
 import data from "../../data/data.json";
 
 export default function TestimonialsGrid() {
-  const { testimonialsPage } = data as any;
+  const testimonialsPage =
+    data.categories.RankPilot.sections.TestimonialsPage.variants
+      .RankPilotTestimonialsPage1;
 
   return (
     <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 site-pad overflow-hidden">

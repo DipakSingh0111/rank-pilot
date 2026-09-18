@@ -99,10 +99,8 @@ const categoryCopy: Record<
 };
 
 export default function BlogDetails({ blog }: { blog: Blog }) {
-  const { blogNews, blogDetails } = data as {
-    blogNews: { blogs: Blog[] };
-    blogDetails: { categories: Category[]; recentPosts: RecentPost[] };
-  };
+  const blogNews = data.categories.RankPilot.sections.BlogNews.variants.RankPilotBlogNews1;
+  const blogDetails = data.categories.RankPilot.sections.BlogDetails.variants.RankPilotBlogDetails1;
 
   const [activeCategory, setActiveCategory] = useState(
     blog.category || "digital-marketing"

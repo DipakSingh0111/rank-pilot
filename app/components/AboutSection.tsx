@@ -21,29 +21,30 @@ const iconMap: Record<string, React.ElementType> = {
   BarChart2,
 };
 
-export default function AboutSection({ showCTA = true }: { showCTA?: boolean } = {}) {
-  const { aboutUs } = data;
+export default function AboutSection({
+  showCTA = true,
+}: { showCTA?: boolean } = {}) {
+  const aboutUs =
+    data.categories.RankPilot.sections.AboutUs.variants.RankPilotAboutUs1;
   const features = aboutUs.features.map((f) => ({
     ...f,
     icon: iconMap[f.icon],
   }));
 
   return (
-    <section className="relative w-full bg-white pt-12 pb-6 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12 site-pad overflow-hidden" id="about">
-      {/* Background Decorative Elements */}
-      {/* Right side light blue abstract arrow/shape */}
+    <section
+      className="relative w-full bg-white pt-12 pb-6 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12 site-pad overflow-hidden"
+      id="about"
+    >
       <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-[#f0f7ff] opacity-60 rounded-full blur-[100px] pointer-events-none" />
-
-      {/* Left side soft light blue blob behind images */}
       <div className="absolute top-10 left-0 w-[500px] h-[500px] bg-[#f0f7ff] rounded-[80px] -rotate-12 -z-10" />
 
       <div className="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 xl:gap-20 items-stretch">
-        {/* Left Column: Image Gallery Grid */}
-        <Reveal direction="left" className="lg:col-span-6 xl:col-span-6 relative z-10 h-full flex flex-col justify-center">
-          {/* Background Shape */}
+        <Reveal
+          direction="left"
+          className="lg:col-span-6 xl:col-span-6 relative z-10 h-full flex flex-col justify-center"
+        >
           <div className="absolute top-4 -bottom-8 left-0 w-[85%] bg-[#f0f7ff] rounded-[40px] -z-10" />
-
-          {/* Dot Pattern */}
           <div className="absolute top-16 left-4 grid grid-cols-3 gap-3 z-0">
             {[...Array(15)].map((_, i) => (
               <div
@@ -54,7 +55,6 @@ export default function AboutSection({ showCTA = true }: { showCTA?: boolean } =
           </div>
 
           <div className="grid grid-cols-12 gap-4 xl:gap-5 relative z-10 h-full">
-            {/* Left Big Image Box */}
             <div className="col-span-7 relative rounded-[24px] overflow-hidden bg-slate-100 shadow-md h-full min-h-[420px] group">
               <img
                 src={aboutUs.images[0].src}
@@ -64,16 +64,11 @@ export default function AboutSection({ showCTA = true }: { showCTA?: boolean } =
                   e.currentTarget.style.display = "none";
                 }}
               />
-
-              {/* Fallback state if image doesn't load */}
               <div className="absolute inset-0 flex items-center justify-center -z-10 bg-slate-200 text-slate-400 text-sm font-medium">
                 {aboutUs.images[0].fallback}
               </div>
             </div>
-
-            {/* Right Stack (2 Smaller Image Boxes) */}
             <div className="col-span-5 flex flex-col gap-4 xl:gap-5 h-full">
-              {/* Top Right Image Box */}
               <div className="relative rounded-[24px] overflow-hidden bg-slate-100 h-1/2 shadow-md group">
                 <img
                   src={aboutUs.images[1].src}
@@ -134,7 +129,10 @@ export default function AboutSection({ showCTA = true }: { showCTA?: boolean } =
         </Reveal>
 
         {/* Right Column: About Content */}
-        <Reveal direction="right" className="lg:col-span-6 xl:col-span-6 flex flex-col justify-between pt-10 lg:pt-0 py-2">
+        <Reveal
+          direction="right"
+          className="lg:col-span-6 xl:col-span-6 flex flex-col justify-between pt-10 lg:pt-0 py-2"
+        >
           <div className="space-y-4">
             {/* Badge Tag */}
             <div className="inline-block px-4 py-1.5 bg-[#f0f7ff] text-blue-600 rounded-full text-[13px] font-bold">

@@ -7,7 +7,7 @@ import { ArrowRight } from "lucide-react";
 import data from "../../data/data.json";
 
 export default function SitemapSection() {
-  const { sitemapPage } = data as any;
+  const sitemapPage = data.categories.RankPilot.sections.SitemapPage.variants.RankPilotSitemapPage1;
 
   return (
     <section className="w-full bg-[#f8fafc] py-16 md:py-24 site-pad min-h-screen">

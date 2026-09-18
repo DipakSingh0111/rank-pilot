@@ -39,8 +39,8 @@ interface ServiceDetailsProps {
 export default function ServiceDetails({ slug }: ServiceDetailsProps) {
   // Try to find the service by slug in our data
   // Using 'seo' as the primary example since it's fully populated
-  const allServices = (data as any).serviceDetails || {};
-  const service = allServices[slug];
+  const allServices = data.categories.RankPilot.sections.ServiceDetails.variants.RankPilotServiceDetails1 || {};
+  const service = (allServices as any)[slug];
 
   if (!service) {
     // If not found, you could return notFound() or render a generic fallback
