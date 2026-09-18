@@ -103,15 +103,15 @@ export default function ServiceDetails({ slug }: ServiceDetailsProps) {
               </div>
 
               {/* Floating Stats - Individual Cards */}
-              <div className="absolute top-1/2 -translate-y-1/2 right-4 lg:-right-4 flex flex-col gap-3 z-20 w-[230px]">
+              <div className="mt-6 md:mt-0 flex flex-wrap md:flex-col gap-3 w-full md:w-[230px] md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0 lg:-right-4 z-20 justify-center">
                 {service.overview.stats.map((stat: any, index: number) => {
                   const StatIcon = iconMap[stat.icon] || BarChart;
                   return (
-                    <div key={index} className="flex items-center gap-4 bg-white px-5 py-4 rounded-[14px] shadow-[0_15px_30px_-10px_rgba(0,0,0,0.15)] border border-slate-100">
+                    <div key={index} className="flex items-center gap-3 md:gap-4 bg-white px-3 py-3 md:px-5 md:py-4 rounded-[14px] shadow-[0_15px_30px_-10px_rgba(0,0,0,0.15)] border border-slate-100 w-[calc(50%-6px)] md:w-full">
                       <div className="shrink-0">
-                        <StatIcon className="w-6 h-6 text-[#0052ff] stroke-[2.5]" />
+                        <StatIcon className="w-5 h-5 md:w-6 md:h-6 text-[#0052ff] stroke-[2.5]" />
                       </div>
-                      <p className="text-[13px] font-extrabold text-[#0a192f] leading-snug max-w-[120px]">
+                      <p className="text-[12px] md:text-[13px] font-extrabold text-[#0a192f] leading-snug">
                         {stat.text}
                       </p>
                     </div>

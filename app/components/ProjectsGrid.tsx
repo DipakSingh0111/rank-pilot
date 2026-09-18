@@ -18,20 +18,22 @@ export default function ProjectsGrid() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
-          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16"
+          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16 -mx-2 sm:mx-auto"
         >
           {/* Pill label */}
-          <div className="flex items-center gap-3 mb-4">
-            <div className="w-10 h-[2px] bg-[#0066ff]" />
-            <span className="text-[#0066ff] font-bold text-[13px] tracking-widest uppercase">
+          <div className="flex items-center justify-center gap-3 mb-5 md:mb-6">
+            <div className="w-8 md:w-12 h-[2px] bg-gradient-to-r from-transparent to-[#0066ff]" />
+            <span className="text-[#0066ff] font-bold text-[12px] md:text-[14px] tracking-[0.2em] uppercase">
               {projectsPage.subtitle}
             </span>
-            <div className="w-10 h-[2px] bg-[#0066ff]" />
+            <div className="w-8 md:w-12 h-[2px] bg-gradient-to-l from-transparent to-[#0066ff]" />
           </div>
 
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-[#0a192f] leading-[1.2] tracking-tight mb-6">
-            {projectsPage.headline.part1}{" "}
-            <span className="text-[#0066ff]">{projectsPage.headline.highlight}</span>
+          <h2 className="text-[32px] sm:text-4xl lg:text-5xl font-black text-[#0a192f] leading-[1.15] tracking-tight mb-6 flex flex-col sm:block gap-1">
+            <span>{projectsPage.headline.part1}</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0066ff] to-[#00c6ff] sm:ml-2">
+              {projectsPage.headline.highlight}
+            </span>
           </h2>
 
           <p className="text-slate-500 text-[15px] md:text-[16px] leading-[1.7] font-medium">

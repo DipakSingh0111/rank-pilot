@@ -102,7 +102,7 @@ export default function HeroBanner() {
                 </button>
               </div>
 
-              <div className="flex flex-wrap items-start gap-x-4 gap-y-4 pt-4 md:gap-x-6 md:ml-4 lg:gap-x-8 lg:ml-8 lg:pt-6">
+              <div className="flex flex-wrap items-start gap-x-4 gap-y-4 pt-4 md:gap-x-5 md:ml-10 lg:gap-x-6 lg:ml-16 xl:ml-20 xl:gap-x-8 lg:pt-6">
                 {features.map(({ icon: Icon, label }) => (
                   <div
                     key={label}

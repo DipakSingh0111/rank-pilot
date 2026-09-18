@@ -53,7 +53,7 @@ export default function Testimonials() {
         </Reveal>
 
         {/* Testimonial Cards Grid */}
-        <div className="flex md:grid overflow-x-auto snap-x snap-mandatory scroll-smooth scrollbar-hide md:overflow-visible gap-6 md:grid-cols-3 items-stretch relative z-10 pb-8 md:pb-0 px-4 md:px-0 -mx-4 md:mx-0">
+        <div className="flex overflow-hidden gap-4 md:gap-6 items-stretch justify-center relative z-10 pb-8 md:pb-0 px-4 md:px-0 -mx-4 md:mx-0">
           {items.map((itemIndex, i) => {
             const item = list[itemIndex];
             const isFeatured = i === 1; // Center item
@@ -66,10 +66,10 @@ export default function Testimonials() {
                 animate={{ opacity: 1 }}
                 transition={{ type: "spring", stiffness: 300, damping: 30 }}
                 onClick={() => goToSlide(itemIndex)}
-                className={`snap-center shrink-0 w-[85vw] md:w-auto cursor-pointer rounded-[20px] p-8 xl:p-10 flex flex-col justify-between transition-colors duration-500 relative ${
+                className={`shrink-0 w-[85vw] md:w-[320px] lg:w-[380px] xl:w-[420px] cursor-pointer rounded-[20px] p-8 xl:p-10 flex flex-col justify-between transition-colors duration-500 relative ${
                   isFeatured
                     ? "bg-[#0a192f] shadow-[0_20px_50px_-15px_rgba(0,0,0,0.2)] z-20"
-                    : "bg-white border border-slate-100 shadow-[0_5px_15px_-5px_rgba(0,0,0,0.02)] hover:shadow-md"
+                    : "bg-white border border-slate-100 shadow-[0_5px_15px_-5px_rgba(0,0,0,0.02)] hover:shadow-md opacity-50 md:opacity-100"
                 }`}
                 style={{
                   scale: isFeatured ? 1.03 : 1, // handled by framer-motion layout indirectly, but we can set it as static style for transitions
