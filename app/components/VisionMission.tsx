@@ -5,15 +5,15 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Eye, Flag } from "lucide-react";
-import data from "../../data/data.json";
+import { site, SectionProps, VisionMissionData } from "@/data";
 
-export default function VisionMission() {
-  const visionMission = data.categories.RankPilot.sections.VisionMission.variants.RankPilotVisionMission1;
+export default function VisionMission({ data, className }: SectionProps<VisionMissionData> = {}) {
+  const visionMission = data || site.visionMission;
 
   return (
     <div className="w-full">
       {/* Vision Section */}
-      <section className="relative w-full bg-white pt-16 md:pt-24 pb-8 md:pb-12 site-pad overflow-hidden">
+      <section className="relative w-full bg-white pt-10 md:pt-16 pb-6 md:pb-10 site-pad overflow-hidden">
         <div className="max-w-[1400px] mx-auto">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
             
@@ -23,14 +23,14 @@ export default function VisionMission() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut" }}
-              className="w-full lg:w-1/2 flex flex-col md:flex-row items-start gap-6 md:gap-8"
+              className="w-full lg:w-1/2 flex flex-col md:flex-row items-start gap-5 md:gap-6"
             >
               {/* Icon Circle */}
               <div className="w-20 h-20 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
                 <Eye className="w-10 h-10 text-[#0066ff] stroke-[2]" />
               </div>
               
-              <div className="flex flex-col items-start gap-4">
+              <div className="flex flex-col items-start gap-3">
                 {/* Pill label */}
                 <div className="flex items-center gap-3">
                   <span className="text-[#0066ff] font-bold text-[13px] tracking-widest uppercase">
@@ -39,12 +39,12 @@ export default function VisionMission() {
                   <div className="w-12 h-[2px] bg-[#dbeafe]" />
                 </div>
 
-                <h2 className="text-3xl md:text-4xl lg:text-[42px] font-black text-[#0a192f] leading-[1.2] tracking-tight">
+                <h2 className="text-3xl md:text-4xl lg:text-[44px] font-extrabold text-[#0a192f] leading-[1.15] tracking-tight">
                   {visionMission.vision.headline.part1}{" "}
                   <span className="text-[#0066ff]">{visionMission.vision.headline.highlight}</span>
                 </h2>
 
-                <p className="text-slate-500 text-[15px] md:text-[16px] leading-[1.7] font-medium max-w-[500px]">
+                <p className="text-slate-600 text-[16px] md:text-[18px] leading-[1.8] font-normal max-w-[540px]">
                   {visionMission.vision.description}
                 </p>
 
@@ -81,7 +81,7 @@ export default function VisionMission() {
       </section>
 
       {/* Mission Section */}
-      <section className="relative w-full bg-[#f8fafc] pt-8 md:pt-12 pb-16 md:pb-24 site-pad overflow-hidden">
+      <section className="relative w-full bg-[#f8fafc] pt-6 md:pt-10 pb-12 md:pb-16 site-pad overflow-hidden">
         <div className="max-w-[1400px] mx-auto">
           <div className="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-16">
             
@@ -109,14 +109,14 @@ export default function VisionMission() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut" }}
-              className="w-full lg:w-1/2 flex flex-col md:flex-row items-start gap-6 md:gap-8"
+              className="w-full lg:w-1/2 flex flex-col md:flex-row items-start gap-5 md:gap-6"
             >
               {/* Icon Circle */}
               <div className="w-20 h-20 rounded-full bg-[#eef2ff] flex items-center justify-center shrink-0">
                 <Flag className="w-10 h-10 text-[#4f46e5] stroke-[2]" />
               </div>
               
-              <div className="flex flex-col items-start gap-4">
+              <div className="flex flex-col items-start gap-3">
                 {/* Pill label */}
                 <div className="flex items-center gap-3">
                   <span className="text-[#0066ff] font-bold text-[13px] tracking-widest uppercase">
@@ -125,12 +125,12 @@ export default function VisionMission() {
                   <div className="w-12 h-[2px] bg-[#dbeafe]" />
                 </div>
 
-                <h2 className="text-3xl md:text-4xl lg:text-[42px] font-black text-[#0a192f] leading-[1.2] tracking-tight">
+                <h2 className="text-3xl md:text-4xl lg:text-[44px] font-extrabold text-[#0a192f] leading-[1.15] tracking-tight">
                   {visionMission.mission.headline.part1}{" "}
                   <span className="text-[#0066ff]">{visionMission.mission.headline.highlight}</span>
                 </h2>
 
-                <p className="text-slate-500 text-[15px] md:text-[16px] leading-[1.7] font-medium max-w-[500px]">
+                <p className="text-slate-600 text-[16px] md:text-[18px] leading-[1.8] font-normal max-w-[540px]">
                   {visionMission.mission.description}
                 </p>
 

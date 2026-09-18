@@ -12,8 +12,8 @@ import {
   ShieldCheck,
   X,
 } from "lucide-react";
-import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
+import { site, SectionProps, HeroBannerData } from "@/data";
 
 const iconMap: Record<string, React.ElementType> = {
   BarChart3,
@@ -22,10 +22,10 @@ const iconMap: Record<string, React.ElementType> = {
   ShieldCheck,
 };
 
-export default function HeroBanner() {
+export default function HeroBanner({ data, className }: SectionProps<HeroBannerData> = {}) {
   const [isVideoOpen, setIsVideoOpen] = useState(false);
   const heroBanner =
-    data.categories.RankPilot.sections.HeroBanner.variants.RankPilotHeroBanner1;
+    data || site.heroBanner;
   const features = heroBanner.features.map((f) => ({
     icon: iconMap[f.icon],
     label: f.label,

@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import PageBanner from "../../components/common/PageBanner";
 import BlogDetails from "../../components/BlogDetails";
-import data from "../../../data/data.json";
+import { site } from "@/data";
 
 interface PageProps {
   params: Promise<{
@@ -12,7 +12,7 @@ interface PageProps {
 export default async function BlogDetailsPage({ params }: PageProps) {
   const resolvedParams = await params;
   const fullPath = `/blog/${resolvedParams.slug}`;
-  const blog = data.categories.RankPilot.sections.BlogNews.variants.RankPilotBlogNews1.blogs.find(
+  const blog = site.blogNews.blogs.find(
     (b) => b.link === fullPath
   );
 

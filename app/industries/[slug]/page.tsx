@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import PageBanner from "../../components/common/PageBanner";
 import IndustryDetails from "../../components/IndustryDetails";
-import data from "../../../data/data.json";
+import { site } from "@/data";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -9,7 +9,7 @@ type PageProps = {
 
 export default async function IndustryDetailsPage({ params }: PageProps) {
   const { slug } = await params;
-  const items = data.categories.RankPilot.sections.IndustriesPage.variants.RankPilotIndustriesPage1.items;
+  const items = site.industriesPage.items;
 
   const industry = items.find((item) => item.slug === slug);
 

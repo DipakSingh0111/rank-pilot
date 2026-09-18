@@ -1,109 +1,19 @@
 "use client";
 
 import { useMemo, useState, useRef } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import data from "../../data/data.json";
+import { site, SectionProps, BlogNewsData, Blog } from "@/data";
 
-type Strategy = {
-  number: string;
-  title: string;
-  description: string;
-};
-
-type Blog = {
-  id: number;
-  title: string;
-  image: string;
-  link: string;
-  category?: string;
-  detailedContent: {
-    heroImage?: string;
-    introduction: string;
-    whyItMatters: string;
-    quote: string;
-    strategies: Strategy[];
-    conclusion: string;
-  };
-};
-
-type Category = {
-  name: string;
-  slug: string;
-  count: number;
-};
-
-type RecentPost = {
-  title: string;
-  date: string;
-  image: string;
-  link: string;
-};
-
-const categoryCopy: Record<
-  string,
-  {
-    whyTitle: string;
-    strategiesTitle: string;
-    introPrefix: string;
-  }
-> = {
-  "digital-marketing": {
-    whyTitle: "Why Digital Marketing Matters in 2026",
-    strategiesTitle: "Key Digital Marketing Strategies for 2026",
-    introPrefix: "",
-  },
-  seo: {
-    whyTitle: "Why SEO Matters in 2026",
-    strategiesTitle: "Key SEO Strategies for 2026",
-    introPrefix:
-      "Search visibility is one of the strongest growth drivers for modern brands. ",
-  },
-  "social-media": {
-    whyTitle: "Why Social Media Marketing Matters in 2026",
-    strategiesTitle: "Key Social Media Strategies for 2026",
-    introPrefix:
-      "Social platforms are where conversations, communities, and conversions happen. ",
-  },
-  "content-marketing": {
-    whyTitle: "Why Content Marketing Matters in 2026",
-    strategiesTitle: "Key Content Marketing Strategies for 2026",
-    introPrefix:
-      "Useful content builds trust and keeps your brand top of mind. ",
-  },
-  "paid-advertising": {
-    whyTitle: "Why Paid Advertising Matters in 2026",
-    strategiesTitle: "Key Paid Advertising Strategies for 2026",
-    introPrefix:
-      "Paid media helps you reach the right audience faster with measurable ROI. ",
-  },
-  "email-marketing": {
-    whyTitle: "Why Email Marketing Matters in 2026",
-    strategiesTitle: "Key Email Marketing Strategies for 2026",
-    introPrefix:
-      "Email remains one of the highest-ROI channels for nurturing leads. ",
-  },
-  "analytics-data": {
-    whyTitle: "Why Analytics & Data Matter in 2026",
-    strategiesTitle: "Key Analytics Strategies for 2026",
-    introPrefix:
-      "Data-backed decisions help teams improve performance with clarity. ",
-  },
-  "marketing-strategy": {
-    whyTitle: "Why Marketing Strategy Matters in 2026",
-    strategiesTitle: "Key Marketing Strategy Frameworks for 2026",
-    introPrefix:
-      "A clear strategy connects your goals, channels, and growth plan. ",
-  },
-};
-
-export default function BlogDetails({ blog }: { blog: Blog }) {
-  const blogNews = data.categories.RankPilot.sections.BlogNews.variants.RankPilotBlogNews1;
-  const blogDetails = data.categories.RankPilot.sections.BlogDetails.variants.RankPilotBlogDetails1;
+export default function BlogDetails({
+  blog,
+  data,
+}: { blog: Blog } & SectionProps<BlogNewsData>) {
+  const blogNews = data || site.blogNews;
+  const blogDetails = site.blogDetails;
 
   const [activeCategory, setActiveCategory] = useState(
-    blog.category || "digital-marketing"
+    blog.category || "digital-marketing",
   );
   const [activeBlog, setActiveBlog] = useState(blog);
   const sectionRef = useRef<HTMLElement>(null);
@@ -119,6 +29,7 @@ export default function BlogDetails({ blog }: { blog: Blog }) {
   }, [blogNews.blogs]);
 
   const content = activeBlog.detailedContent;
+  const categoryCopy = blogDetails.categoryCopy as Record<string, any>;
   const copy =
     categoryCopy[activeCategory] || categoryCopy["digital-marketing"];
   const heroSrc = content.heroImage || activeBlog.image;
@@ -126,7 +37,7 @@ export default function BlogDetails({ blog }: { blog: Blog }) {
   const handleCategoryClick = (slug: string) => {
     if (slug === activeCategory) return;
 
-    const catMeta = blogDetails.categories.find((c) => c.slug === slug);
+    const catMeta = blogDetails.categories.find((c: any) => c.slug === slug);
     const label = catMeta?.name || "Digital Marketing";
 
     setActiveCategory(slug);
@@ -146,25 +57,31 @@ export default function BlogDetails({ blog }: { blog: Blog }) {
         ...blog.detailedContent,
         whyItMatters: blog.detailedContent.whyItMatters.replace(
           /digital marketing/gi,
-          label
+          label,
         ),
         quote: blog.detailedContent.quote.replace(/Digital marketing/gi, label),
         conclusion: blog.detailedContent.conclusion.replace(
           /Digital marketing/gi,
-          label
+          label,
         ),
       },
     });
 
     if (sectionRef.current) {
       const yOffset = -120; // Offset for fixed header
-      const y = sectionRef.current.getBoundingClientRect().top + window.scrollY + yOffset;
+      const y =
+        sectionRef.current.getBoundingClientRect().top +
+        window.scrollY +
+        yOffset;
       window.scrollTo({ top: y, behavior: "smooth" });
     }
   };
 
   return (
-    <section ref={sectionRef} className="relative w-full overflow-hidden bg-white py-14 md:py-20">
+    <section
+      ref={sectionRef}
+      className="relative w-full overflow-hidden bg-white py-14 md:py-20"
+    >
       <div className="site-pad mx-auto grid max-w-[1400px] grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12 xl:gap-14">
         <article className="space-y-10 lg:col-span-8">
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[20px] bg-slate-100 md:rounded-[24px]">
@@ -251,7 +168,7 @@ export default function BlogDetails({ blog }: { blog: Blog }) {
               Categories
             </h3>
             <ul className="space-y-1">
-              {blogDetails.categories.map((cat) => {
+              {blogDetails.categories.map((cat: any) => {
                 const isActive = cat.slug === activeCategory;
                 return (
                   <li key={cat.slug}>
@@ -287,7 +204,7 @@ export default function BlogDetails({ blog }: { blog: Blog }) {
               Recent Posts
             </h3>
             <div className="space-y-5">
-              {blogDetails.recentPosts.map((post) => (
+              {blogDetails.recentPosts.map((post: any) => (
                 <Link
                   key={post.title}
                   href={post.link}

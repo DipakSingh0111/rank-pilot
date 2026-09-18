@@ -4,10 +4,10 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
-import data from "../../data/data.json";
+import { site, SectionProps, FaqPageData } from "@/data";
 
-export default function FaqSection() {
-  const faqPage = data.categories.RankPilot.sections.FaqPage.variants.RankPilotFaqPage1;
+export default function FaqSection({ data, className }: SectionProps<FaqPageData> = {}) {
+  const faqPage = data || site.faqPage;
   const [openId, setOpenId] = useState<string>("01");
 
   const toggleFaq = (id: string) => {
@@ -128,7 +128,7 @@ export default function FaqSection() {
                 className="object-cover"
               />
               {/* Top Gradient Overlay so text is readable */}
-              <div className="absolute inset-0 bg-gradient-to-b from-[#f4faff] via-[#f4faff]/90 to-transparent"></div>
+              <div className="absolute inset-0 bg-gradient-to-b from-[#f4faff] via-[#f4faff]/95 via-60% to-transparent to-[85%]"></div>
               
               {/* Content on top */}
               <div className="relative z-10 p-8 md:p-12">

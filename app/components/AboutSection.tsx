@@ -10,8 +10,8 @@ import {
   ArrowRight,
   BarChart2,
 } from "lucide-react";
-import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
+import { site, SectionProps, AboutUsData } from "@/data";
 
 const iconMap: Record<string, React.ElementType> = {
   Lightbulb,
@@ -22,10 +22,10 @@ const iconMap: Record<string, React.ElementType> = {
 };
 
 export default function AboutSection({
-  showCTA = true,
-}: { showCTA?: boolean } = {}) {
+      showCTA = true,
+      data, className }: { showCTA?: boolean } & SectionProps<AboutUsData> = {}) {
   const aboutUs =
-    data.categories.RankPilot.sections.AboutUs.variants.RankPilotAboutUs1;
+    data || site.aboutUs;
   const features = aboutUs.features.map((f) => ({
     ...f,
     icon: iconMap[f.icon],

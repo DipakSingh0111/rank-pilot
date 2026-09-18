@@ -3,10 +3,10 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import data from "../../data/data.json";
+import { site, SectionProps, ProjectsPageData } from "@/data";
 
-export default function ProjectsGrid() {
-  const projectsPage = data.categories.RankPilot.sections.ProjectsPage.variants.RankPilotProjectsPage1;
+export default function ProjectsGrid({ data, className }: SectionProps<ProjectsPageData> = {}) {
+  const projectsPage = data || site.projectsPage;
 
   return (
     <section className="relative w-full bg-white py-10 md:py-16 site-pad overflow-hidden">

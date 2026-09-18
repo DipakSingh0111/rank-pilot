@@ -5,16 +5,16 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ChevronDown, ArrowRight, Menu, X } from "lucide-react";
-import data from "../../../data/data.json";
+import { site, SectionProps, HeaderData } from "@/data";
 
-export default function Header() {
+export default function Header({ data, className }: SectionProps<HeaderData> = {}) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [activeMobileDropdown, setActiveMobileDropdown] = useState<
     string | null
   >(null);
   const pathname = usePathname();
-  const header = data.categories.RankPilot.sections.Header.variants.RankPilotHeader1;
+  const header = data || site.header;
 
   const isLinkActive = (url?: string, subLinks?: { url: string }[]) => {
     if (url) {

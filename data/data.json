@@ -641,7 +641,7 @@
                   "quote": "Working with this team has been a game-changer for our business. Their strategic approach and dedication helped us achieve results beyond our expectations. Highly professional and easy to work with!",
                   "name": "Sarah Mitchell",
                   "role": "CEO, BrightWave Solutions",
-                  "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+                  "avatar": "/images/rank_pilot_01.jpg",
                   "stars": 5
                 },
                 {
@@ -649,7 +649,7 @@
                   "quote": "Their expertise and data-driven strategies significantly improved our online presence. The team understood our goals perfectly and delivered exceptional results. We couldn't be happier with the partnership!",
                   "name": "James Carter",
                   "role": "Founder, NextGen Labs",
-                  "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+                  "avatar": "/images/rank_pilot_02.jpg",
                   "stars": 5
                 },
                 {
@@ -657,7 +657,7 @@
                   "quote": "From the initial consultation to ongoing support, everything has been seamless. Their innovative ideas and consistent communication made the entire process smooth and effective. I highly recommend their services!",
                   "name": "Emily Rodriguez",
                   "role": "Marketing Head, Sphere Media",
-                  "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+                  "avatar": "/images/rank_pilot_05.jpg",
                   "stars": 5
                 },
                 {
@@ -665,7 +665,7 @@
                   "quote": "From the initial consultation to ongoing support, everything has been seamless. Their innovative ideas and consistent communication made the entire process smooth and effective. I highly recommend their services!",
                   "name": "Emily Rodriguez",
                   "role": "Marketing Head, Sphere Media",
-                  "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+                  "avatar": "/images/rank_pilot_04.jpg",
                   "stars": 5
                 }
               ]
@@ -676,7 +676,7 @@
           "variants": {
             "RankPilotCtaBanner1": {
               "backgroundImage": {
-                "src": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop",
+                "src": "/images/rank_pilot_05.jpg",
                 "alt": "Office Desk Background"
               },
               "badge": "Let's Grow Together",
@@ -707,14 +707,14 @@
               "blogs": [
                 {
                   "id": 1,
-                  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_06.jpg",
                   "date": "8 December 2024",
                   "author": "Alex Carey",
                   "title": "Stay Ahead with Expert Insight & Industry Trends",
                   "description": "Discover actionable strategies, thought leadership, and the latest development in digital marketing.",
                   "link": "/blog/stay-ahead-with-expert-insight",
                   "detailedContent": {
-                    "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+                    "heroImage": "/images/rank_pilot_07.jpg",
                     "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
                     "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
                     "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
@@ -751,14 +751,14 @@
                 },
                 {
                   "id": 2,
-                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_08.jpg",
                   "date": "8 December 2024",
                   "author": "Alex Carey",
                   "title": "Unlocking Business Potential: Expert Insights & Strategies",
                   "description": "Explore our blog for the latest insights, innovative strategies, and practical tips to accelerate your business growth.",
                   "link": "/blog/unlocking-business-potential",
                   "detailedContent": {
-                    "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+                    "heroImage": "/images/rank_pilot_09.jpg",
                     "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
                     "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
                     "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
@@ -795,14 +795,14 @@
                 },
                 {
                   "id": 3,
-                  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_10.jpg",
                   "date": "8 December 2024",
                   "author": "Alex Carey",
                   "title": "Explore our latest articles for actionable strategies, industry",
                   "description": "This heading aims to highlight the value of your blog content and encourage more readers to explore.",
                   "link": "/blog/explore-latest-articles",
                   "detailedContent": {
-                    "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+                    "heroImage": "/images/rank_pilot_11.jpg",
                     "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
                     "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
                     "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
@@ -839,14 +839,14 @@
                 },
                 {
                   "id": 4,
-                  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_12.jpg",
                   "date": "8 December 2024",
                   "author": "Alex Carey",
                   "title": "Stay Ahead with Expert Insight & Industry Trends",
                   "description": "Discover actionable strategies, thought leadership, and the latest development in digital marketing.",
                   "link": "/blog/stay-ahead-with-expert-insight",
                   "detailedContent": {
-                    "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+                    "heroImage": "/images/rank_pilot_13.jpg",
                     "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
                     "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
                     "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
@@ -883,14 +883,14 @@
                 },
                 {
                   "id": 5,
-                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_14.jpg",
                   "date": "8 December 2024",
                   "author": "Alex Carey",
                   "title": "Unlocking Business Potential: Expert Insights & Strategies",
                   "description": "Explore our blog for the latest insights, innovative strategies, and practical tips to accelerate your business growth.",
                   "link": "/blog/unlocking-business-potential",
                   "detailedContent": {
-                    "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+                    "heroImage": "/images/rank_pilot_15.jpg",
                     "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
                     "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
                     "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
@@ -927,14 +927,14 @@
                 },
                 {
                   "id": 6,
-                  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_16.jpg",
                   "date": "8 December 2024",
                   "author": "Alex Carey",
                   "title": "Explore our latest articles for actionable strategies, industry",
                   "description": "This heading aims to highlight the value of your blog content and encourage more readers to explore.",
                   "link": "/blog/explore-latest-articles",
                   "detailedContent": {
-                    "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+                    "heroImage": "/images/rank_pilot_01.jpg",
                     "introduction": "Digital marketing continues to evolve at a rapid pace, and 2026 brings new opportunities for businesses to connect with their audience in smarter and more meaningful ways. Whether you're a startup or an established brand, having a well-planned digital marketing strategy is essential for long-term growth.",
                     "whyItMatters": "With more people online than ever before, digital marketing helps businesses increase brand visibility, generate quality leads, and drive higher conversions. From search engines to social media, the digital landscape offers endless opportunities to reach the right audience at the right time.",
                     "quote": "Digital marketing is no longer just an option — it's a necessity for businesses that want to grow, compete, and stay relevant in 2026 and beyond.",
@@ -988,7 +988,7 @@
                   "url": "/about"
                 },
                 "image": {
-                  "src": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=800&auto=format&fit=crop&q=80",
+                  "src": "/images/rank_pilot_02.jpg",
                   "alt": "Office Cityscape"
                 }
               },
@@ -1004,7 +1004,7 @@
                   "url": "/about"
                 },
                 "image": {
-                  "src": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=800&auto=format&fit=crop&q=80",
+                  "src": "/images/rank_pilot_17.jpg",
                   "alt": "Dart hitting bullseye"
                 }
               }
@@ -1105,7 +1105,7 @@
                     "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
                   ],
                   "image": {
-                    "src": "https://images.unsplash.com/photo-1572177812156-58036aae439c?w=800&auto=format&fit=crop&q=80",
+                    "src": "/images/rank_pilot_04.jpg",
                     "alt": "SEO Magnifying Glass over charts"
                   },
                   "stats": [
@@ -1204,7 +1204,7 @@
                     "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
                   ],
                   "image": {
-                    "src": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&auto=format&fit=crop&q=80",
+                    "src": "/images/rank_pilot_05.jpg",
                     "alt": "SEO Magnifying Glass over charts"
                   },
                   "stats": [
@@ -1303,7 +1303,7 @@
                     "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
                   ],
                   "image": {
-                    "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80",
+                    "src": "/images/rank_pilot_06.jpg",
                     "alt": "SEO Magnifying Glass over charts"
                   },
                   "stats": [
@@ -1402,7 +1402,7 @@
                     "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
                   ],
                   "image": {
-                    "src": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&auto=format&fit=crop&q=80",
+                    "src": "/images/rank_pilot_07.jpg",
                     "alt": "SEO Magnifying Glass over charts"
                   },
                   "stats": [
@@ -1501,7 +1501,7 @@
                     "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
                   ],
                   "image": {
-                    "src": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&auto=format&fit=crop&q=80",
+                    "src": "/images/rank_pilot_08.jpg",
                     "alt": "SEO Magnifying Glass over charts"
                   },
                   "stats": [
@@ -1600,7 +1600,7 @@
                     "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
                   ],
                   "image": {
-                    "src": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&auto=format&fit=crop&q=80",
+                    "src": "/images/rank_pilot_09.jpg",
                     "alt": "SEO Magnifying Glass over charts"
                   },
                   "stats": [
@@ -1699,7 +1699,7 @@
                     "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
                   ],
                   "image": {
-                    "src": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&auto=format&fit=crop&q=80",
+                    "src": "/images/rank_pilot_10.jpg",
                     "alt": "SEO Magnifying Glass over charts"
                   },
                   "stats": [
@@ -1798,7 +1798,7 @@
                     "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
                   ],
                   "image": {
-                    "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=80",
+                    "src": "/images/rank_pilot_11.jpg",
                     "alt": "SEO Magnifying Glass over charts"
                   },
                   "stats": [
@@ -1897,7 +1897,7 @@
                     "We offer comprehensive solutions including keyword research, on-page optimization, link building, and technical SEO to ensure your brand stands out in an ever-evolving digital landscape."
                   ],
                   "image": {
-                    "src": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&auto=format&fit=crop&q=80",
+                    "src": "/images/rank_pilot_12.jpg",
                     "alt": "SEO Magnifying Glass over charts"
                   },
                   "stats": [
@@ -2110,7 +2110,7 @@
                   "quote": "Working with this team has been a game-changer for our business. Their strategic approach and dedication helped us achieve results beyond our expectations. Highly professional and easy to work with!",
                   "name": "Sarah Mitchell",
                   "designation": "CEO, BrightWave Solutions",
-                  "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&q=80",
+                  "image": "/images/rank_pilot_13.jpg",
                   "featured": false
                 },
                 {
@@ -2118,7 +2118,7 @@
                   "quote": "Their expertise and data-driven strategies significantly improved our online presence. The team understood our goals perfectly and delivered exceptional results. We couldn't be happier with the partnership!",
                   "name": "James Carter",
                   "designation": "Founder, NextGen Labs",
-                  "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&q=80",
+                  "image": "/images/rank_pilot_14.jpg",
                   "featured": true
                 },
                 {
@@ -2126,7 +2126,7 @@
                   "quote": "From the initial consultation to ongoing support, everything has been seamless. Their innovative ideas and consistent communication made the entire process smooth and effective. I highly recommend their services!",
                   "name": "Emily Rodriguez",
                   "designation": "Marketing Head, Sphere Media",
-                  "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&q=80",
+                  "image": "/images/rank_pilot_15.jpg",
                   "featured": false
                 }
               ]
@@ -2145,42 +2145,42 @@
               "items": [
                 {
                   "id": "1",
-                  "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_16.jpg",
                   "category": "Home Decor",
                   "title": "Modern Furniture Brand Goes Digital",
                   "description": "Helped a home decor brand build a strong online presence through SEO and performance marketing, resulting in higher visibility and increased sales."
                 },
                 {
                   "id": "2",
-                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_01.jpg",
                   "category": "E-Commerce",
                   "title": "Scaling an Online Fashion Store",
                   "description": "Developed and executed a data-driven strategy to increase website traffic, generate quality leads, and boost online revenue for a fashion brand."
                 },
                 {
                   "id": "3",
-                  "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_02.jpg",
                   "category": "Healthcare",
                   "title": "Increasing Patient Appointments",
                   "description": "Implemented local SEO and targeted ad campaigns to improve search visibility and help the clinic attract more patients."
                 },
                 {
                   "id": "4",
-                  "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_17.jpg",
                   "category": "Real Estate",
                   "title": "Generating Quality Leads for a Developer",
                   "description": "Created a complete digital marketing strategy to drive high-intent leads and increase site visits for a real estate developer."
                 },
                 {
                   "id": "5",
-                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_04.jpg",
                   "category": "SaaS",
                   "title": "Lead Generation for a SaaS Platform",
                   "description": "Ran multi-channel campaigns and optimized landing pages to generate high-quality leads and increase free trial sign-ups."
                 },
                 {
                   "id": "6",
-                  "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_05.jpg",
                   "category": "Food & Beverage",
                   "title": "Boosting Brand Visibility for a Restaurant",
                   "description": "Executed a local SEO and social media strategy to increase brand awareness and drive more customers to their outlets."
@@ -2296,7 +2296,7 @@
                 ]
               },
               "map": {
-                "image": "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1600&auto=format&fit=crop&q=80",
+                "image": "/images/rank_pilot_06.jpg",
                 "cardTitle": "Find Us Here",
                 "address": "123 Business Park, Sector 62,\nNoida, Uttar Pradesh 201301, India",
                 "cta": "Get Directions"
@@ -2379,7 +2379,7 @@
                 "title": "Let's Talk",
                 "description": "Our team is here to help you with any questions about our services, pricing, or strategy.",
                 "cta": "Contact Us",
-                "image": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=800&auto=format&fit=crop&q=80"
+                "image": "/images/rank_pilot_07.jpg"
               }
             }
           }
@@ -3294,34 +3294,76 @@
                 {
                   "title": "Stay Ahead with Expert Insight & Industry Trends",
                   "date": "Jan 10, 2026",
-                  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_08.jpg",
                   "link": "/blog/stay-ahead-with-expert-insight"
                 },
                 {
                   "title": "Unlocking Business Potential: Expert Insights & Strategies",
                   "date": "Jan 08, 2026",
-                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_09.jpg",
                   "link": "/blog/unlocking-business-potential"
                 },
                 {
                   "title": "Explore our latest articles for actionable strategies, industry",
                   "date": "Jan 05, 2026",
-                  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_10.jpg",
                   "link": "/blog/explore-latest-articles"
                 },
                 {
                   "title": "Top Content Marketing Trends to Watch",
                   "date": "Dec 28, 2025",
-                  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_11.jpg",
                   "link": "/blog/stay-ahead-with-expert-insight"
                 },
                 {
                   "title": "A Beginner's Guide to Google Ads",
                   "date": "Dec 20, 2025",
-                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_12.jpg",
                   "link": "/blog/unlocking-business-potential"
                 }
-              ]
+              ],
+              "categoryCopy": {
+                "digital-marketing": {
+                  "whyTitle": "Why Digital Marketing Matters in 2026",
+                  "strategiesTitle": "Key Digital Marketing Strategies for 2026",
+                  "introPrefix": ""
+                },
+                "seo": {
+                  "whyTitle": "Why SEO Matters in 2026",
+                  "strategiesTitle": "Key SEO Strategies for 2026",
+                  "introPrefix": "Search visibility is one of the strongest growth drivers for modern brands. "
+                },
+                "social-media": {
+                  "whyTitle": "Why Social Media Marketing Matters in 2026",
+                  "strategiesTitle": "Key Social Media Strategies for 2026",
+                  "introPrefix": "Social platforms are where conversations, communities, and conversions happen. "
+                },
+                "content-marketing": {
+                  "whyTitle": "Why Content Marketing Matters in 2026",
+                  "strategiesTitle": "Key Content Marketing Strategies for 2026",
+                  "introPrefix": "Useful content builds trust and keeps your brand top of mind. "
+                },
+                "paid-advertising": {
+                  "whyTitle": "Why Paid Advertising Matters in 2026",
+                  "strategiesTitle": "Key Paid Advertising Strategies for 2026",
+                  "introPrefix": "Paid media helps you reach the right audience faster with measurable ROI. "
+                },
+                "email-marketing": {
+                  "whyTitle": "Why Email Marketing Matters in 2026",
+                  "strategiesTitle": "Key Email Marketing Strategies for 2026",
+                  "introPrefix": "Email remains one of the highest-ROI channels for nurturing leads. "
+                },
+                "analytics-data": {
+                  "whyTitle": "Why Analytics & Data Matter in 2026",
+                  "strategiesTitle": "Key Analytics Strategies for 2026",
+                  "introPrefix": "Data-backed decisions help teams improve performance with clarity. "
+                },
+                "marketing-strategy": {
+                  "whyTitle": "Why Marketing Strategy Matters in 2026",
+                  "strategiesTitle": "Key Marketing Strategy Frameworks for 2026",
+                  "introPrefix": "A clear strategy connects your goals, channels, and growth plan. "
+                }
+              }
             }
           }
         },
@@ -3339,7 +3381,7 @@
                   "id": "lifestyle-brand-ecommerce",
                   "slug": "boosting-online-sales-lifestyle-brand",
                   "category": "E-Commerce",
-                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_13.jpg",
                   "title": "Boosting Online Sales for a Lifestyle Brand",
                   "description": "Helped a lifestyle e-commerce brand improve SEO visibility and conversion rates, resulting in higher traffic and increased online sales.",
                   "metrics": [
@@ -3440,9 +3482,9 @@
                     "galleryLabel": "PROJECT GALLERY",
                     "galleryTitle": "A Closer Look",
                     "gallery": [
-                      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+                      "/images/rank_pilot_14.jpg",
+                      "/images/rank_pilot_15.jpg",
+                      "/images/rank_pilot_16.jpg"
                     ],
                     "feedbackLabel": "CLIENT FEEDBACK",
                     "feedbackTitle": "What the Client Says",
@@ -3450,7 +3492,7 @@
                     "client": {
                       "name": "Rahul Mehta",
                       "role": "Founder, HomeNest",
-                      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+                      "avatar": "/images/rank_pilot_01.jpg"
                     }
                   }
                 },
@@ -3458,7 +3500,7 @@
                   "id": "saas-signups",
                   "slug": "growing-signups-saas-platform",
                   "category": "SaaS",
-                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_02.jpg",
                   "title": "Growing Sign-Ups for a SaaS Platform",
                   "description": "Developed a complete digital strategy to increase brand awareness, generate quality leads, and boost free trial sign-ups for a SaaS company.",
                   "metrics": [
@@ -3554,9 +3596,9 @@
                     "galleryLabel": "PROJECT GALLERY",
                     "galleryTitle": "A Closer Look",
                     "gallery": [
-                      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+                      "/images/rank_pilot_17.jpg",
+                      "/images/rank_pilot_04.jpg",
+                      "/images/rank_pilot_05.jpg"
                     ],
                     "feedbackLabel": "CLIENT FEEDBACK",
                     "feedbackTitle": "What the Client Says",
@@ -3564,7 +3606,7 @@
                     "client": {
                       "name": "Rahul Mehta",
                       "role": "Founder, SaaS Brand",
-                      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+                      "avatar": "/images/rank_pilot_06.jpg"
                     }
                   }
                 },
@@ -3572,7 +3614,7 @@
                   "id": "healthcare-clinic",
                   "slug": "building-online-presence-clinic",
                   "category": "Healthcare",
-                  "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=900&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_07.jpg",
                   "title": "Building Online Presence for a Clinic",
                   "description": "Implemented local SEO and targeted campaigns to improve search visibility and help the clinic attract more patients online.",
                   "metrics": [
@@ -3668,9 +3710,9 @@
                     "galleryLabel": "PROJECT GALLERY",
                     "galleryTitle": "A Closer Look",
                     "gallery": [
-                      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+                      "/images/rank_pilot_08.jpg",
+                      "/images/rank_pilot_09.jpg",
+                      "/images/rank_pilot_10.jpg"
                     ],
                     "feedbackLabel": "CLIENT FEEDBACK",
                     "feedbackTitle": "What the Client Says",
@@ -3678,7 +3720,7 @@
                     "client": {
                       "name": "Rahul Mehta",
                       "role": "Founder, Healthcare Brand",
-                      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+                      "avatar": "/images/rank_pilot_11.jpg"
                     }
                   }
                 },
@@ -3686,7 +3728,7 @@
                   "id": "real-estate-leads",
                   "slug": "qualified-leads-real-estate",
                   "category": "Real Estate",
-                  "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_12.jpg",
                   "title": "Generating Qualified Leads for a Real Estate Developer",
                   "description": "Created a performance-driven campaign to attract high-intent buyers and generate quality leads for a real estate project.",
                   "metrics": [
@@ -3782,9 +3824,9 @@
                     "galleryLabel": "PROJECT GALLERY",
                     "galleryTitle": "A Closer Look",
                     "gallery": [
-                      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+                      "/images/rank_pilot_13.jpg",
+                      "/images/rank_pilot_14.jpg",
+                      "/images/rank_pilot_15.jpg"
                     ],
                     "feedbackLabel": "CLIENT FEEDBACK",
                     "feedbackTitle": "What the Client Says",
@@ -3792,7 +3834,7 @@
                     "client": {
                       "name": "Rahul Mehta",
                       "role": "Founder, Real Estate Brand",
-                      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+                      "avatar": "/images/rank_pilot_16.jpg"
                     }
                   }
                 },
@@ -3800,7 +3842,7 @@
                   "id": "education-enrollments",
                   "slug": "increasing-enrollments-learning-platform",
                   "category": "Education",
-                  "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_01.jpg",
                   "title": "Increasing Enrollments for an Online Learning Platform",
                   "description": "Used SEO, content marketing, and paid ads to increase course visibility and drive higher student enrollments.",
                   "metrics": [
@@ -3896,9 +3938,9 @@
                     "galleryLabel": "PROJECT GALLERY",
                     "galleryTitle": "A Closer Look",
                     "gallery": [
-                      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+                      "/images/rank_pilot_02.jpg",
+                      "/images/rank_pilot_17.jpg",
+                      "/images/rank_pilot_04.jpg"
                     ],
                     "feedbackLabel": "CLIENT FEEDBACK",
                     "feedbackTitle": "What the Client Says",
@@ -3906,7 +3948,7 @@
                     "client": {
                       "name": "Rahul Mehta",
                       "role": "Founder, Education Brand",
-                      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+                      "avatar": "/images/rank_pilot_05.jpg"
                     }
                   }
                 },
@@ -3914,7 +3956,7 @@
                   "id": "restaurant-footfall",
                   "slug": "driving-footfall-restaurant-chain",
                   "category": "Local Business",
-                  "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_06.jpg",
                   "title": "Driving Footfall for a Restaurant Chain",
                   "description": "Executed a local SEO and social media strategy to increase brand awareness and drive more customers to their outlets.",
                   "metrics": [
@@ -4010,9 +4052,9 @@
                     "galleryLabel": "PROJECT GALLERY",
                     "galleryTitle": "A Closer Look",
                     "gallery": [
-                      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80",
-                      "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&auto=format&fit=crop&q=80"
+                      "/images/rank_pilot_07.jpg",
+                      "/images/rank_pilot_08.jpg",
+                      "/images/rank_pilot_09.jpg"
                     ],
                     "feedbackLabel": "CLIENT FEEDBACK",
                     "feedbackTitle": "What the Client Says",
@@ -4020,7 +4062,7 @@
                     "client": {
                       "name": "Rahul Mehta",
                       "role": "Founder, Local Business Brand",
-                      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+                      "avatar": "/images/rank_pilot_10.jpg"
                     }
                   }
                 }
@@ -4042,7 +4084,7 @@
                   "slug": "ecommerce",
                   "title": "E-Commerce",
                   "icon": "ShoppingCart",
-                  "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_11.jpg",
                   "description": "Drive more traffic, increase conversions, and boost online sales with data-driven digital strategies.",
                   "details": {
                     "overviewLabel": "INDUSTRY OVERVIEW",
@@ -4079,7 +4121,7 @@
                         "Improve brand visibility",
                         "Build long-term customer loyalty"
                       ],
-                      "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=900&auto=format&fit=crop&q=80"
+                      "image": "/images/rank_pilot_12.jpg"
                     },
                     "servicesLabel": "OUR SERVICES",
                     "servicesTitle": "How We Help E-Commerce Brands Grow",
@@ -4140,7 +4182,7 @@
                   "slug": "healthcare",
                   "title": "Healthcare",
                   "icon": "HeartPulse",
-                  "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_13.jpg",
                   "description": "Build trust and attract more patients with local SEO, content marketing, and targeted campaigns.",
                   "details": {
                     "overviewLabel": "INDUSTRY OVERVIEW",
@@ -4177,7 +4219,7 @@
                         "Improve brand visibility",
                         "Build long-term customer loyalty"
                       ],
-                      "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+                      "image": "/images/rank_pilot_14.jpg"
                     },
                     "servicesLabel": "OUR SERVICES",
                     "servicesTitle": "How We Help Healthcare Brands Grow",
@@ -4238,7 +4280,7 @@
                   "slug": "real-estate",
                   "title": "Real Estate",
                   "icon": "Building2",
-                  "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_15.jpg",
                   "description": "Generate high-quality leads and increase property inquiries with performance marketing.",
                   "details": {
                     "overviewLabel": "INDUSTRY OVERVIEW",
@@ -4275,7 +4317,7 @@
                         "Improve brand visibility",
                         "Build long-term customer loyalty"
                       ],
-                      "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+                      "image": "/images/rank_pilot_16.jpg"
                     },
                     "servicesLabel": "OUR SERVICES",
                     "servicesTitle": "How We Help Real Estate Brands Grow",
@@ -4336,7 +4378,7 @@
                   "slug": "education",
                   "title": "Education",
                   "icon": "GraduationCap",
-                  "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_01.jpg",
                   "description": "Increase course enrollments and brand visibility through SEO and digital campaigns.",
                   "details": {
                     "overviewLabel": "INDUSTRY OVERVIEW",
@@ -4373,7 +4415,7 @@
                         "Improve brand visibility",
                         "Build long-term customer loyalty"
                       ],
-                      "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+                      "image": "/images/rank_pilot_02.jpg"
                     },
                     "servicesLabel": "OUR SERVICES",
                     "servicesTitle": "How We Help Education Brands Grow",
@@ -4434,7 +4476,7 @@
                   "slug": "hospitality",
                   "title": "Hospitality",
                   "icon": "Hotel",
-                  "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_17.jpg",
                   "description": "Attract more bookings and improve brand presence with local and social strategies.",
                   "details": {
                     "overviewLabel": "INDUSTRY OVERVIEW",
@@ -4471,7 +4513,7 @@
                         "Improve brand visibility",
                         "Build long-term customer loyalty"
                       ],
-                      "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+                      "image": "/images/rank_pilot_04.jpg"
                     },
                     "servicesLabel": "OUR SERVICES",
                     "servicesTitle": "How We Help Hospitality Brands Grow",
@@ -4532,7 +4574,7 @@
                   "slug": "technology",
                   "title": "Technology",
                   "icon": "Cpu",
-                  "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_05.jpg",
                   "description": "Scale product awareness and lead generation with modern digital growth strategies.",
                   "details": {
                     "overviewLabel": "INDUSTRY OVERVIEW",
@@ -4569,7 +4611,7 @@
                         "Improve brand visibility",
                         "Build long-term customer loyalty"
                       ],
-                      "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+                      "image": "/images/rank_pilot_06.jpg"
                     },
                     "servicesLabel": "OUR SERVICES",
                     "servicesTitle": "How We Help Technology Brands Grow",
@@ -4630,7 +4672,7 @@
                   "slug": "food-beverage",
                   "title": "Food & Beverage",
                   "icon": "UtensilsCrossed",
-                  "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_07.jpg",
                   "description": "Increase footfall and online orders with local SEO and engaging social campaigns.",
                   "details": {
                     "overviewLabel": "INDUSTRY OVERVIEW",
@@ -4667,7 +4709,7 @@
                         "Improve brand visibility",
                         "Build long-term customer loyalty"
                       ],
-                      "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+                      "image": "/images/rank_pilot_08.jpg"
                     },
                     "servicesLabel": "OUR SERVICES",
                     "servicesTitle": "How We Help Food & Beverage Brands Grow",
@@ -4728,7 +4770,7 @@
                   "slug": "manufacturing",
                   "title": "Manufacturing",
                   "icon": "Factory",
-                  "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&auto=format&fit=crop&q=80",
+                  "image": "/images/rank_pilot_09.jpg",
                   "description": "Generate B2B leads and strengthen brand authority with targeted digital marketing.",
                   "details": {
                     "overviewLabel": "INDUSTRY OVERVIEW",
@@ -4765,7 +4807,7 @@
                         "Improve brand visibility",
                         "Build long-term customer loyalty"
                       ],
-                      "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=700&auto=format&fit=crop&q=80"
+                      "image": "/images/rank_pilot_10.jpg"
                     },
                     "servicesLabel": "OUR SERVICES",
                     "servicesTitle": "How We Help Manufacturing Brands Grow",

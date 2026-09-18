@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
-import data from "../../data/data.json";
+import { site, SectionProps, CaseStudiesPageData } from "@/data";
 
 type Metric = { value: string; label: string };
 
@@ -17,8 +17,8 @@ type CaseStudy = {
   metrics: Metric[];
 };
 
-export default function CaseStudiesGrid() {
-  const caseStudiesPage = data.categories.RankPilot.sections.CaseStudiesPage.variants.RankPilotCaseStudiesPage1;
+export default function CaseStudiesGrid({ data, className }: SectionProps<CaseStudiesPageData> = {}) {
+  const caseStudiesPage = data || site.caseStudiesPage;
 
   return (
     <section className="relative w-full overflow-hidden bg-white site-pad py-14 md:py-20">

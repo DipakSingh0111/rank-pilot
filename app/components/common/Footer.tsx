@@ -12,7 +12,7 @@ import {
   Clock,
   ArrowUp,
 } from "lucide-react";
-import data from "../../../data/data.json";
+import { site, SectionProps, FooterData } from "@/data";
 
 const FacebookIcon = () => (
   <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden>
@@ -110,8 +110,8 @@ const columnVariants: Variants = {
   }),
 };
 
-export default function Footer() {
-  const footer = data.categories.RankPilot.sections.Footer.variants.RankPilotFooter1;
+export default function Footer({ data, className }: SectionProps<FooterData> = {}) {
+  const footer = data || site.footer;
   const reduceMotion = useReducedMotion();
 
   const scrollToTop = () => {

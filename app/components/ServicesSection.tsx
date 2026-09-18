@@ -13,7 +13,7 @@ import {
   PenTool,
 } from "lucide-react";
 import { motion } from "framer-motion";
-import data from "../../data/data.json";
+import { site, SectionProps, ServicesData } from "@/data";
 
 const iconMap: Record<string, React.ElementType> = {
   BarChart2,
@@ -24,8 +24,8 @@ const iconMap: Record<string, React.ElementType> = {
   PenTool,
 };
 
-export default function ServicesSection() {
-  const servicesData = data.categories.RankPilot.sections.Services.variants.RankPilotServices1;
+export default function ServicesSection({ data, className }: SectionProps<ServicesData> = {}) {
+  const servicesData = data || site.services;
   const services = servicesData.items.map(s => ({
     ...s,
     icon: iconMap[s.icon]

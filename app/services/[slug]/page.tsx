@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import PageBanner from "../../components/common/PageBanner";
 import ServiceDetails from "../../components/ServiceDetails";
 import CtaBanner from "../../components/CtaBanner";
-import data from "../../../data/data.json";
+import { site } from "@/data";
 
 interface PageProps {
   params: {
@@ -13,7 +13,7 @@ interface PageProps {
 export default async function ServiceDetailsPage({ params }: PageProps) {
   // Await the params object according to the latest Next.js conventions
   const { slug } = await params;
-  const allServices = data.categories.RankPilot.sections.ServiceDetails.variants.RankPilotServiceDetails1 || {};
+  const allServices = site.serviceDetails || {};
   const service = (allServices as any)[slug];
 
   if (!service) {
@@ -36,7 +36,7 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
 }
 
 export function generateStaticParams() {
-  const allServices = data.categories.RankPilot.sections.ServiceDetails.variants.RankPilotServiceDetails1 || {};
+  const allServices = site.serviceDetails || {};
   return Object.keys(allServices).map((slug) => ({
     slug,
   }));

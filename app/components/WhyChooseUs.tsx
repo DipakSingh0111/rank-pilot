@@ -12,8 +12,8 @@ import {
   ArrowRight,
   BarChart3,
 } from "lucide-react";
-import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
+import { site, SectionProps, WhyChooseUsData } from "@/data";
 
 const iconMap: Record<string, React.ElementType> = {
   Users,
@@ -25,8 +25,8 @@ const iconMap: Record<string, React.ElementType> = {
   BarChart3,
 };
 
-export default function WhyChooseUs() {
-  const whyChooseUs = data.categories.RankPilot.sections.WhyChooseUs.variants.RankPilotWhyChooseUs1;
+export default function WhyChooseUs({ data, className }: SectionProps<WhyChooseUsData> = {}) {
+  const whyChooseUs = data || site.whyChooseUs;
   const features = whyChooseUs.features.map((feature) => ({
     ...feature,
     icon: iconMap[feature.icon],

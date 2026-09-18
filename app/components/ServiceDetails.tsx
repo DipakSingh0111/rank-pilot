@@ -16,8 +16,8 @@ import {
   Settings,
   ArrowRight
 } from "lucide-react";
-import data from "../../data/data.json";
 import { notFound } from "next/navigation";
+import { site, SectionProps, ServiceDetailsData } from "@/data";
 
 const iconMap: Record<string, React.ElementType> = {
   BarChart,
@@ -36,10 +36,10 @@ interface ServiceDetailsProps {
   slug: string;
 }
 
-export default function ServiceDetails({ slug }: ServiceDetailsProps) {
+export default function ServiceDetails({ slug , data, className }: ServiceDetailsProps & SectionProps<ServiceDetailsData>) {
   // Try to find the service by slug in our data
   // Using 'seo' as the primary example since it's fully populated
-  const allServices = data.categories.RankPilot.sections.ServiceDetails.variants.RankPilotServiceDetails1 || {};
+  const allServices = data || site.serviceDetails;
   const service = (allServices as any)[slug];
 
   if (!service) {

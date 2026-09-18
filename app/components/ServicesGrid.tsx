@@ -15,7 +15,7 @@ import {
   Users, 
   PieChart 
 } from "lucide-react";
-import data from "../../data/data.json";
+import { site, SectionProps, ServicesPageData } from "@/data";
 
 const iconMap: Record<string, React.ElementType> = {
   Search,
@@ -29,8 +29,8 @@ const iconMap: Record<string, React.ElementType> = {
   PieChart,
 };
 
-export default function ServicesGrid() {
-  const servicesPage = data.categories.RankPilot.sections.ServicesPage.variants.RankPilotServicesPage1;
+export default function ServicesGrid({ data, className }: SectionProps<ServicesPageData> = {}) {
+  const servicesPage = data || site.servicesPage;
 
   return (
     <section className="relative w-full bg-[#f8fafc] py-16 md:py-24 site-pad overflow-hidden">

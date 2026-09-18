@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import data from "../../../data/data.json";
+import { site, SectionProps, TopbarData } from "@/data";
 
 const GrowthIcon = () => (
   <svg className="w-5 h-5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -59,8 +59,8 @@ const TwitterIcon = () => (
   </svg>
 );
 
-export default function TopBar() {
-  const topbar = data.categories.RankPilot.sections.Topbar.variants.RankPilotTopbar1;
+export default function Topbar({ data, className }: SectionProps<TopbarData> = {}) {
+  const topbar = data || site.topbar;
 
   const renderSocialIcon = (platform: string) => {
     switch (platform) {
@@ -99,7 +99,7 @@ export default function TopBar() {
 
           {/* Social Icons */}
           <div className="flex items-center gap-4 text-[#0f172a] ml-1">
-            {(data.categories.RankPilot.sections.Footer.variants.RankPilotFooter1).brand.socials.map((social) => (
+            {site.footer.brand.socials.map((social: any) => (
               <a key={social.name} href={social.url} className="hover:text-blue-600 transition-colors" aria-label={social.name}>
                 {renderSocialIcon(social.name)}
               </a>

@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { CheckCircle2, Rocket, TrendingUp, Layers, Building, Headphones, Settings, BarChart2, ShieldCheck } from "lucide-react";
-import data from "../../data/data.json";
+import { site, SectionProps, PricingPageData } from "@/data";
 
 const iconMap: any = {
   Rocket,
@@ -16,8 +16,8 @@ const iconMap: any = {
   ShieldCheck
 };
 
-export default function PricingGrid() {
-  const pricingPage = data.categories.RankPilot.sections.PricingPage.variants.RankPilotPricingPage1;
+export default function PricingGrid({ data, className }: SectionProps<PricingPageData> = {}) {
+  const pricingPage = data || site.pricingPage;
   const [isYearly, setIsYearly] = useState(false);
 
   return (

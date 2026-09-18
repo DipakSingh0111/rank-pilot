@@ -2,7 +2,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import PageBanner from "../../components/common/PageBanner";
 import TeamMemberDetails from "../../components/TeamMemberDetails";
-import data from "../../../data/data.json";
+import { site } from "@/data";
 
 interface PageProps {
   params: Promise<{
@@ -12,7 +12,7 @@ interface PageProps {
 
 export default async function TeamMemberPage({ params }: PageProps) {
   const resolvedParams = await params;
-  const { teamSection } = data.categories.RankPilot.sections.TeamPage.variants.RankPilotTeamPage1;
+  const { teamSection } = site.teamPage;
   const member = teamSection.members.find((m: any) => m.id === resolvedParams.id);
 
   if (!member) {

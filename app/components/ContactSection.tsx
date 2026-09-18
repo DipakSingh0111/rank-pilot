@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { User, Mail, Phone, Building2, ChevronDown, PhoneCall, MapPin, Building, Clock, Navigation, Share2 } from "lucide-react";
 import { FaLinkedin, FaFacebook, FaInstagram, FaYoutube } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
-import data from "../../data/data.json";
+import { site, SectionProps, ContactPageData } from "@/data";
 
 const iconMap: any = {
   User, Mail, Phone, Building2, PhoneCall, MapPin, 
@@ -14,8 +14,8 @@ const iconMap: any = {
   Building, Clock, Navigation
 };
 
-export default function ContactSection() {
-  const contactPage = data.categories.RankPilot.sections.ContactPage.variants.RankPilotContactPage1;
+export default function ContactSection({ data, className }: SectionProps<ContactPageData> = {}) {
+  const contactPage = data || site.contactPage;
   const { form, info, map, office } = contactPage;
 
   return (

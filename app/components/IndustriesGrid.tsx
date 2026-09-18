@@ -13,7 +13,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { motion } from "framer-motion";
-import data from "../../data/data.json";
+import { site, SectionProps, IndustriesPageData } from "@/data";
 
 const iconMap: Record<string, LucideIcon> = {
   ShoppingCart,
@@ -34,8 +34,8 @@ type Industry = {
   description: string;
 };
 
-export default function IndustriesGrid() {
-  const industriesPage = data.categories.RankPilot.sections.IndustriesPage.variants.RankPilotIndustriesPage1;
+export default function IndustriesGrid({ data, className }: SectionProps<IndustriesPageData> = {}) {
+  const industriesPage = data || site.industriesPage;
 
   return (
     <section className="relative w-full overflow-hidden bg-white site-pad py-12 md:py-14">

@@ -3,11 +3,11 @@
 import React, { useState } from "react";
 import { Star, ArrowLeft, ArrowRight, Quote } from "lucide-react";
 import { motion } from "framer-motion";
-import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
+import { site, SectionProps, TestimonialsData } from "@/data";
 
-export default function Testimonials() {
-  const testimonials = data.categories.RankPilot.sections.Testimonials.variants.RankPilotTestimonials1;
+export default function Testimonials({ data, className }: SectionProps<TestimonialsData> = {}) {
+  const testimonials = data || site.testimonials;
   const list = testimonials.list;
 
   // items array holds the indices of the testimonials to display in order: [left, center, right]

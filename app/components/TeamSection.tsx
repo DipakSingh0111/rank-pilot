@@ -5,11 +5,11 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, Mail } from "lucide-react";
 import { FaLinkedin } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
-import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
+import { site, SectionProps, TeamPageData } from "@/data";
 
-export default function TeamSection() {
-  const { teamSection } = data.categories.RankPilot.sections.TeamPage.variants.RankPilotTeamPage1;
+export default function TeamSection({ data, className }: SectionProps<TeamPageData> = {}) {
+  const { teamSection } = data || site.teamPage;
   const team = teamSection.members;
 
   const [currentIndex, setCurrentIndex] = useState(0);

@@ -8,8 +8,8 @@ import {
   TrendingUp,
   ArrowRight,
 } from "lucide-react";
-import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
+import { site, SectionProps, HowItWorksData } from "@/data";
 
 const iconMap: Record<string, React.ElementType> = {
   MessageSquareShare,
@@ -18,8 +18,8 @@ const iconMap: Record<string, React.ElementType> = {
   TrendingUp,
 };
 
-export default function HowItWorks() {
-  const howItWorks = data.categories.RankPilot.sections.HowItWorks.variants.RankPilotHowItWorks1;
+export default function HowItWorks({ data, className }: SectionProps<HowItWorksData> = {}) {
+  const howItWorks = data || site.howItWorks;
   const steps = howItWorks.steps.map((step) => ({
     ...step,
     icon: iconMap[step.icon],

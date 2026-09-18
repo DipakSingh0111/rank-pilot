@@ -2,8 +2,14 @@
 
 import Link from "next/link";
 import { Calendar, User, ArrowRight } from "lucide-react";
-import data from "../../data/data.json";
+import { site, SectionProps, BlogNewsData } from "@/data";
 import Reveal from "./common/Reveal";
+
+const iconMap: Record<string, React.ElementType> = {
+  Calendar,
+  User,
+  ArrowRight,
+};
 
 type BlogItem = {
   id: number;
@@ -24,12 +30,14 @@ type Category = {
 export default function BlogNews({
   category,
   showFilters = false,
+  data,
+  className,
 }: {
   category?: string;
   showFilters?: boolean;
-}) {
-  const blogNews = data.categories.RankPilot.sections.BlogNews.variants.RankPilotBlogNews1;
-  const blogDetails = data.categories.RankPilot.sections.BlogDetails.variants.RankPilotBlogDetails1;
+} & SectionProps<BlogNewsData> = {}) {
+  const blogNews = data || site.blogNews;
+  const blogDetails = site.blogDetails;
 
   const allBlogs = category
     ? blogNews.blogs.filter((b) => b.category === category)

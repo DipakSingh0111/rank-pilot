@@ -3,12 +3,12 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Play, X } from "lucide-react";
-import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
+import { site, SectionProps, CtaBannerData } from "@/data";
 
-export default function CtaBanner() {
+export default function CtaBanner({ data, className }: SectionProps<CtaBannerData> = {}) {
   const [isVideoOpen, setIsVideoOpen] = useState(false);
-  const ctaBanner = data.categories.RankPilot.sections.CtaBanner.variants.RankPilotCtaBanner1;
+  const ctaBanner = data || site.ctaBanner;
 
   return (
     <section className="relative w-full flex items-center overflow-hidden py-12 md:py-16 site-pad">

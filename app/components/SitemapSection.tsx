@@ -4,10 +4,10 @@ import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
-import data from "../../data/data.json";
+import { site, SectionProps, SitemapPageData } from "@/data";
 
-export default function SitemapSection() {
-  const sitemapPage = data.categories.RankPilot.sections.SitemapPage.variants.RankPilotSitemapPage1;
+export default function SitemapSection({ data, className }: SectionProps<SitemapPageData> = {}) {
+  const sitemapPage = data || site.sitemapPage;
 
   return (
     <section className="w-full bg-[#f8fafc] py-16 md:py-24 site-pad min-h-screen">

@@ -16,7 +16,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { Caveat } from "next/font/google";
-import data from "../../data/data.json";
+import { site, SectionProps, GetQuotePageData } from "@/data";
 
 const caveat = Caveat({
   subsets: ["latin"],
@@ -46,8 +46,8 @@ type QuoteFeature = {
   description: string;
 };
 
-export default function QuoteSection() {
-  const getQuotePage = data.categories.RankPilot.sections.GetQuotePage.variants.RankPilotGetQuotePage1;
+export default function QuoteSection({ data, className }: SectionProps<GetQuotePageData> = {}) {
+  const getQuotePage = data || site.getQuotePage;
 
   const [projectText, setProjectText] = useState("");
   const maxChars = 500;

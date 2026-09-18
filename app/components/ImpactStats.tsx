@@ -3,8 +3,8 @@
 import React, { useEffect, useRef } from "react";
 import { Users, FileText, BarChart3, Trophy } from "lucide-react";
 import { useInView, useMotionValue, useSpring } from "framer-motion";
-import data from "../../data/data.json";
 import Reveal from "./common/Reveal";
+import { site, SectionProps, OurImpactData } from "@/data";
 
 const iconMap: Record<string, React.ElementType> = {
   Users,
@@ -41,8 +41,8 @@ function Counter({ value, suffix }: { value: number; suffix: string }) {
   return <span ref={ref}>0{suffix}</span>;
 }
 
-export default function ImpactStats() {
-  const ourImpact = data.categories.RankPilot.sections.OurImpact.variants.RankPilotOurImpact1;
+export default function ImpactStats({ data, className }: SectionProps<OurImpactData> = {}) {
+  const ourImpact = data || site.ourImpact;
   const stats = ourImpact.stats.map((stat) => ({
     ...stat,
     icon: iconMap[stat.icon],

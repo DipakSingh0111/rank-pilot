@@ -4,12 +4,11 @@ import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { Star, Quote } from "lucide-react";
-import data from "../../data/data.json";
+import { site, SectionProps, TestimonialsPageData } from "@/data";
 
-export default function TestimonialsGrid() {
+export default function TestimonialsGrid({ data, className }: SectionProps<TestimonialsPageData> = {}) {
   const testimonialsPage =
-    data.categories.RankPilot.sections.TestimonialsPage.variants
-      .RankPilotTestimonialsPage1;
+    data || site.testimonialsPage;
 
   return (
     <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 site-pad overflow-hidden">
