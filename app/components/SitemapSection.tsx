@@ -11,7 +11,7 @@ export default function SitemapSection({ data, className }: SectionProps<Sitemap
 
   return (
     <section className="w-full bg-[#f8fafc] py-16 md:py-24 site-pad min-h-screen">
-      <div className="max-w-[1400px] mx-auto">
+      <div className="max-w-[1500px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8">
           {sitemapPage.categories.map((category: any, idx: number) => (
             <motion.div

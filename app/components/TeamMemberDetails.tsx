@@ -63,7 +63,7 @@ export default function TeamMemberDetails({ member }: TeamMemberDetailsProps) {
 
   return (
     <section className="relative w-full overflow-hidden bg-white py-14 md:py-20">
-      <div className="mx-auto max-w-[1400px] site-pad space-y-14 md:space-y-16">
+      <div className="mx-auto max-w-[1500px] site-pad space-y-14 md:space-y-16">
         {/* ========== Top hero row (equal height) ========== */}
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-stretch lg:gap-12 xl:gap-16">
           {/* Portrait */}

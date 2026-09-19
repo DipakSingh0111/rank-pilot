@@ -83,7 +83,7 @@ export default function CaseStudyDetails({
     <div className="bg-white">
       {/* About the client */}
       <section className="site-pad py-14 md:py-16">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
+        <div className="mx-auto grid max-w-[1500px] grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -145,7 +145,7 @@ export default function CaseStudyDetails({
 
       {/* Challenge & Solution */}
       <section className="bg-[#f8fbff] site-pad py-10 pb-8 md:py-12 md:pb-8">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-14">
+        <div className="mx-auto grid max-w-[1500px] grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-14">
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -209,7 +209,7 @@ export default function CaseStudyDetails({
 
       {/* Results */}
       <section className="bg-[#f4f8ff] site-pad pt-8 pb-12 md:pt-8 md:pb-14">
-        <div className="mx-auto max-w-[1400px]">
+        <div className="mx-auto max-w-[1500px]">
           <div className="mb-8 md:mb-10">
             <div className="mb-2 flex items-center gap-3">
               <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-[#0066FF]">
@@ -254,7 +254,7 @@ export default function CaseStudyDetails({
 
       {/* Gallery + Feedback */}
       <section className="bg-[#f8fbff] site-pad py-14 md:py-16">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-14">
+        <div className="mx-auto grid max-w-[1500px] grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-14">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}

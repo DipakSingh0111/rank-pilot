@@ -52,8 +52,8 @@ export default function BlogNews({
 
   return (
     <section className="relative w-full overflow-hidden bg-[#f8fbff] site-pad py-12 md:py-16">
-      <div className="mx-auto max-w-[1400px]">
-        <Reveal className="mx-auto mb-10 max-w-2xl space-y-4 text-center">
+      <div className="mx-auto max-w-[1500px]">
+        <Reveal className="mx-auto mb-10 max-w-3xl space-y-3 text-center md:mb-12 md:space-y-4">
           <div className="inline-block rounded-full bg-[#e8f3ff] px-4 py-1.5 text-[13px] font-bold text-[#0066ff]">
             {blogNews.badge}
           </div>

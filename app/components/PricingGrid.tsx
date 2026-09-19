@@ -22,7 +22,7 @@ export default function PricingGrid({ data, className }: SectionProps<PricingPag
 
   return (
     <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 site-pad overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+      <div className="max-w-[1500px] mx-auto">
         
         {/* Header Content */}
         <motion.div

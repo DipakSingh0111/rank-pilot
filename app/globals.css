@@ -38,36 +38,36 @@ body {
   font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Align content with header logo edge */
+/* Align content with header — balanced side padding */
 .site-pad {
-  padding-left: 1.5rem; /* px-6 */
-  padding-right: 1.5rem; /* px-6 */
+  padding-left: 1rem; /* 16px */
+  padding-right: 1rem;
 }
 
 @media (min-width: 768px) {
   .site-pad {
-    padding-left: 2.5rem; /* md:px-10 */
-    padding-right: 2.5rem; /* md:px-10 */
+    padding-left: 1.5rem; /* 24px */
+    padding-right: 1.5rem;
   }
 }
 
 @media (min-width: 1024px) {
   .site-pad {
-    padding-left: 4rem; /* lg:px-16 */
-    padding-right: 4rem; /* lg:px-16 */
+    padding-left: 2rem; /* 32px */
+    padding-right: 2rem;
   }
 }
 
 @media (min-width: 1280px) {
   .site-pad {
-    padding-left: 5rem; /* xl:px-20 */
-    padding-right: 5rem; /* xl:px-20 */
+    padding-left: 2.5rem; /* 40px */
+    padding-right: 2.5rem;
   }
 }
 
 .site-container {
   width: 100%;
-  max-width: 1400px;
+  max-width: 1500px;
   margin-left: auto;
   margin-right: auto;
 }

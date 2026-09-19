@@ -67,10 +67,10 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
         ))}
       </div>
 
-      <div className="max-w-[1400px] mx-auto relative z-10 site-pad">
+      <div className="site-container relative z-10 site-pad">
         
         {/* Top Header Section */}
-        <Reveal className="text-center max-w-5xl mx-auto mb-16 space-y-4">
+        <Reveal className="mx-auto mb-10 max-w-3xl space-y-3 text-center md:mb-12 md:space-y-4">
           <div className="flex items-center justify-center gap-4">
             <div className="h-[1px] w-12 bg-blue-200" />
             <span className="text-[#0066ff] font-bold text-sm tracking-widest uppercase">
@@ -86,7 +86,7 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
             </span>
           </h2>
 
-          <p className="text-slate-500 text-[16px] leading-relaxed max-w-2xl mx-auto font-medium pt-2 whitespace-normal">
+          <p className="mx-auto max-w-xl pt-1 text-[15px] font-medium leading-relaxed text-slate-500 md:text-[16px]">
             {teamSection.description}
           </p>
         </Reveal>
@@ -95,7 +95,7 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
         <Reveal className="relative">
           
           {/* Navigation Arrows (Absolute positioned on sides) */}
-          <div className="absolute top-[40%] -translate-y-1/2 left-0 right-0 flex justify-between z-20 pointer-events-none -mx-4 md:-mx-8">
+          <div className="absolute top-[40%] -translate-y-1/2 left-0 right-0 flex justify-between z-20 pointer-events-none -mx-2 md:-mx-4">
             <button
               onClick={handlePrev}
               disabled={currentIndex === 0}

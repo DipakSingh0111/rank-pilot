@@ -48,7 +48,7 @@ export default function HeroBanner({ data, className }: SectionProps<HeroBannerD
         />
 
         <div className="absolute inset-0 z-10 site-pad">
-          <div className="mx-auto flex h-full w-full max-w-[1400px] items-center">
+          <div className="mx-auto flex h-full w-full max-w-[1500px] items-center">
             <Reveal className="w-[65%] max-w-[560px] space-y-4 md:space-y-5 lg:w-[50%] lg:space-y-6">
               <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#8a94a6] lg:text-[12px]">
                 {badgePart1} <span className="mx-1 text-[#c5cad3]">|</span>{" "}
@@ -161,7 +161,7 @@ export default function HeroBanner({ data, className }: SectionProps<HeroBannerD
             {heroBanner.description}
           </p>
 
-          <div className="flex flex-col gap-4 pt-1">
+          <div className="flex flex-wrap items-center gap-4 pt-1">
             <Link
               href={heroBanner.ctaPrimary.url}
               className="inline-flex w-fit items-center gap-2 rounded-full bg-[#0066FF] px-6 py-3.5 text-[15px] font-semibold text-white shadow-[0_10px_24px_-8px_rgba(0,102,255,0.55)]"
@@ -197,15 +197,15 @@ export default function HeroBanner({ data, className }: SectionProps<HeroBannerD
           </div>
         </Reveal>
 
-        <div className="relative w-full">
+        <div className="relative w-full aspect-[4/3] sm:aspect-[16/9]">
           <Image
             src={heroBanner.image.src}
             alt={heroBanner.image.alt}
-            width={heroBanner.image.width}
-            height={heroBanner.image.height}
+            fill
+
             priority
             sizes="100vw"
-            className="h-auto w-full object-cover object-right"
+            className="object-cover object-right"
             style={{ objectPosition: "78% center" }}
           />
         </div>

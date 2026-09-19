@@ -27,9 +27,9 @@ export default function HowItWorks({ data, className }: SectionProps<HowItWorksD
 
   return (
     <section id="how-it-works" className="relative w-full bg-[#f8fbff] py-12 md:py-16 site-pad overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+      <div className="max-w-[1500px] mx-auto">
         {/* Header Section */}
-        <Reveal className="text-center max-w-4xl mx-auto mb-12 space-y-4">
+        <Reveal className="mx-auto mb-10 max-w-3xl space-y-3 text-center md:mb-12 md:space-y-4">
           {/* Badge */}
           <div className="inline-block px-5 py-2 bg-[#e8f3ff] text-[#0066ff] rounded-full text-[14px] font-bold">
             {howItWorks.badge}

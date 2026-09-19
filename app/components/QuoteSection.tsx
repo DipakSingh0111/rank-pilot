@@ -54,7 +54,7 @@ export default function QuoteSection({ data, className }: SectionProps<GetQuoteP
 
   return (
     <section className="relative overflow-x-clip bg-white site-pad py-14 md:py-20">
-      <div className="relative z-10 mx-auto grid max-w-[1400px] grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-10 xl:gap-14">
+      <div className="relative z-10 mx-auto grid max-w-[1500px] grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-10 xl:gap-14">
         {/* Left column */}
         <div className="lg:col-span-6">
           <motion.div

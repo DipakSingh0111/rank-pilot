@@ -39,7 +39,7 @@ export default function IndustriesGrid({ data, className }: SectionProps<Industr
 
   return (
     <section className="relative w-full overflow-hidden bg-white site-pad py-12 md:py-14">
-      <div className="mx-auto max-w-[1400px]">
+      <div className="mx-auto max-w-[1500px]">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}

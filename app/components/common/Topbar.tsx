@@ -75,7 +75,7 @@ export default function Topbar({ data, className }: SectionProps<TopbarData> = {
 
   return (
     <div className="hidden sm:block w-full bg-[#f4f9ff] text-slate-700 py-2.5 site-pad border-b-2 border-blue-100/50">
-      <div className="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-3 lg:gap-0 font-medium">
+      <div className="max-w-[1500px] mx-auto flex flex-col md:flex-row items-center justify-between gap-2 md:gap-0 font-medium">
         {/* Left Side: Tagline */}
         <div className="flex items-center gap-2.5">
           <GrowthIcon />
@@ -83,7 +83,7 @@ export default function Topbar({ data, className }: SectionProps<TopbarData> = {
         </div>
 
         {/* Right Side: Contact, Socials & CTA */}
-        <div className="flex items-center gap-5 flex-wrap justify-center text-[13px] text-slate-800">
+        <div className="flex items-center gap-3 md:gap-4 flex-wrap justify-center text-[12px] md:text-[13px] text-slate-800">
           {/* Email & Phone Group */}
           <div className="flex items-center gap-4">
             <a href={`mailto:${topbar.contact.email}`} className="flex items-center gap-2 hover:text-blue-600 transition-colors">

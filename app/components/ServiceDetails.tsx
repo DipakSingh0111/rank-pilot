@@ -51,7 +51,7 @@ export default function ServiceDetails({ slug , data, className }: ServiceDetail
     <div className="w-full">
       {/* 1. Overview Section */}
       <section className="relative w-full bg-white py-10 md:py-16 site-pad overflow-hidden">
-        <div className="max-w-[1400px] mx-auto">
+        <div className="max-w-[1500px] mx-auto">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
             
             {/* Left Content */}
@@ -126,7 +126,7 @@ export default function ServiceDetails({ slug , data, className }: ServiceDetail
 
       {/* 2. Key Benefits Section */}
       <section className="relative w-full bg-[#f8fafc] py-10 md:py-16 site-pad overflow-hidden">
-        <div className="max-w-[1400px] mx-auto">
+        <div className="max-w-[1500px] mx-auto">
           
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -179,14 +179,14 @@ export default function ServiceDetails({ slug , data, className }: ServiceDetail
 
       {/* 3. Our Process Section */}
       <section className="relative w-full bg-white py-10 md:py-16 site-pad overflow-hidden">
-        <div className="max-w-[1400px] mx-auto">
+        <div className="max-w-[1500px] mx-auto">
           
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2, margin: "-60px" }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className="flex flex-col items-start max-w-3xl mb-16"
+            className="flex flex-col items-start max-w-3xl mb-10 md:mb-12"
           >
             <div className="flex items-center gap-3 mb-4">
               <span className="text-[#0066ff] font-bold text-[13px] tracking-widest uppercase">

@@ -22,7 +22,7 @@ export default function CaseStudiesGrid({ data, className }: SectionProps<CaseSt
 
   return (
     <section className="relative w-full overflow-hidden bg-white site-pad py-14 md:py-20">
-      <div className="mx-auto max-w-[1400px]">
+      <div className="mx-auto max-w-[1500px]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

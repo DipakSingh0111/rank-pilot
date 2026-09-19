@@ -39,7 +39,7 @@ export default function AboutSection({
       <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-[#f0f7ff] opacity-60 rounded-full blur-[100px] pointer-events-none" />
       <div className="absolute top-10 left-0 w-[500px] h-[500px] bg-[#f0f7ff] rounded-[80px] -rotate-12 -z-10" />
 
-      <div className="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 xl:gap-20 items-stretch">
+      <div className="max-w-[1500px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-14 items-stretch">
         <Reveal
           direction="left"
           className="lg:col-span-6 xl:col-span-6 relative z-10 h-full flex flex-col justify-center"

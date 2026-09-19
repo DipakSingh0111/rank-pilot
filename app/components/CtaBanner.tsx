@@ -25,14 +25,14 @@ export default function CtaBanner({ data, className }: SectionProps<CtaBannerDat
 
         {/* Desktop Frosted Glass Overlay (Fades out to the right) */}
         <div
-          className="hidden sm:block absolute inset-0 pointer-events-none"
+          className="hidden sm:block absolute inset-y-0 left-0 w-[65%] pointer-events-none"
           style={{
             background:
-              "linear-gradient(to right, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.7) 40%, rgba(255,255,255,0) 70%)",
+              "linear-gradient(to right, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.8) 60%, rgba(255,255,255,0) 100%)",
             backdropFilter: "blur(12px)",
             WebkitMaskImage:
-              "linear-gradient(to right, black 40%, transparent 70%)",
-            maskImage: "linear-gradient(to right, black 40%, transparent 70%)",
+              "linear-gradient(to right, black 60%, transparent 100%)",
+            maskImage: "linear-gradient(to right, black 60%, transparent 100%)",
           }}
         />
         
@@ -110,3 +110,4 @@ export default function CtaBanner({ data, className }: SectionProps<CtaBannerDat
     </section>
   );
 }
+

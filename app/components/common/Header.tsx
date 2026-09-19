@@ -30,7 +30,7 @@ export default function Header({ data, className }: SectionProps<HeaderData> = {
 
   return (
     <header className="w-full border-b border-[#e8eef5] bg-white site-pad">
-      <div className="mx-auto flex h-[84px] max-w-[1400px] items-center justify-between md:h-[92px]">
+      <div className="mx-auto flex h-[84px] max-w-[1500px] items-center justify-between md:h-[92px]">
         {/* Logo + Nav */}
         <div className="flex min-w-0 items-center gap-5 lg:gap-7 xl:gap-8">
           <Link href="/" className="shrink-0">

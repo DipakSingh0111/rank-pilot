@@ -33,8 +33,8 @@ export default function ServicesGrid({ data, className }: SectionProps<ServicesP
   const servicesPage = data || site.servicesPage;
 
   return (
-    <section className="relative w-full bg-[#f8fafc] py-16 md:py-24 site-pad overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+    <section className="relative w-full bg-[#f8fafc] py-12 md:py-16 site-pad overflow-hidden">
+      <div className="max-w-[1500px] mx-auto">
         
         {/* Header Content */}
         <motion.div
@@ -42,7 +42,7 @@ export default function ServicesGrid({ data, className }: SectionProps<ServicesP
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
-          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16"
+          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-10 md:mb-12"
         >
           {/* Pill label */}
           <div className="flex items-center gap-3 mb-4">

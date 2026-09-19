@@ -70,7 +70,7 @@ export default function ServicesSection({ data, className }: SectionProps<Servic
   };
 
   return (
-    <section className="relative w-full bg-[#f8fbff] pt-10 pb-16 md:pt-16 md:pb-24 site-pad overflow-hidden">
+    <section className="relative w-full bg-[#f8fbff] pt-10 pb-8 md:pt-16 md:pb-12 site-pad overflow-hidden">
       
       {/* Top Right Decorative Element */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#f8fbff] rotate-45 translate-x-1/3 -translate-y-1/3 z-0 pointer-events-none" />
@@ -90,11 +90,11 @@ export default function ServicesSection({ data, className }: SectionProps<Servic
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2, margin: "-60px" }}
         transition={{ duration: 0.6, ease: "easeOut" }}
-        className="max-w-[1400px] mx-auto relative z-10"
+        className="max-w-[1500px] mx-auto relative z-10"
       >
         
         {/* Top Header Section */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8 lg:gap-12 mb-16 relative z-10">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-10 mb-10 md:mb-12 relative z-10">
           
           {/* Left Title */}
           <div className="shrink-0 flex flex-col items-start gap-4">
@@ -163,7 +163,7 @@ export default function ServicesSection({ data, className }: SectionProps<Servic
         </div>
 
         {/* Slider Carousel Window */}
-        <div className="overflow-hidden pt-4 pb-12 -mx-4 px-4">
+        <div className="overflow-hidden pt-4 pb-4 -mx-4 px-4">
           <div
             className="flex transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] gap-6"
             style={{

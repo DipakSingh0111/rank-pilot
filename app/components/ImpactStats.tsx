@@ -66,9 +66,9 @@ export default function ImpactStats({ data, className }: SectionProps<OurImpactD
       </div>
 
       {/* Content Container */}
-      <div className="relative z-10 max-w-[1400px] mx-auto">
+      <div className="relative z-10 max-w-[1500px] mx-auto">
         {/* Top Header Section */}
-        <Reveal className="text-center max-w-4xl mx-auto mb-12 space-y-4">
+        <Reveal className="mx-auto mb-10 max-w-3xl space-y-3 text-center md:mb-12 md:space-y-4">
           {/* Pill Badge */}
           <div className="inline-block px-4 py-1.5 bg-white/10 text-white rounded-full text-[13px] font-semibold tracking-wide">
             {ourImpact.badge}

@@ -16,7 +16,7 @@ export default function FaqSection({ data, className }: SectionProps<FaqPageData
 
   return (
     <section className="relative w-full bg-[#f8fafc] py-12 md:py-16 lg:py-20 site-pad overflow-hidden min-h-screen">
-      <div className="max-w-[1400px] mx-auto">
+      <div className="max-w-[1500px] mx-auto">
         
         {/* Header Content */}
         <motion.div
@@ -24,7 +24,7 @@ export default function FaqSection({ data, className }: SectionProps<FaqPageData
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
-          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16"
+          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-10 md:mb-12"
         >
           {/* Pill label */}
           <div className="flex items-center gap-3 mb-4">

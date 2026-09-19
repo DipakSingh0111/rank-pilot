@@ -125,22 +125,6 @@
                     {
                       "label": "Vision & Mission",
                       "url": "/vision-mission"
-                    },
-                    {
-                      "label": "Projects",
-                      "url": "/projects"
-                    },
-                    {
-                      "label": "Testimonials",
-                      "url": "/testimonials"
-                    },
-                    {
-                      "label": "Pricing",
-                      "url": "/pricing"
-                    },
-                    {
-                      "label": "FAQ",
-                      "url": "/faq"
                     }
                   ]
                 },
@@ -154,21 +138,14 @@
                       "url": "/services"
                     },
                     {
-                      "label": "SEO Services",
-                      "url": "/services/seo"
+                      "label": "Projects",
+                      "url": "/projects"
                     },
                     {
-                      "label": "Social Media Marketing",
-                      "url": "/services/smm"
+                      "label": "Testimonials",
+                      "url": "/testimonials"
                     },
-                    {
-                      "label": "Google Ads (PPC)",
-                      "url": "/services/ppc"
-                    },
-                    {
-                      "label": "Website Development",
-                      "url": "/services/web-dev"
-                    },
+                    
                     {
                       "label": "Industries We Serve",
                       "url": "/industries"

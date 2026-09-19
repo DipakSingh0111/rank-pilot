@@ -10,7 +10,7 @@ export default function ProjectsGrid({ data, className }: SectionProps<ProjectsP
 
   return (
     <section className="relative w-full bg-white py-10 md:py-16 site-pad overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+      <div className="max-w-[1500px] mx-auto">
         
         {/* Header Content */}
         <motion.div
@@ -18,7 +18,7 @@ export default function ProjectsGrid({ data, className }: SectionProps<ProjectsP
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2, margin: "-60px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
-          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16 -mx-2 sm:mx-auto"
+          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-10 md:mb-12 -mx-2 sm:mx-auto"
         >
           {/* Pill label */}
           <div className="flex items-center justify-center gap-3 mb-5 md:mb-6">

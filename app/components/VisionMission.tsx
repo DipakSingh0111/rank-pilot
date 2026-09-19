@@ -14,7 +14,7 @@ export default function VisionMission({ data, className }: SectionProps<VisionMi
     <div className="w-full">
       {/* Vision Section */}
       <section className="relative w-full bg-white pt-10 md:pt-16 pb-6 md:pb-10 site-pad overflow-hidden">
-        <div className="max-w-[1400px] mx-auto">
+        <div className="max-w-[1500px] mx-auto">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
             
             {/* Left Content (Vision) */}
@@ -23,20 +23,21 @@ export default function VisionMission({ data, className }: SectionProps<VisionMi
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut" }}
-              className="w-full lg:w-1/2 flex flex-col md:flex-row items-start gap-5 md:gap-6"
+              className="w-full lg:w-1/2 flex flex-col items-start gap-5 md:gap-6"
             >
-              {/* Icon Circle */}
-              <div className="w-20 h-20 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
-                <Eye className="w-10 h-10 text-[#0066ff] stroke-[2]" />
-              </div>
-              
               <div className="flex flex-col items-start gap-3">
-                {/* Pill label */}
-                <div className="flex items-center gap-3">
-                  <span className="text-[#0066ff] font-bold text-[13px] tracking-widest uppercase">
-                    {visionMission.vision.subtitle}
-                  </span>
-                  <div className="w-12 h-[2px] bg-[#dbeafe]" />
+                {/* Pill label with Icon */}
+                <div className="flex items-center gap-3 md:gap-4">
+                  {/* Icon Circle */}
+                  <div className="w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
+                    <Eye className="w-6 h-6 md:w-8 md:h-8 text-[#0066ff] stroke-[2]" />
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <span className="text-[#0066ff] font-bold text-[13px] md:text-[14px] tracking-widest uppercase">
+                      {visionMission.vision.subtitle}
+                    </span>
+                    <div className="w-8 md:w-12 h-[2px] bg-[#dbeafe]" />
+                  </div>
                 </div>
 
                 <h2 className="text-3xl md:text-4xl lg:text-[44px] font-extrabold text-[#0a192f] leading-[1.15] tracking-tight">
@@ -82,7 +83,7 @@ export default function VisionMission({ data, className }: SectionProps<VisionMi
 
       {/* Mission Section */}
       <section className="relative w-full bg-[#f8fafc] pt-6 md:pt-10 pb-12 md:pb-16 site-pad overflow-hidden">
-        <div className="max-w-[1400px] mx-auto">
+        <div className="max-w-[1500px] mx-auto">
           <div className="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-16">
             
             {/* Left Image (Mission) */}
@@ -109,20 +110,21 @@ export default function VisionMission({ data, className }: SectionProps<VisionMi
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.2, margin: "-60px" }}
               transition={{ duration: 0.6, ease: "easeOut" }}
-              className="w-full lg:w-1/2 flex flex-col md:flex-row items-start gap-5 md:gap-6"
+              className="w-full lg:w-1/2 flex flex-col items-start gap-5 md:gap-6"
             >
-              {/* Icon Circle */}
-              <div className="w-20 h-20 rounded-full bg-[#eef2ff] flex items-center justify-center shrink-0">
-                <Flag className="w-10 h-10 text-[#4f46e5] stroke-[2]" />
-              </div>
-              
               <div className="flex flex-col items-start gap-3">
-                {/* Pill label */}
-                <div className="flex items-center gap-3">
-                  <span className="text-[#0066ff] font-bold text-[13px] tracking-widest uppercase">
-                    {visionMission.mission.subtitle}
-                  </span>
-                  <div className="w-12 h-[2px] bg-[#dbeafe]" />
+                {/* Pill label with Icon */}
+                <div className="flex items-center gap-3 md:gap-4">
+                  {/* Icon Circle */}
+                  <div className="w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#eef2ff] flex items-center justify-center shrink-0">
+                    <Flag className="w-6 h-6 md:w-8 md:h-8 text-[#4f46e5] stroke-[2]" />
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <span className="text-[#4f46e5] font-bold text-[13px] md:text-[14px] tracking-widest uppercase">
+                      {visionMission.mission.subtitle}
+                    </span>
+                    <div className="w-8 md:w-12 h-[2px] bg-[#c7d2fe]" />
+                  </div>
                 </div>
 
                 <h2 className="text-3xl md:text-4xl lg:text-[44px] font-extrabold text-[#0a192f] leading-[1.15] tracking-tight">

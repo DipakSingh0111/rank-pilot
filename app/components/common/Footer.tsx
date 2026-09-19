@@ -167,7 +167,7 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
         className="pointer-events-none absolute -right-16 bottom-24 h-56 w-56 rounded-full bg-[#00B4FF]/10 blur-3xl"
       />
 
-      <div className="relative mx-auto max-w-[1400px]">
+      <div className="relative mx-auto max-w-[1500px]">
         <div className="grid grid-cols-2 gap-y-12 gap-x-6 pb-14 sm:grid-cols-2 lg:grid-cols-5 lg:gap-8 xl:gap-10">
           {/* Brand */}
           <motion.div

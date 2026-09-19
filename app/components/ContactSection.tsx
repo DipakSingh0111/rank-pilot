@@ -22,7 +22,7 @@ export default function ContactSection({ data, className }: SectionProps<Contact
     <div className="w-full bg-[#f8fafc]">
       {/* 1. Form and Info Section */}
       <section className="relative w-full py-12 md:py-16 lg:py-20 site-pad overflow-hidden">
-        <div className="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+        <div className="max-w-[1500px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14">
           
           {/* Left: Contact Form */}
           <motion.div
@@ -148,7 +148,7 @@ export default function ContactSection({ data, className }: SectionProps<Contact
 
       {/* 2. Map Section */}
       <section className="relative w-full site-pad overflow-hidden pb-16">
-        <div className="max-w-[1400px] mx-auto">
+        <div className="max-w-[1500px] mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -191,7 +191,7 @@ export default function ContactSection({ data, className }: SectionProps<Contact
 
       {/* 3. Visit Our Office Section */}
       <section className="relative w-full bg-white py-16 site-pad overflow-hidden">
-        <div className="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div className="max-w-[1500px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
           
           <motion.div
             initial={{ opacity: 0, x: -30 }}

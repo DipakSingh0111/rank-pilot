@@ -109,7 +109,7 @@ export default function IndustryDetails({
     <div className="bg-white">
       {/* Overview */}
       <section className="site-pad py-10 md:py-12">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
+        <div className="mx-auto grid max-w-[1500px] grid-cols-1 items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
           <motion.div
             initial={{ opacity: 0, x: -16 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -197,7 +197,7 @@ export default function IndustryDetails({
 
       {/* Services */}
       <section className="bg-[#f4f8ff] site-pad py-10 md:py-12">
-        <div className="mx-auto max-w-[1400px]">
+        <div className="mx-auto max-w-[1500px]">
           <div className="mb-7 md:mb-8">
             <SectionLabel>{d.servicesLabel}</SectionLabel>
             <h2 className="text-[26px] font-extrabold tracking-tight text-[#0a192f] md:text-[32px]">
@@ -235,7 +235,7 @@ export default function IndustryDetails({
 
       {/* Process */}
       <section className="bg-white site-pad pb-12 pt-2 md:pb-14 md:pt-4">
-        <div className="mx-auto max-w-[1400px]">
+        <div className="mx-auto max-w-[1500px]">
           <div className="mb-8 md:mb-10">
             <SectionLabel>{d.processLabel}</SectionLabel>
             <h2 className="text-[26px] font-extrabold tracking-tight text-[#0a192f] md:text-[32px]">

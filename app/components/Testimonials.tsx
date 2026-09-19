@@ -30,9 +30,9 @@ export default function Testimonials({ data, className }: SectionProps<Testimoni
 
   return (
     <section className="relative w-full bg-[#f8fbff] pt-12 md:pt-16 pb-16 md:pb-24 site-pad overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+      <div className="max-w-[1500px] mx-auto">
         {/* Header Section */}
-        <Reveal className="text-center max-w-2xl mx-auto mb-16 space-y-4">
+        <Reveal className="mx-auto mb-10 max-w-3xl space-y-3 text-center md:mb-12 md:space-y-4">
           {/* Pill Badge */}
           <div className="inline-block px-4 py-1.5 bg-[#e8f3ff] text-[#0066ff] rounded-full text-[13px] font-bold">
             {testimonials.badge}

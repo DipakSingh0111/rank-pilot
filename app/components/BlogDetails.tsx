@@ -82,7 +82,7 @@ export default function BlogDetails({
       ref={sectionRef}
       className="relative w-full overflow-hidden bg-white py-14 md:py-20"
     >
-      <div className="site-pad mx-auto grid max-w-[1400px] grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12 xl:gap-14">
+      <div className="site-pad mx-auto grid max-w-[1500px] grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12 xl:gap-14">
         <article className="space-y-10 lg:col-span-8">
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[20px] bg-slate-100 md:rounded-[24px]">
             {/* eslint-disable-next-line @next/next/no-img-element */}

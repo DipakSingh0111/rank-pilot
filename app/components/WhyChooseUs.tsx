@@ -35,8 +35,8 @@ export default function WhyChooseUs({ data, className }: SectionProps<WhyChooseU
   const FloatingBadgeIcon = iconMap[whyChooseUs.floatingBadge.icon];
 
   return (
-    <section className="relative w-full bg-white pt-16 md:pt-24 pb-12 md:pb-16 site-pad overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+    <section className="relative w-full bg-white pt-12 md:pt-16 pb-10 md:pb-14 site-pad overflow-hidden">
+      <div className="max-w-[1500px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 xl:gap-12">
           {/* Left Column: Heading, CTA & Image Box */}
           <Reveal direction="left" className="lg:col-span-4 xl:col-span-4 flex flex-col h-full">
