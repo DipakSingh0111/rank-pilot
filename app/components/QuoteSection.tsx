@@ -113,9 +113,9 @@ export default function QuoteSection({ data, className }: SectionProps<GetQuoteP
                     }}
                     className="flex items-start gap-3.5"
                   >
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#eaf2ff] md:h-12 md:w-12">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#eaf2ff] md:h-12 md:w-12">
                       <FeatureIcon
-                        className="h-5 w-5 text-[#1e3a8a]"
+                        className="h-6 w-6 text-[#1e3a8a]"
                         strokeWidth={1.75}
                       />
                     </div>
@@ -210,7 +210,7 @@ export default function QuoteSection({ data, className }: SectionProps<GetQuoteP
                         className="w-full rounded-xl border border-[#e2e8f0] bg-white py-3.5 pl-4 pr-12 text-[14px] font-medium text-[#0f172a] placeholder:text-[#94a3b8] transition-all focus:border-[#0066FF] focus:outline-none focus:ring-4 focus:ring-[#0066FF]/10"
                       />
                       <div className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-[#94a3b8]">
-                        <FieldIcon className="h-[18px] w-[18px]" />
+                        <FieldIcon className="h-6 w-6" />
                       </div>
                     </div>
                   );
@@ -233,7 +233,7 @@ export default function QuoteSection({ data, className }: SectionProps<GetQuoteP
                   ))}
                 </select>
                 <div className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-[#94a3b8]">
-                  <ChevronDown className="h-5 w-5" />
+                  <ChevronDown className="h-6 w-6" />
                 </div>
               </div>
 
@@ -248,7 +248,7 @@ export default function QuoteSection({ data, className }: SectionProps<GetQuoteP
                   className="w-full resize-none rounded-xl border border-[#e2e8f0] bg-white py-3.5 pl-4 pr-12 text-[14px] font-medium text-[#0f172a] placeholder:text-[#94a3b8] transition-all focus:border-[#0066FF] focus:outline-none focus:ring-4 focus:ring-[#0066FF]/10"
                 />
                 <div className="pointer-events-none absolute right-4 top-4 text-[#94a3b8]">
-                  <Pen className="h-[18px] w-[18px]" />
+                  <Pen className="h-6 w-6" />
                 </div>
                 <div className="absolute bottom-3 right-4 text-[11px] font-semibold text-[#94a3b8]">
                   {projectText.length}/{maxChars}
@@ -260,11 +260,11 @@ export default function QuoteSection({ data, className }: SectionProps<GetQuoteP
                 className="mt-2 flex w-full items-center justify-center gap-2 rounded-full bg-[#0066FF] py-4 text-[15px] font-bold text-white shadow-[0_12px_28px_-8px_rgba(0,102,255,0.55)] transition-all hover:-translate-y-0.5 hover:bg-[#0052cc]"
               >
                 {getQuotePage.form.submitText}
-                <ArrowRight className="h-4 w-4" />
+                <ArrowRight className="h-6 w-6" />
               </button>
 
               <div className="flex items-center justify-center gap-2 pt-1 text-[#64748b]">
-                <Lock className="h-3.5 w-3.5" />
+                <Lock className="h-5 w-5" />
                 <span className="text-[12px] font-medium">
                   {getQuotePage.form.secureNote}
                 </span>

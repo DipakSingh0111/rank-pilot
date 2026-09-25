@@ -1,3 +1,4 @@
+import { site } from "@/data";
 import PageBanner from "../components/common/PageBanner";
 import TermsSection from "../components/TermsSection";
 import Link from "next/link";
@@ -6,8 +7,8 @@ export default function TermsPage() {
   return (
     <div className="bg-white">
       <PageBanner
-        title="Terms and Conditions"
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Terms and Conditions" }]}
+        title={site.termsPage.pageBanner.title}
+        breadcrumbs={site.termsPage.pageBanner.breadcrumbs}
       />
       <TermsSection />
       

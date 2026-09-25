@@ -9,7 +9,7 @@ type PageProps = {
 
 export default async function CaseStudyDetailsPage({ params }: PageProps) {
   const { slug } = await params;
-  const items = site.caseStudiesPage.items as Array<{ slug: string; details?: unknown }>;
+  const items = site.caseStudiesPage.items as Array<{ slug: string; title: string; details?: unknown }>;
 
   const study = items.find((item) => item.slug === slug);
 
@@ -20,11 +20,11 @@ export default async function CaseStudyDetailsPage({ params }: PageProps) {
   return (
     <div>
       <PageBanner
-        title="Case Study Detail"
+        title={study.title}
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Case Studies", href: "/case-studies" },
-          { label: "Case Study Detail" },
+          { label: study.title },
         ]}
       />
       <CaseStudyDetails study={study as never} />

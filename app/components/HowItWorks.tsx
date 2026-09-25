@@ -68,7 +68,7 @@ export default function HowItWorks({ data, className }: SectionProps<HowItWorksD
                   <div className="flex items-center justify-between mb-8 relative z-20">
                     {/* Icon Container */}
                     <div className="w-[60px] h-[60px] rounded-full bg-[#f0f7ff] flex items-center justify-center text-[#0066ff]">
-                      <IconComponent className="w-7 h-7 stroke-[2]" />
+                      <IconComponent className="w-8 h-8 stroke-[2]" />
                     </div>
 
                     {/* Step Number */}
@@ -92,7 +92,7 @@ export default function HowItWorks({ data, className }: SectionProps<HowItWorksD
                 {/* Centered exactly in the gap using left: 100% + half-gap and -translate-x-1/2 */}
                 {!isLast && (
                   <div className="hidden lg:flex items-center justify-center absolute left-[calc(100%+12px)] lg:left-[calc(100%+24px)] xl:left-[calc(100%+32px)] top-[138px] -translate-y-1/2 -translate-x-1/2 w-[34px] h-[34px] bg-[#e1efff] rounded-full text-[#0a192f] z-20">
-                    <ArrowRight className="w-4 h-4 stroke-[2.5]" />
+                    <ArrowRight className="w-5 h-5 stroke-[2.5]" />
                   </div>
                 )}
               </Reveal>

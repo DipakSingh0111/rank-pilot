@@ -145,7 +145,14 @@
                       "label": "Testimonials",
                       "url": "/testimonials"
                     },
-                    
+                    {
+                      "label": "Pricing",
+                      "url": "/pricing"
+                    },
+                    {
+                      "label": "FAQ",
+                      "url": "/faq"
+                    },
                     {
                       "label": "Industries We Serve",
                       "url": "/industries"
@@ -272,7 +279,19 @@
                   "alt": "People Plan Performance",
                   "fallback": "[Image 3]"
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "About Us",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "About Us"
+                  }
+                ]
+              }
             }
           }
         },
@@ -316,13 +335,6 @@
                 },
                 {
                   "id": 5,
-                  "icon": "Globe",
-                  "title": "Web Design & Dev",
-                  "description": "Create high-converting, responsive websites engineered to deliver seamless user experiences and drive sales.",
-                  "link": "/services/web-development"
-                },
-                {
-                  "id": 6,
                   "icon": "PenTool",
                   "title": "Content Marketing",
                   "description": "Engage and convert your target audience with compelling content creation and storytelling strategies.",
@@ -390,10 +402,6 @@
                 {
                   "label": "Contact Us",
                   "url": "/contact"
-                },
-                {
-                  "label": "Get a Quote",
-                  "url": "/quote"
                 }
               ],
               "ourServices": [
@@ -406,20 +414,20 @@
                   "url": "/services/smm"
                 },
                 {
-                  "label": "Google Ads",
-                  "url": "/services/google-ads"
-                },
-                {
                   "label": "Content Marketing",
                   "url": "/services/content-marketing"
                 },
                 {
-                  "label": "Website Development",
-                  "url": "/services/web-development"
-                },
-                {
                   "label": "Online Reputation Management",
                   "url": "/services/orm"
+                },
+                {
+                  "label": "Clients",
+                  "url": "/clients"
+                },
+                {
+                  "label": "Get a Quote",
+                  "url": "/quote"
                 }
               ],
               "usefulLinks": [
@@ -599,7 +607,19 @@
                   "title": "Long-Term Partnership",
                   "description": "We focus on building lasting relationships and supporting your growth journey."
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Why Choose Us",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Why Choose Us"
+                  }
+                ]
+              }
             }
           }
         },
@@ -946,7 +966,19 @@
                   },
                   "category": "marketing-strategy"
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Blogs",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Blogs"
+                  }
+                ]
+              }
             }
           }
         },
@@ -984,6 +1016,18 @@
                   "src": "/images/rank_pilot_17.jpg",
                   "alt": "Dart hitting bullseye"
                 }
+              },
+              "pageBanner": {
+                "title": "Vision & Mission",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Vision & Mission"
+                  }
+                ]
               }
             }
           }
@@ -1061,7 +1105,19 @@
                   "description": "Get expert guidance and customized digital strategies to accelerate your business growth.",
                   "link": "/services/consulting"
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Services",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Services"
+                  }
+                ]
+              }
             }
           }
         },
@@ -2068,7 +2124,19 @@
                   "title": "No Long-Term Lock-in",
                   "description": "Flexible and risk-free"
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Pricing Plans",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Pricing Plans"
+                  }
+                ]
+              }
             }
           }
         },
@@ -2106,7 +2174,19 @@
                   "image": "/images/rank_pilot_15.jpg",
                   "featured": false
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Testimonials",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Testimonials"
+                  }
+                ]
+              }
             }
           }
         },
@@ -2162,7 +2242,19 @@
                   "title": "Boosting Brand Visibility for a Restaurant",
                   "description": "Executed a local SEO and social media strategy to increase brand awareness and drive more customers to their outlets."
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Projects",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Projects"
+                  }
+                ]
+              }
             }
           }
         },
@@ -2311,6 +2403,18 @@
                     "link": "Open in Maps"
                   }
                 ]
+              },
+              "pageBanner": {
+                "title": "Contact Us",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Contact Us"
+                  }
+                ]
               }
             }
           }
@@ -2357,6 +2461,18 @@
                 "description": "Our team is here to help you with any questions about our services, pricing, or strategy.",
                 "cta": "Contact Us",
                 "image": "/images/rank_pilot_07.jpg"
+              },
+              "pageBanner": {
+                "title": "FAQS",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "FAQS"
+                  }
+                ]
               }
             }
           }
@@ -2430,6 +2546,18 @@
                 },
                 "submitText": "Get My Quote",
                 "secureNote": "Your information is secure and will never be shared."
+              },
+              "pageBanner": {
+                "title": "Get a Quote",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Get a Quote"
+                  }
+                ]
               }
             }
           }
@@ -2470,7 +2598,19 @@
                   "title": "Contact Us",
                   "content": "If you have any questions about these terms and conditions, feel free to get in touch with our team."
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Terms and Conditions",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Terms and Conditions"
+                  }
+                ]
+              }
             }
           }
         },
@@ -2510,7 +2650,19 @@
                   "title": "Contact Us",
                   "content": "If you have any questions about these terms and conditions, feel free to get in touch with our team."
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Privacy Policy",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Privacy Policy"
+                  }
+                ]
+              }
             }
           }
         },
@@ -2550,7 +2702,19 @@
                   "title": "Contact Us",
                   "content": "If you have any questions about these terms and conditions, feel free to get in touch with our team."
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Cookie Policy",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Cookie Policy"
+                  }
+                ]
+              }
             }
           }
         },
@@ -2590,7 +2754,19 @@
                   "title": "Contact Us",
                   "content": "If you have any questions about these terms and conditions, feel free to get in touch with our team."
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Disclaimer",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Disclaimer"
+                  }
+                ]
+              }
             }
           }
         },
@@ -2709,7 +2885,19 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Sitemap",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Sitemap"
+                  }
+                ]
+              }
             }
           }
         },
@@ -2721,11 +2909,11 @@
                 "breadcrumbs": [
                   {
                     "label": "Home",
-                    "url": "/"
+                    "href": "/"
                   },
                   {
                     "label": "Our Team",
-                    "url": "/team"
+                    "href": "/team"
                   }
                 ]
               },
@@ -2981,7 +3169,7 @@
                     "id": "vikram-singh",
                     "name": "Vikram Singh",
                     "role": "Technical Lead",
-                    "description": "Expert in building scalable web architectures and robust technical solutions.",
+                    "description": "Expert in building scalable web architectures and robust technical solutions. With a proven track record of delivering measurable results, they have helped numerous brands scale their online presence and achieve sustainable growth. Their dedication to staying ahead of industry trends ensures that every strategy implemented is both innovative and highly effective.",
                     "image": "/images/team_01.jpg",
                     "socials": {
                       "linkedin": "https://linkedin.com",
@@ -3041,7 +3229,7 @@
                     "id": "sneha-patel",
                     "name": "Sneha Patel",
                     "role": "Content Manager",
-                    "description": "Crafts compelling narratives that engage audiences and drive brand loyalty.",
+                    "description": "Crafts compelling narratives that engage audiences and drive brand loyalty. Their expertise spans across multiple disciplines, allowing them to craft comprehensive solutions that address complex challenges. By consistently focusing on data-driven insights and user-centric design, they consistently drive engagement and elevate brand authority in competitive markets.",
                     "image": "/images/team_02.jpg",
                     "socials": {
                       "linkedin": "https://linkedin.com",
@@ -3101,7 +3289,7 @@
                     "id": "rohit-gupta",
                     "name": "Rohit Gupta",
                     "role": "PPC Specialist",
-                    "description": "Data-obsessed marketer maximizing ROI through targeted ad campaigns.",
+                    "description": "Data-obsessed marketer maximizing ROI through targeted ad campaigns. Known for a collaborative and forward-thinking approach, they excel at turning ambitious goals into actionable plans. Their passion for continuous learning and adaptation plays a key role in consistently exceeding client expectations and setting new benchmarks for success.",
                     "image": "/images/team_03.jpg",
                     "socials": {
                       "linkedin": "https://linkedin.com",
@@ -3161,7 +3349,7 @@
                     "id": "kavya-nair",
                     "name": "Kavya Nair",
                     "role": "Social Media Lead",
-                    "description": "Builds vibrant online communities and trending social media campaigns.",
+                    "description": "Builds vibrant online communities and trending social media campaigns. Having spent years mastering the nuances of digital strategy, they bring a wealth of practical experience and strategic foresight to every project. They are deeply committed to fostering a culture of excellence and empowering teams to reach their full potential.",
                     "image": "/images/team_04.jpg",
                     "socials": {
                       "linkedin": "https://linkedin.com",
@@ -3218,6 +3406,23 @@
                     ]
                   }
                 ]
+              },
+              "pageBanner": {
+                "title": "Our Team",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Our Team"
+                  }
+                ]
+              },
+              "memberDetailsLabels": {
+                "aboutPrefix": "About",
+                "coreExpertiseTitle": "Core Expertise",
+                "educationTitle": "Education & Certifications"
               }
             }
           }
@@ -4043,7 +4248,19 @@
                     }
                   }
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Case Studies",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Case Studies"
+                  }
+                ]
+              }
             }
           }
         },
@@ -4841,12 +5058,105 @@
                     "overviewExtra": "B2B buyers research suppliers online before requesting quotes. Strong digital presence, targeted outreach, and educational content help manufacturing brands generate qualified leads and build authority in competitive markets."
                   }
                 }
-              ]
+              ],
+              "pageBanner": {
+                "title": "Industry We Serve",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Industry We Serve"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "ClientsPage": {
+          "variants": {
+            "RankPilotClientsPage1": {
+              "heroSection": {
+                "badge": "OUR CLIENTS",
+                "headline": {
+                  "part1": "Brands That",
+                  "highlight": "Believe in Us"
+                },
+                "description": "We're proud to partner with businesses across industries, helping them achieve their goals with data-driven strategies, creative solutions, and measurable results."
+              },
+              "stats": [
+                {
+                  "value": "100+",
+                  "label": "Happy Clients",
+                  "icon": "Users"
+                },
+                {
+                  "value": "250+",
+                  "label": "Projects Delivered",
+                  "icon": "FileText"
+                },
+                {
+                  "value": "90%",
+                  "label": "Client Retention",
+                  "icon": "BarChart3"
+                },
+                {
+                  "value": "Global",
+                  "label": "Clientele",
+                  "icon": "Trophy"
+                }
+              ],
+              "logoSection": {
+                "badge": "OUR CLIENTS",
+                "headline": {
+                  "part1": "A Diverse Range of Brands, One Common Goal –",
+                  "highlight": "Growth"
+                },
+                "description": "From startups to established enterprises, we work with brands across various industries to create digital success stories.",
+                "logos": [
+                  {
+                    "name": "Zomato",
+                    "src": "/images/zomato.svg"
+                  },
+                  {
+                    "name": "Flipkart",
+                    "src": "/images/Flipkart.png"
+                  },
+                  {
+                    "name": "TATA",
+                    "src": "/images/tata.png"
+                  },
+                  {
+                    "name": "boAt",
+                    "src": "/images/boat.jpg"
+                  },
+                  {
+                    "name": "OYO",
+                    "src": "/images/oyo_logo.webp"
+                  },
+                  {
+                    "name": "BYJU'S",
+                    "src": "/images/Byju's.webp"
+                  }
+                ]
+              },
+              "pageBanner": {
+                "title": "Clients",
+                "breadcrumbs": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Clients"
+                  }
+                ]
+              }
             }
           }
         }
       }
     }
-  },
-  "_updatedAt": 1789709162069
+  }
 }

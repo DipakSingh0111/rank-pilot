@@ -33,7 +33,7 @@ export default function SitemapSection({ data, className }: SectionProps<Sitemap
                       className="group flex items-center justify-between py-1.5 text-[14.5px] text-slate-600 font-medium hover:text-[#0066ff] transition-colors"
                     >
                       <span>{link.label}</span>
-                      <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#0066ff] transition-colors" />
+                      <ArrowRight className="w-5 h-5 text-slate-400 group-hover:text-[#0066ff] transition-colors" />
                     </Link>
                   </li>
                 ))}

@@ -67,7 +67,7 @@ export default function Header({ data, className }: SectionProps<HeaderData> = {
                     }`}
                   >
                     <span>{link.label}</span>
-                    <ChevronDown className="h-4 w-4 stroke-[2.5]" />
+                    <ChevronDown className="h-5 w-5 stroke-[2.5]" />
                     <span
                       className={`absolute bottom-0 left-0 h-[2px] w-full rounded-full bg-[#0066FF] transition-transform duration-300 origin-left ${
                         isLinkActive(link.url, link.subLinks)
@@ -126,7 +126,7 @@ export default function Header({ data, className }: SectionProps<HeaderData> = {
             className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0052FF] to-[#00B4FF] px-7 py-3.5 text-[15px] font-semibold text-white shadow-[0_8px_20px_-6px_rgba(0,102,255,0.45)] transition-all duration-300 hover:from-[#0046e0] hover:to-[#0099e0]"
           >
             <span>{header.cta.label}</span>
-            <ArrowRight className="h-[18px] w-[18px] transition-transform group-hover:translate-x-1" />
+            <ArrowRight className="h-6 w-6 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>
 
@@ -136,7 +136,7 @@ export default function Header({ data, className }: SectionProps<HeaderData> = {
           className="p-2 text-[#0f1c2e] lg:hidden"
           aria-label="Toggle navigation"
         >
-          {mobileMenuOpen ? <X size={26} /> : <Menu size={26} />}
+          {mobileMenuOpen ? <X size={30} /> : <Menu size={30} />}
         </button>
       </div>
 
@@ -158,7 +158,7 @@ export default function Header({ data, className }: SectionProps<HeaderData> = {
                 >
                   {link.label}
                   <ChevronDown
-                    className={`w-4 h-4 transition-transform duration-300 ${activeMobileDropdown === link.label ? "rotate-180" : ""}`}
+                    className={`w-5 h-5 transition-transform duration-300 ${activeMobileDropdown === link.label ? "rotate-180" : ""}`}
                   />
                 </button>
               ) : (
@@ -208,7 +208,7 @@ export default function Header({ data, className }: SectionProps<HeaderData> = {
             className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#0052FF] to-[#00B4FF] py-3.5 text-white"
           >
             <span>{header.cta.label}</span>
-            <ArrowRight className="h-5 w-5" />
+            <ArrowRight className="h-6 w-6" />
           </Link>
         </div>
       )}

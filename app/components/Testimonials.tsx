@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import { Star, ArrowLeft, ArrowRight, Quote } from "lucide-react";
 import { motion } from "framer-motion";
 import Reveal from "./common/Reveal";
@@ -12,21 +12,31 @@ export default function Testimonials({ data, className }: SectionProps<Testimoni
 
   // items array holds the indices of the testimonials to display in order: [left, center, right]
   const [items, setItems] = useState([0, 1, 2]);
+  const [isPaused, setIsPaused] = useState(false);
 
   // The center item is always at index 1 of the `items` array
   const activeIndex = items[1];
 
-  const handlePrev = () => {
+  const handlePrev = useCallback(() => {
     setItems((prev) => [prev[2], prev[0], prev[1]]);
-  };
+  }, []);
 
-  const handleNext = () => {
+  const handleNext = useCallback(() => {
     setItems((prev) => [prev[1], prev[2], prev[0]]);
-  };
+  }, []);
 
   const goToSlide = (idx: number) => {
     setItems([(idx + 2) % list.length, idx, (idx + 1) % list.length]);
   };
+
+  // Auto-slide every 4 seconds, pause on hover
+  useEffect(() => {
+    if (isPaused) return;
+    const interval = setInterval(() => {
+      handleNext();
+    }, 4000);
+    return () => clearInterval(interval);
+  }, [isPaused, handleNext]);
 
   return (
     <section className="relative w-full bg-[#f8fbff] pt-12 md:pt-16 pb-16 md:pb-24 site-pad overflow-hidden">
@@ -53,7 +63,11 @@ export default function Testimonials({ data, className }: SectionProps<Testimoni
         </Reveal>
 
         {/* Testimonial Cards Grid */}
-        <div className="flex overflow-hidden gap-4 md:gap-6 items-stretch justify-center relative z-10 pb-8 md:pb-0 px-4 md:px-0 -mx-4 md:mx-0">
+        <div
+          className="flex overflow-hidden gap-4 md:gap-6 items-stretch justify-center relative z-10 pb-8 md:pb-0 px-4 md:px-0 -mx-4 md:mx-0"
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => setIsPaused(false)}
+        >
           {items.map((itemIndex, i) => {
             const item = list[itemIndex];
             const isFeatured = i === 1; // Center item
@@ -62,8 +76,6 @@ export default function Testimonials({ data, className }: SectionProps<Testimoni
               <motion.div
                 layout
                 key={item.id}
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
                 transition={{ type: "spring", stiffness: 300, damping: 30 }}
                 onClick={() => goToSlide(itemIndex)}
                 className={`shrink-0 w-[85vw] md:w-[320px] lg:w-[380px] xl:w-[420px] cursor-pointer rounded-[20px] p-8 xl:p-10 flex flex-col justify-between transition-colors duration-500 relative ${
@@ -82,7 +94,7 @@ export default function Testimonials({ data, className }: SectionProps<Testimoni
                     {[...Array(item.stars)].map((_, idx) => (
                       <Star
                         key={idx}
-                        className="w-5 h-5 fill-[#fbbf24] text-[#fbbf24]"
+                        className="w-6 h-6 fill-[#fbbf24] text-[#fbbf24]"
                       />
                     ))}
                   </div>
@@ -150,7 +162,7 @@ export default function Testimonials({ data, className }: SectionProps<Testimoni
             className="w-[48px] h-[48px] rounded-full bg-[#e8f3ff] text-[#0a192f] flex items-center justify-center hover:bg-[#dbeafe] transition-colors"
             aria-label="Previous Testimonial"
           >
-            <ArrowLeft className="w-5 h-5 stroke-[2]" />
+            <ArrowLeft className="w-6 h-6 stroke-[2]" />
           </button>
 
           {/* Pagination Dots */}
@@ -161,7 +173,7 @@ export default function Testimonials({ data, className }: SectionProps<Testimoni
                 onClick={() => goToSlide(index)}
                 className={`rounded-full transition-all duration-300 ${
                   index === activeIndex
-                    ? "w-3 h-3 bg-[#0066ff]"
+                    ? "w-4 h-4 bg-[#0066ff]"
                     : "w-2.5 h-2.5 bg-[#cbd5e1] hover:bg-[#94a3b8]"
                 }`}
                 aria-label={`Go to slide ${index + 1}`}
@@ -175,7 +187,7 @@ export default function Testimonials({ data, className }: SectionProps<Testimoni
             className="w-[48px] h-[48px] rounded-full bg-[#e8f3ff] text-[#0a192f] flex items-center justify-center hover:bg-[#dbeafe] transition-colors"
             aria-label="Next Testimonial"
           >
-            <ArrowRight className="w-5 h-5 stroke-[2]" />
+            <ArrowRight className="w-6 h-6 stroke-[2]" />
           </button>
         </div>
       </div>

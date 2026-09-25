@@ -1,3 +1,4 @@
+import { site } from "@/data";
 import PageBanner from "../components/common/PageBanner";
 import TermsSection from "../components/TermsSection";
 
@@ -5,8 +6,8 @@ export default function CookiePolicyPage() {
   return (
     <div className="bg-white">
       <PageBanner
-        title="Cookie Policy"
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Cookie Policy" }]}
+        title={site.cookiePolicyPage.pageBanner.title}
+        breadcrumbs={site.cookiePolicyPage.pageBanner.breadcrumbs}
       />
       <TermsSection dataKey="cookiePolicyPage" />
     </div>

@@ -69,7 +69,7 @@ export default function CtaBanner({ data, className }: SectionProps<CtaBannerDat
               className="inline-flex items-center gap-2.5 bg-gradient-to-r from-blue-600 to-cyan-400 hover:from-blue-700 hover:to-cyan-500 text-white font-medium text-xs md:text-sm px-6 py-3.5 rounded-full shadow-lg shadow-blue-500/25 transition-all duration-300 hover:scale-105 group"
             >
               <span>{ctaBanner.primaryCta.label}</span>
-              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
             </Link>
 
             {/* Play Video Trigger */}
@@ -78,8 +78,8 @@ export default function CtaBanner({ data, className }: SectionProps<CtaBannerDat
               onClick={() => setIsVideoOpen(true)}
               className="inline-flex items-center gap-3 text-[#031535] hover:text-blue-600 font-bold text-xs md:text-sm transition-colors group cursor-pointer"
             >
-              <div className="w-9 h-9 rounded-full border-2 border-blue-600 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all shadow-xs">
-                <Play className="w-3.5 h-3.5 fill-current ml-0.5" />
+              <div className="w-11 h-11 rounded-full border-2 border-blue-600 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all shadow-xs">
+                <Play className="w-5 h-5 fill-current ml-0.5" />
               </div>
               <span>{ctaBanner.secondaryCta.label}</span>
             </button>
@@ -94,7 +94,7 @@ export default function CtaBanner({ data, className }: SectionProps<CtaBannerDat
             onClick={() => setIsVideoOpen(false)}
             className="cursor-pointer absolute right-4 top-4 rounded-full bg-white/10 p-2 text-white transition-colors hover:bg-white/20 md:right-8 md:top-8"
           >
-            <X className="h-6 w-6" />
+            <X className="h-7 w-7" />
           </button>
           
           <div className="relative aspect-video w-full max-w-5xl overflow-hidden rounded-xl bg-black shadow-2xl">

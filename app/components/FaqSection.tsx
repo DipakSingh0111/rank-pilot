@@ -70,7 +70,7 @@ export default function FaqSection({ data, className }: SectionProps<FaqPageData
                     className="w-full flex items-center justify-between p-5 md:p-6 text-left"
                   >
                     <div className="flex items-center gap-4 pr-6">
-                      <span className="w-10 h-10 rounded-full bg-[#d6eaff] text-[#0066ff] flex items-center justify-center font-bold text-[14px] shrink-0">
+                      <span className="w-12 h-12 rounded-full bg-[#d6eaff] text-[#0066ff] flex items-center justify-center font-bold text-[14px] shrink-0">
                         {faq.id}
                       </span>
                       <h4 className={`text-[15px] md:text-[16px] font-bold ${isOpen ? "text-[#0a192f]" : "text-slate-700"}`}>
@@ -80,11 +80,11 @@ export default function FaqSection({ data, className }: SectionProps<FaqPageData
                     <div className="shrink-0">
                       {isOpen ? (
                         <div className="w-8 h-8 rounded-full bg-[#0066ff]/10 text-[#0066ff] flex items-center justify-center">
-                          <Minus className="w-4 h-4 stroke-[3]" />
+                          <Minus className="w-5 h-5 stroke-[3]" />
                         </div>
                       ) : (
                         <div className="w-8 h-8 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center">
-                          <Plus className="w-4 h-4 stroke-[3]" />
+                          <Plus className="w-5 h-5 stroke-[3]" />
                         </div>
                       )}
                     </div>

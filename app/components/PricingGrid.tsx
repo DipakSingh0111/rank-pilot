@@ -98,7 +98,7 @@ export default function PricingGrid({ data, className }: SectionProps<PricingPag
                 )}
 
                 <div className="w-14 h-14 rounded-full bg-[#f0f7ff] flex items-center justify-center mb-6 group-hover:bg-[#1a4db3] transition-colors duration-500">
-                  <PlanIcon className="w-6 h-6 text-[#0066ff] group-hover:text-white stroke-[2]" />
+                  <PlanIcon className="w-7 h-7 text-[#0066ff] group-hover:text-white stroke-[2]" />
                 </div>
 
                 <h3 className="text-[22px] font-black text-[#0a192f] mb-2 group-hover:text-white transition-colors duration-500">
@@ -123,7 +123,7 @@ export default function PricingGrid({ data, className }: SectionProps<PricingPag
                 <div className="flex-grow space-y-4 mb-6">
                   {plan.features.map((feature: string, fIndex: number) => (
                     <div key={fIndex} className="flex items-start gap-3">
-                      <CheckCircle2 className="w-5 h-5 text-[#0066ff] group-hover:text-[#7dd3fc] shrink-0 stroke-[2.5] transition-colors duration-500" />
+                      <CheckCircle2 className="w-6 h-6 text-[#0066ff] group-hover:text-[#7dd3fc] shrink-0 stroke-[2.5] transition-colors duration-500" />
                       <span className="text-[14px] font-medium text-slate-600 leading-snug group-hover:text-white transition-colors duration-500">
                         {feature}
                       </span>
@@ -151,8 +151,8 @@ export default function PricingGrid({ data, className }: SectionProps<PricingPag
             const FeatureIcon = iconMap[feature.icon] || Settings;
             return (
               <div key={index} className="flex items-center gap-4 flex-1">
-                <div className="w-12 h-12 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
-                  <FeatureIcon className="w-6 h-6 text-[#0066ff] stroke-[2]" />
+                <div className="w-14 h-14 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
+                  <FeatureIcon className="w-7 h-7 text-[#0066ff] stroke-[2]" />
                 </div>
                 <div>
                   <h4 className="text-[14px] font-bold text-[#0a192f]">

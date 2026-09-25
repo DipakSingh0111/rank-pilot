@@ -7,9 +7,9 @@ export default function TeamPage() {
   
   return (
     <main className="min-h-screen bg-white">
-      <PageBanner 
-        title={header.title}
-        breadcrumbs={header.breadcrumbs}
+      <PageBanner
+        title={site.teamPage.pageBanner.title}
+        breadcrumbs={site.teamPage.pageBanner.breadcrumbs}
       />
       <TeamSection />
     </main>

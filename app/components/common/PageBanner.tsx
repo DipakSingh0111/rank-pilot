@@ -88,7 +88,7 @@ export default function PageBanner({ title, breadcrumbs }: PageBannerProps) {
                     </span>
                   )}
                   {!isLast && (
-                    <ChevronRight className="w-4 h-4 text-slate-400 stroke-[3] shrink-0" />
+                    <ChevronRight className="w-5 h-5 text-slate-400 stroke-[3] shrink-0" />
                   )}
                 </li>
               );

@@ -4,6 +4,7 @@ import Image from "next/image";
 import type { ReactNode } from "react";
 import { FaLinkedinIn } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
+import { site } from "@/data";
 import {
   Mail,
   Users,
@@ -43,7 +44,7 @@ function SectionHeading({ children }: { children: ReactNode }) {
 }
 
 function StrengthIcon({ name }: { name: string }) {
-  const className = "h-7 w-7 text-[#0066FF]";
+  const className = "h-8 w-8 text-[#0066FF]";
   switch (name) {
     case "TrendingUp":
       return <TrendingUp className={className} strokeWidth={1.75} />;
@@ -64,7 +65,7 @@ export default function TeamMemberDetails({ member }: TeamMemberDetailsProps) {
   return (
     <section className="relative w-full overflow-hidden bg-white py-14 md:py-20">
       <div className="mx-auto max-w-[1500px] site-pad space-y-14 md:space-y-16">
-        {/* ========== Top hero row (equal height) ========== */}
+        {/* Top hero row (equal height) */}
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-stretch lg:gap-12 xl:gap-16">
           {/* Portrait */}
           <motion.div
@@ -102,12 +103,16 @@ export default function TeamMemberDetails({ member }: TeamMemberDetailsProps) {
             </div>
           </motion.div>
 
-          {/* Intro — stretches to match image height */}
+          {/* Intro*/}
           <motion.div
             initial={{ opacity: 0, x: 24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: 0.08 }}
+            transition={{
+              duration: 0.65,
+              ease: [0.22, 1, 0.36, 1],
+              delay: 0.08,
+            }}
             className="flex h-full min-h-[480px] flex-col justify-between md:min-h-[560px] lg:col-span-7"
           >
             <div>
@@ -122,21 +127,21 @@ export default function TeamMemberDetails({ member }: TeamMemberDetailsProps) {
                     aria-label="LinkedIn"
                     className="flex h-10 w-10 items-center justify-center rounded-full bg-[#0066FF] text-white transition-transform hover:scale-105"
                   >
-                    <FaLinkedinIn className="h-4 w-4" />
+                    <FaLinkedinIn className="h-5 w-5" />
                   </a>
                   <a
                     href={member.socials.twitter}
                     aria-label="X / Twitter"
                     className="flex h-10 w-10 items-center justify-center rounded-full bg-[#0066FF] text-white transition-transform hover:scale-105"
                   >
-                    <FaXTwitter className="h-4 w-4" />
+                    <FaXTwitter className="h-5 w-5" />
                   </a>
                   <a
                     href={member.socials.email}
                     aria-label="Email"
                     className="flex h-10 w-10 items-center justify-center rounded-full border border-[#cfe0ff] bg-white text-[#0066FF] transition-transform hover:scale-105"
                   >
-                    <Mail className="h-4 w-4" />
+                    <Mail className="h-5 w-5" />
                   </a>
                 </div>
               </div>
@@ -175,7 +180,7 @@ export default function TeamMemberDetails({ member }: TeamMemberDetailsProps) {
           </motion.div>
         </div>
 
-        {/* ========== Bottom equal cards ========== */}
+        {/* Bottom equal cards*/}
         <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-2 lg:gap-10 xl:gap-12">
           {/* About card */}
           <motion.div
@@ -185,7 +190,10 @@ export default function TeamMemberDetails({ member }: TeamMemberDetailsProps) {
             transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             className="flex h-full flex-col rounded-[24px] border border-[#e8eef5] bg-[#f8fbff] p-7 md:p-9"
           >
-            <SectionHeading>About {firstName}</SectionHeading>
+            <SectionHeading>
+              {site.teamPage?.memberDetailsLabels?.aboutPrefix || "About"}{" "}
+              {firstName}
+            </SectionHeading>
 
             <div className="space-y-4">
               {member.longDescription?.map((para) => (
@@ -218,10 +226,17 @@ export default function TeamMemberDetails({ member }: TeamMemberDetailsProps) {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: 0.08 }}
+            transition={{
+              duration: 0.65,
+              ease: [0.22, 1, 0.36, 1],
+              delay: 0.08,
+            }}
             className="flex h-full flex-col rounded-[24px] border border-[#e8eef5] bg-[#f8fbff] p-7 md:p-9"
           >
-            <SectionHeading>Core Expertise</SectionHeading>
+            <SectionHeading>
+              {site.teamPage?.memberDetailsLabels?.coreExpertiseTitle ||
+                "Core Expertise"}
+            </SectionHeading>
 
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               {member.coreExpertise?.map((item) => (
@@ -229,8 +244,8 @@ export default function TeamMemberDetails({ member }: TeamMemberDetailsProps) {
                   key={item}
                   className="flex items-center gap-3 rounded-full border border-[#dbe7ff] bg-white px-3.5 py-2.5"
                 >
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0066FF] text-white">
-                    <Check className="h-3.5 w-3.5" strokeWidth={3} />
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0066FF] text-white">
+                    <Check className="h-5 w-5" strokeWidth={3} />
                   </span>
                   <span className="text-[13px] font-semibold text-[#0f172a]">
                     {item}
@@ -240,15 +255,18 @@ export default function TeamMemberDetails({ member }: TeamMemberDetailsProps) {
             </div>
 
             <div className="mt-10">
-              <SectionHeading>Education & Certifications</SectionHeading>
+              <SectionHeading>
+                {site.teamPage?.memberDetailsLabels?.educationTitle ||
+                  "Education & Certifications"}
+              </SectionHeading>
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                 {member.education?.map((edu) => (
                   <div key={edu.degree} className="flex items-start gap-3.5">
                     <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#e8f1ff] text-[#0066FF]">
                       {edu.icon === "Award" ? (
-                        <Award className="h-6 w-6" strokeWidth={1.75} />
+                        <Award className="h-7 w-7" strokeWidth={1.75} />
                       ) : (
-                        <GraduationCap className="h-6 w-6" strokeWidth={1.75} />
+                        <GraduationCap className="h-7 w-7" strokeWidth={1.75} />
                       )}
                     </div>
                     <div className="pt-0.5">

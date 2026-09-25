@@ -128,7 +128,7 @@ export default function CaseStudyDetails({
                     key={card.label}
                     className="rounded-2xl bg-[#eef5ff] px-4 py-4"
                   >
-                    <Icon className="mb-2 h-5 w-5 text-[#0066FF]" />
+                    <Icon className="mb-2 h-6 w-6 text-[#0066FF]" />
                     <p className="text-[11px] font-semibold uppercase tracking-wide text-[#64748b]">
                       {card.label}
                     </p>
@@ -162,8 +162,8 @@ export default function CaseStudyDetails({
             <ul className="mt-6 space-y-3.5">
               {d.challenges.map((item) => (
                 <li key={item} className="flex items-start gap-3">
-                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0066FF] text-white">
-                    <Check className="h-3.5 w-3.5" strokeWidth={3} />
+                  <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0066FF] text-white">
+                    <Check className="h-5 w-5" strokeWidth={3} />
                   </span>
                   <span className="text-[15px] font-semibold text-[#0f172a]">
                     {item}
@@ -189,7 +189,7 @@ export default function CaseStudyDetails({
                 return (
                   <div key={item.title} className="flex items-start gap-4">
                     <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#e8f1ff] text-[#0066FF]">
-                      <Icon className="h-5 w-5" />
+                      <Icon className="h-6 w-6" />
                     </div>
                     <div>
                       <h3 className="text-[16px] font-bold text-[#0a192f]">
@@ -235,7 +235,7 @@ export default function CaseStudyDetails({
                   className="flex items-center gap-4 rounded-2xl bg-white px-5 py-5 shadow-[0_10px_30px_-12px_rgba(15,23,42,0.12)]"
                 >
                   <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#eaf2ff] text-[#0066FF]">
-                    <Icon className="h-6 w-6" strokeWidth={2} />
+                    <Icon className="h-7 w-7" strokeWidth={2} />
                   </div>
                   <div className="min-w-0">
                     <p className="text-[26px] font-extrabold leading-none text-[#0066FF] md:text-[28px]">
@@ -306,7 +306,7 @@ export default function CaseStudyDetails({
                 <img
                   src={d.client.avatar}
                   alt={d.client.name}
-                  className="h-12 w-12 rounded-full object-cover"
+                  className="h-14 w-14 rounded-full object-cover"
                 />
                 <div>
                   <p className="text-[15px] font-bold text-[#0a192f]">

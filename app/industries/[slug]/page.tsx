@@ -20,11 +20,11 @@ export default async function IndustryDetailsPage({ params }: PageProps) {
   return (
     <div>
       <PageBanner
-        title="Industry Detail"
+        title={industry.title}
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Industries", href: "/industries" },
-          { label: "Industry Detail" },
+          { label: industry.title },
         ]}
       />
       <IndustryDetails industry={industry as never} />

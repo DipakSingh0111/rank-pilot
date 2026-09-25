@@ -8,7 +8,10 @@ import { FaXTwitter } from "react-icons/fa6";
 import Reveal from "./common/Reveal";
 import { site, SectionProps, TeamPageData } from "@/data";
 
-export default function TeamSection({ data, className }: SectionProps<TeamPageData> = {}) {
+export default function TeamSection({
+  data,
+  className,
+}: SectionProps<TeamPageData> = {}) {
   const { teamSection } = data || site.teamPage;
   const team = teamSection.members;
 
@@ -16,7 +19,7 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
   const [visibleCards, setVisibleCards] = useState(4);
   const [lastClicked, setLastClicked] = useState<"prev" | "next">("next");
 
-  // Handle responsive visible cards
+  // Handle responsive
   React.useEffect(() => {
     const handleResize = () => {
       if (window.innerWidth < 640) setVisibleCards(1);
@@ -24,10 +27,8 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
       else if (window.innerWidth < 1280) setVisibleCards(3);
       else setVisibleCards(4);
     };
-    
-    // Set initial value
     handleResize();
-    
+
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, []);
@@ -46,15 +47,17 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
 
   const getTranslateX = () => {
     if (currentIndex === 0) return "translateX(0)";
-    if (visibleCards === 1) return `translateX(calc(-${currentIndex} * (100% + 24px)))`; 
-    if (visibleCards === 2) return `translateX(calc(-${currentIndex} * (50% + 12px)))`;  
-    if (visibleCards === 3) return `translateX(calc(-${currentIndex} * (33.333% + 8px)))`;
-    return `translateX(calc(-${currentIndex} * (25% + 6px)))`;                           
+    if (visibleCards === 1)
+      return `translateX(calc(-${currentIndex} * (100% + 24px)))`;
+    if (visibleCards === 2)
+      return `translateX(calc(-${currentIndex} * (50% + 12px)))`;
+    if (visibleCards === 3)
+      return `translateX(calc(-${currentIndex} * (33.333% + 8px)))`;
+    return `translateX(calc(-${currentIndex} * (25% + 6px)))`;
   };
 
   return (
     <section className="relative w-full bg-white py-10 md:py-14 overflow-hidden">
-      
       {/* Background Decor */}
       <div className="absolute left-10 top-20 hidden md:grid grid-cols-3 gap-3 opacity-20 pointer-events-none z-0">
         {[...Array(9)].map((_, i) => (
@@ -68,7 +71,6 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
       </div>
 
       <div className="site-container relative z-10 site-pad">
-        
         {/* Top Header Section */}
         <Reveal className="mx-auto mb-10 max-w-3xl space-y-3 text-center md:mb-12 md:space-y-4">
           <div className="flex items-center justify-center gap-4">
@@ -93,8 +95,7 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
 
         {/* Slider Section */}
         <Reveal className="relative">
-          
-          {/* Navigation Arrows (Absolute positioned on sides) */}
+          {/* Navigation Arrows */}
           <div className="absolute top-[40%] -translate-y-1/2 left-0 right-0 flex justify-between z-20 pointer-events-none -mx-2 md:-mx-4">
             <button
               onClick={handlePrev}
@@ -104,11 +105,11 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
                 currentIndex === 0
                   ? "bg-[#f1f5f9] text-slate-400 cursor-not-allowed opacity-50"
                   : lastClicked === "prev"
-                  ? "bg-[#0066ff] hover:bg-blue-700 text-white shadow-[0_8px_16px_-6px_rgba(0,102,255,0.4)]"
-                  : "bg-[#f0f7ff] hover:bg-[#e0efff] text-[#0066ff] shadow-sm"
+                    ? "bg-[#0066ff] hover:bg-blue-700 text-white shadow-[0_8px_16px_-6px_rgba(0,102,255,0.4)]"
+                    : "bg-[#f0f7ff] hover:bg-[#e0efff] text-[#0066ff] shadow-sm"
               }`}
             >
-              <ArrowLeft className="w-5 h-5 stroke-[2.5]" />
+              <ArrowLeft className="w-6 h-6 stroke-[2.5]" />
             </button>
             <button
               onClick={handleNext}
@@ -118,11 +119,11 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
                 currentIndex >= maxIndex
                   ? "bg-[#f1f5f9] text-slate-400 cursor-not-allowed opacity-50"
                   : lastClicked === "next"
-                  ? "bg-[#0066ff] hover:bg-blue-700 text-white shadow-[0_8px_16px_-6px_rgba(0,102,255,0.4)]"
-                  : "bg-[#f0f7ff] hover:bg-[#e0efff] text-[#0066ff] shadow-sm"
+                    ? "bg-[#0066ff] hover:bg-blue-700 text-white shadow-[0_8px_16px_-6px_rgba(0,102,255,0.4)]"
+                    : "bg-[#f0f7ff] hover:bg-[#e0efff] text-[#0066ff] shadow-sm"
               }`}
             >
-              <ArrowRight className="w-5 h-5 stroke-[2.5]" />
+              <ArrowRight className="w-6 h-6 stroke-[2.5]" />
             </button>
           </div>
 
@@ -140,22 +141,28 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
                   className="w-full sm:w-[calc(50%-12px)] xl:w-[calc(25%-18px)] shrink-0"
                 >
                   <div className="bg-white rounded-[24px] overflow-hidden shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] border border-slate-100 hover:shadow-[0_20px_40px_-15px_rgba(0,102,255,0.12)] transition-all duration-300 h-full flex flex-col group hover:-translate-y-1">
-                    
                     {/* Image Area */}
-                    <Link href={`/team/${member.id}`} className="relative w-full aspect-[4/3] sm:aspect-square overflow-hidden bg-slate-100 block">
-                      <img 
-                        src={member.image} 
+                    <Link
+                      href={`/team/${member.id}`}
+                      className="relative w-full aspect-[4/3] sm:aspect-square overflow-hidden bg-slate-100 block"
+                    >
+                      <img
+                        src={member.image}
                         alt={member.name}
                         className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                         onError={(e) => {
-                          e.currentTarget.src = "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=600&auto=format&fit=crop";
+                          e.currentTarget.src =
+                            "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=600&auto=format&fit=crop";
                         }}
                       />
                     </Link>
 
                     {/* Content Area */}
                     <div className="p-5 md:p-6 flex flex-col flex-grow bg-white relative z-20">
-                      <Link href={`/team/${member.id}`} className="hover:text-[#0066ff] transition-colors">
+                      <Link
+                        href={`/team/${member.id}`}
+                        className="hover:text-[#0066ff] transition-colors"
+                      >
                         <h3 className="text-xl md:text-[22px] font-bold text-[#0a192f] mb-1">
                           {member.name}
                         </h3>
@@ -166,17 +173,26 @@ export default function TeamSection({ data, className }: SectionProps<TeamPageDa
                       <p className="text-slate-500 text-[13px] md:text-[14px] leading-relaxed font-medium mb-4 flex-grow line-clamp-3">
                         {member.description}
                       </p>
-                      
+
                       {/* Socials */}
                       <div className="flex gap-3 mt-auto">
-                        <a href={member.socials.linkedin} className="w-9 h-9 rounded-full bg-[#0066ff] text-white flex items-center justify-center hover:bg-blue-700 transition-colors">
-                          <FaLinkedin className="w-4 h-4" />
+                        <a
+                          href={member.socials.linkedin}
+                          className="w-11 h-11 rounded-full bg-[#0066ff] text-white flex items-center justify-center hover:bg-blue-700 transition-colors"
+                        >
+                          <FaLinkedin className="w-5 h-5" />
                         </a>
-                        <a href={member.socials.twitter} className="w-9 h-9 rounded-full bg-[#0066ff] text-white flex items-center justify-center hover:bg-blue-700 transition-colors">
-                          <FaXTwitter className="w-4 h-4" />
+                        <a
+                          href={member.socials.twitter}
+                          className="w-11 h-11 rounded-full bg-[#0066ff] text-white flex items-center justify-center hover:bg-blue-700 transition-colors"
+                        >
+                          <FaXTwitter className="w-5 h-5" />
                         </a>
-                        <a href={member.socials.email} className="w-9 h-9 rounded-full bg-[#f0f7ff] text-[#0066ff] flex items-center justify-center hover:bg-[#e0efff] transition-colors">
-                          <Mail className="w-4 h-4" />
+                        <a
+                          href={member.socials.email}
+                          className="w-11 h-11 rounded-full bg-[#f0f7ff] text-[#0066ff] flex items-center justify-center hover:bg-[#e0efff] transition-colors"
+                        >
+                          <Mail className="w-5 h-5" />
                         </a>
                       </div>
                     </div>

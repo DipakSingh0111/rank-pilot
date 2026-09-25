@@ -134,7 +134,7 @@ export default function ServicesSection({ data, className }: SectionProps<Servic
               onClick={handlePrev}
               disabled={currentIndex === 0}
               aria-label="Previous Slide"
-              className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 ${
+              className={`w-14 h-14 rounded-full flex items-center justify-center transition-all duration-300 ${
                 currentIndex === 0
                   ? "bg-[#f1f5f9] text-slate-400 cursor-not-allowed"
                   : lastClicked === "prev"
@@ -142,14 +142,14 @@ export default function ServicesSection({ data, className }: SectionProps<Servic
                   : "bg-white hover:bg-slate-50 text-[#0f172a] shadow-sm hover:-translate-y-0.5"
               }`}
             >
-              <ArrowLeft className="w-5 h-5 stroke-[2.5]" />
+              <ArrowLeft className="w-6 h-6 stroke-[2.5]" />
             </button>
 
             <button
               onClick={handleNext}
               disabled={currentIndex >= maxIndex}
               aria-label="Next Slide"
-              className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 ${
+              className={`w-14 h-14 rounded-full flex items-center justify-center transition-all duration-300 ${
                 currentIndex >= maxIndex
                   ? "bg-blue-300 text-white cursor-not-allowed"
                   : lastClicked === "next"
@@ -157,7 +157,7 @@ export default function ServicesSection({ data, className }: SectionProps<Servic
                   : "bg-white hover:bg-slate-50 text-[#0f172a] shadow-sm hover:-translate-y-0.5"
               }`}
             >
-              <ArrowRight className="w-5 h-5 stroke-[2.5]" />
+              <ArrowRight className="w-6 h-6 stroke-[2.5]" />
             </button>
           </div>
         </div>
@@ -183,7 +183,7 @@ export default function ServicesSection({ data, className }: SectionProps<Servic
                     <div className="flex-grow">
                       {/* Service Icon Container */}
                       <div className="w-[64px] h-[64px] rounded-full bg-[#f0f7ff] flex items-center justify-center text-[#0066ff] mb-8 group-hover:bg-[#0066ff] group-hover:text-white transition-colors duration-300">
-                        <IconComponent className="w-7 h-7 stroke-[2.2]" />
+                        <IconComponent className="w-8 h-8 stroke-[2.2]" />
                       </div>
 
                       {/* Title */}
@@ -204,7 +204,7 @@ export default function ServicesSection({ data, className }: SectionProps<Servic
                         className="inline-flex items-center gap-2 text-[#0066ff] font-bold text-[15px] hover:text-blue-800 transition-colors group/link"
                       >
                         <span>Learn More</span>
-                        <ArrowRight className="w-4 h-4 stroke-[2.5] transition-transform group-hover/link:translate-x-1" />
+                        <ArrowRight className="w-5 h-5 stroke-[2.5] transition-transform group-hover/link:translate-x-1" />
                       </Link>
                       {/* Short subtle line below the link as per design */}
                       <div className="w-16 h-0.5 bg-blue-100 mt-5 rounded-full" />

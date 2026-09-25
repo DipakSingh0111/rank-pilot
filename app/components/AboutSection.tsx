@@ -168,14 +168,14 @@ export default function AboutSection({
           </p>
 
           {/* Core Values Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-4">
+          <div className="grid grid-cols-2 gap-4 sm:gap-8 pt-4">
             {features.map((feature, index) => {
               const IconComponent = feature.icon;
               return (
                 <div key={index} className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-[#f0f7ff] text-[#0066ff] flex items-center justify-center shrink-0">
+                  <div className="w-14 h-14 rounded-full bg-[#f0f7ff] text-[#0066ff] flex items-center justify-center shrink-0">
                     {IconComponent && (
-                      <IconComponent className="w-5 h-5 stroke-[2.5]" />
+                      <IconComponent className="w-6 h-6 stroke-[2.5]" />
                     )}
                   </div>
                   <div>
@@ -206,7 +206,7 @@ export default function AboutSection({
                 className="inline-flex items-center justify-center gap-2 bg-[#0088ff] hover:bg-[#0070df] text-white font-semibold text-[15px] px-8 py-3.5 rounded-full shadow-[0_8px_20px_-6px_rgba(0,136,255,0.5)] transition-all duration-300 hover:-translate-y-0.5 group"
               >
                 <span>{aboutUs.cta.label}</span>
-                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
               </Link>
             </div>
           )}

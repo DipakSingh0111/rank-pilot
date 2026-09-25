@@ -30,7 +30,7 @@ export default function VisionMission({ data, className }: SectionProps<VisionMi
                 <div className="flex items-center gap-3 md:gap-4">
                   {/* Icon Circle */}
                   <div className="w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
-                    <Eye className="w-6 h-6 md:w-8 md:h-8 text-[#0066ff] stroke-[2]" />
+                    <Eye className="w-7 h-7 md:w-8 md:h-8 text-[#0066ff] stroke-[2]" />
                   </div>
                   <div className="flex items-center gap-3">
                     <span className="text-[#0066ff] font-bold text-[13px] md:text-[14px] tracking-widest uppercase">
@@ -54,7 +54,7 @@ export default function VisionMission({ data, className }: SectionProps<VisionMi
                   className="mt-2 group inline-flex items-center gap-2 rounded-full bg-[#0066ff] px-6 py-3 text-[14px] font-semibold text-white shadow-[0_8px_20px_-6px_rgba(0,102,255,0.45)] transition-all duration-300 hover:bg-blue-700"
                 >
                   <span>{visionMission.vision.button.label}</span>
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>
             </motion.div>
@@ -117,7 +117,7 @@ export default function VisionMission({ data, className }: SectionProps<VisionMi
                 <div className="flex items-center gap-3 md:gap-4">
                   {/* Icon Circle */}
                   <div className="w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#eef2ff] flex items-center justify-center shrink-0">
-                    <Flag className="w-6 h-6 md:w-8 md:h-8 text-[#4f46e5] stroke-[2]" />
+                    <Flag className="w-7 h-7 md:w-8 md:h-8 text-[#4f46e5] stroke-[2]" />
                   </div>
                   <div className="flex items-center gap-3">
                     <span className="text-[#4f46e5] font-bold text-[13px] md:text-[14px] tracking-widest uppercase">
@@ -141,7 +141,7 @@ export default function VisionMission({ data, className }: SectionProps<VisionMi
                   className="mt-2 group inline-flex items-center gap-2 rounded-full bg-[#0066ff] px-6 py-3 text-[14px] font-semibold text-white shadow-[0_8px_20px_-6px_rgba(0,102,255,0.45)] transition-all duration-300 hover:bg-blue-700"
                 >
                   <span>{visionMission.mission.button.label}</span>
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>
             </motion.div>

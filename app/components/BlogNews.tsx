@@ -138,12 +138,12 @@ export default function BlogNews({
                   <div className="space-y-4">
                     <div className="mb-4 flex items-center gap-4 text-[13px] font-semibold text-[#64748b]">
                       <div className="flex items-center gap-2 text-[#0066ff]">
-                        <Calendar className="h-4 w-4 stroke-[2.5]" />
+                        <Calendar className="h-5 w-5 stroke-[2.5]" />
                         <span className="text-[#64748b]">{blog.date}</span>
                       </div>
                       <span className="text-slate-200">|</span>
                       <div className="flex items-center gap-2 text-[#0066ff]">
-                        <User className="h-4 w-4 stroke-[2.5]" />
+                        <User className="h-5 w-5 stroke-[2.5]" />
                         <span className="text-[#64748b]">{blog.author}</span>
                       </div>
                     </div>
@@ -163,7 +163,7 @@ export default function BlogNews({
                       className="group/link inline-flex items-center gap-2 text-[14px] font-bold text-[#0066ff] transition-all hover:text-blue-700"
                     >
                       <span>Read More</span>
-                      <ArrowRight className="h-4 w-4 stroke-[2.5] transition-transform group-hover/link:translate-x-1" />
+                      <ArrowRight className="h-5 w-5 stroke-[2.5] transition-transform group-hover/link:translate-x-1" />
                     </Link>
                   </div>
                 </div>

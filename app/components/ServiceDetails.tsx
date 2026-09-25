@@ -109,7 +109,7 @@ export default function ServiceDetails({ slug , data, className }: ServiceDetail
                   return (
                     <div key={index} className="flex items-center gap-3 md:gap-4 bg-white px-3 py-3 md:px-5 md:py-4 rounded-[14px] shadow-[0_15px_30px_-10px_rgba(0,0,0,0.15)] border border-slate-100 w-[calc(50%-6px)] md:w-full">
                       <div className="shrink-0">
-                        <StatIcon className="w-5 h-5 md:w-6 md:h-6 text-[#0052ff] stroke-[2.5]" />
+                        <StatIcon className="w-6 h-6 md:w-6 md:h-6 text-[#0052ff] stroke-[2.5]" />
                       </div>
                       <p className="text-[12px] md:text-[13px] font-extrabold text-[#0a192f] leading-snug">
                         {stat.text}
@@ -161,7 +161,7 @@ export default function ServiceDetails({ slug , data, className }: ServiceDetail
                   className="bg-white rounded-2xl p-8 flex flex-col items-center text-center shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:-translate-y-1 transition-transform"
                 >
                   <div className="w-16 h-16 rounded-full bg-[#f0f7ff] flex items-center justify-center mb-6">
-                    <IconComp className="w-7 h-7 text-[#0066ff] stroke-[2]" />
+                    <IconComp className="w-8 h-8 text-[#0066ff] stroke-[2]" />
                   </div>
                   <h3 className="text-[18px] font-extrabold text-[#0a192f] mb-3 leading-snug">
                     {item.title}
@@ -217,14 +217,14 @@ export default function ServiceDetails({ slug , data, className }: ServiceDetail
                   {/* Connection Arrow (hidden on mobile, visible on lg) */}
                   {!isLast && (
                     <div className="hidden lg:flex absolute top-12 -right-2 xl:-right-4 translate-x-1/2 -translate-y-1/2 z-0 pointer-events-none items-center justify-center">
-                      <ArrowRight className="text-[#93c5fd] w-6 h-6 stroke-[1.5]" />
+                      <ArrowRight className="text-[#93c5fd] w-7 h-7 stroke-[1.5]" />
                     </div>
                   )}
 
                   {/* Icon Circle */}
                   <div className="relative z-10 w-24 h-24 rounded-full bg-[#f0f7ff] flex items-center justify-center mb-6 group-hover:bg-[#0066ff] transition-colors duration-300">
                     {/* Number Badge */}
-                    <div className="absolute -top-1 -left-4 w-9 h-9 rounded-full bg-[#e0efff] flex items-center justify-center text-[13px] font-extrabold text-[#0066ff]">
+                    <div className="absolute -top-1 -left-4 w-11 h-11 rounded-full bg-[#e0efff] flex items-center justify-center text-[13px] font-extrabold text-[#0066ff]">
                       {step.id}
                     </div>
                     <ProcessIcon className="w-10 h-10 text-[#0066ff] stroke-[2] group-hover:text-white transition-colors duration-300" />

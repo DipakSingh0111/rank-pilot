@@ -35,6 +35,7 @@ export type TeamPageData = typeof rawData.categories.RankPilot.sections.TeamPage
 export type BlogDetailsData = typeof rawData.categories.RankPilot.sections.BlogDetails.variants.RankPilotBlogDetails1;
 export type CaseStudiesPageData = typeof rawData.categories.RankPilot.sections.CaseStudiesPage.variants.RankPilotCaseStudiesPage1;
 export type IndustriesPageData = typeof rawData.categories.RankPilot.sections.IndustriesPage.variants.RankPilotIndustriesPage1;
+export type ClientsPageData = typeof rawData.categories.RankPilot.sections.ClientsPage.variants.RankPilotClientsPage1;
 
 export const site = {
   topbar: rawData.categories.RankPilot.sections.Topbar.variants.RankPilotTopbar1,
@@ -67,6 +68,7 @@ export const site = {
   blogDetails: rawData.categories.RankPilot.sections.BlogDetails.variants.RankPilotBlogDetails1,
   caseStudiesPage: rawData.categories.RankPilot.sections.CaseStudiesPage.variants.RankPilotCaseStudiesPage1,
   industriesPage: rawData.categories.RankPilot.sections.IndustriesPage.variants.RankPilotIndustriesPage1,
+  clientsPage: rawData.categories.RankPilot.sections.ClientsPage.variants.RankPilotClientsPage1,
 };
 
 export type Blog = BlogNewsData['blogs'][number];

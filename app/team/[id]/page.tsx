@@ -20,9 +20,9 @@ export default async function TeamMemberPage({ params }: PageProps) {
   }
 
   const breadcrumbs = [
-    { label: "Home", url: "/" },
-    { label: "Our Team", url: "/team" },
-    { label: member.name, url: `/team/${member.id}` }
+    { label: "Home", href: "/" },
+    { label: "Our Team", href: "/team" },
+    { label: member.name, href: `/team/${member.id}` }
   ];
 
   return (

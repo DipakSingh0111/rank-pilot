@@ -92,7 +92,7 @@ export default function IndustriesGrid({ data, className }: SectionProps<Industr
                       />
                     </div>
                     <div className="absolute -bottom-6 left-5 z-10 flex h-14 w-14 items-center justify-center rounded-full bg-white text-[#0066FF] shadow-[0_8px_20px_-6px_rgba(0,102,255,0.2)]">
-                      <Icon className="h-6 w-6 stroke-[2]" />
+                      <Icon className="h-7 w-7 stroke-[2]" />
                     </div>
                   </div>
 

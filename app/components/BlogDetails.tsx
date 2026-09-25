@@ -136,7 +136,7 @@ export default function BlogDetails({
                   key={`${activeCategory}-${strategy.number}`}
                   className="flex items-start gap-4"
                 >
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#e8f1ff] text-[14px] font-extrabold text-[#0066FF]">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#e8f1ff] text-[14px] font-extrabold text-[#0066FF]">
                     {strategy.number}
                   </div>
                   <div className="pt-1">
@@ -191,7 +191,7 @@ export default function BlogDetails({
                           ({cat.count})
                         </span>
                       </span>
-                      <ChevronRight className="h-4 w-4 shrink-0 opacity-70" />
+                      <ChevronRight className="h-5 w-5 shrink-0 opacity-70" />
                     </button>
                   </li>
                 );

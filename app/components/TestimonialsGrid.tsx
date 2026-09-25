@@ -67,7 +67,7 @@ export default function TestimonialsGrid({ data, className }: SectionProps<Testi
                     {[1, 2, 3, 4, 5].map((star) => (
                       <Star
                         key={star}
-                        className="w-5 h-5 fill-[#facc15] text-[#facc15]"
+                        className="w-6 h-6 fill-[#facc15] text-[#facc15]"
                       />
                     ))}
                   </div>

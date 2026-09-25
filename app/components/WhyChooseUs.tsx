@@ -67,7 +67,7 @@ export default function WhyChooseUs({ data, className }: SectionProps<WhyChooseU
                   className="inline-flex items-center gap-2.5 bg-[#0066ff] hover:bg-blue-700 text-white font-semibold text-[14px] px-7 py-3.5 rounded-full shadow-[0_8px_16px_-6px_rgba(0,102,255,0.4)] transition-all duration-300 hover:-translate-y-0.5"
                 >
                   <span>{whyChooseUs.cta.label}</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-5 h-5" />
                 </Link>
               </div>
             </div>
@@ -89,7 +89,7 @@ export default function WhyChooseUs({ data, className }: SectionProps<WhyChooseU
               <div className="absolute -bottom-4 -left-3 bg-white rounded-2xl p-4 shadow-[0_15px_40px_-15px_rgba(0,0,0,0.1)] border border-slate-50 flex items-center gap-3 z-10">
                 <div className="p-2 text-[#0066ff]">
                   {FloatingBadgeIcon && (
-                    <FloatingBadgeIcon className="w-6 h-6 stroke-[3]" />
+                    <FloatingBadgeIcon className="w-7 h-7 stroke-[3]" />
                   )}
                 </div>
                 <div>
@@ -118,7 +118,7 @@ export default function WhyChooseUs({ data, className }: SectionProps<WhyChooseU
                   {/* Icon Circle */}
                   <div className="w-[52px] h-[52px] rounded-full bg-[#f0f7ff] text-[#0066ff] flex items-center justify-center mb-5">
                     {IconComponent && (
-                      <IconComponent className="w-6 h-6 stroke-[2]" />
+                      <IconComponent className="w-7 h-7 stroke-[2]" />
                     )}
                   </div>
 

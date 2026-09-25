@@ -105,7 +105,7 @@ export default function CaseStudiesGrid({ data, className }: SectionProps<CaseSt
                   className="mt-5 inline-flex items-center gap-2 text-[14px] font-bold text-[#0066FF] transition-all hover:gap-3"
                 >
                   Read Case Study
-                  <ArrowRight className="h-4 w-4" />
+                  <ArrowRight className="h-5 w-5" />
                 </Link>
               </div>
             </motion.article>

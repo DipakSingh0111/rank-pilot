@@ -85,7 +85,7 @@ export default function ServicesGrid({ data, className }: SectionProps<ServicesP
                   {/* Icon Area */}
                   <div className="w-14 h-14 rounded-2xl bg-[#f0f7ff] flex items-center justify-center shrink-0 group-hover:bg-[#0066ff] transition-colors duration-300">
                     {IconComponent && (
-                      <IconComponent className="w-6 h-6 text-[#0066ff] stroke-[2.5] group-hover:text-white transition-colors duration-300" />
+                      <IconComponent className="w-7 h-7 text-[#0066ff] stroke-[2.5] group-hover:text-white transition-colors duration-300" />
                     )}
                   </div>
                   
@@ -105,7 +105,7 @@ export default function ServicesGrid({ data, className }: SectionProps<ServicesP
                         className="inline-flex items-center gap-2 text-[#0066ff] font-bold text-[14px] hover:text-blue-800 transition-colors group/link"
                       >
                         <span>Learn More</span>
-                        <ArrowRight className="w-4 h-4 stroke-[2.5] transition-transform group-hover/link:translate-x-1" />
+                        <ArrowRight className="w-5 h-5 stroke-[2.5] transition-transform group-hover/link:translate-x-1" />
                       </Link>
                     </div>
                   </div>

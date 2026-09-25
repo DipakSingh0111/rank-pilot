@@ -138,8 +138,8 @@ export default function IndustryDetails({
                     key={feature.title}
                     className="flex h-full items-start gap-3.5 rounded-2xl border border-[#e8eef5] bg-[#f8fbff] p-4"
                   >
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#eaf2ff] text-[#0066FF]">
-                      <Icon className="h-5 w-5" />
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#eaf2ff] text-[#0066FF]">
+                      <Icon className="h-6 w-6" />
                     </div>
                     <div>
                       <h3 className="text-[15px] font-bold text-[#0a192f]">
@@ -172,8 +172,8 @@ export default function IndustryDetails({
               <ul className="mt-5 space-y-3">
                 {d.sideCard.points.map((point) => (
                   <li key={point} className="flex items-start gap-2.5">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0066FF] text-white">
-                      <Check className="h-3 w-3" strokeWidth={3} />
+                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0066FF] text-white">
+                      <Check className="h-5 w-5" strokeWidth={3} />
                     </span>
                     <span className="text-[14px] font-medium text-[#475569]">
                       {point}
@@ -218,7 +218,7 @@ export default function IndustryDetails({
                   className="rounded-2xl bg-white p-6 shadow-[0_12px_32px_-14px_rgba(15,23,42,0.12)]"
                 >
                   <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#e8f1ff] text-[#0b4fd6]">
-                    <Icon className="h-5 w-5" strokeWidth={2} />
+                    <Icon className="h-6 w-6" strokeWidth={2} />
                   </div>
                   <h3 className="text-[16px] font-bold text-[#0a192f]">
                     {service.title}
@@ -259,7 +259,7 @@ export default function IndustryDetails({
                   {!isLast && (
                     <div className="pointer-events-none absolute top-[26px] right-0 z-10 hidden translate-x-1/2 -translate-y-1/2 lg:flex">
                       <ArrowRight
-                        className="h-[18px] w-[18px] text-[#0b4fd6]"
+                        className="h-6 w-6 text-[#0b4fd6]"
                         strokeWidth={2.5}
                       />
                     </div>
@@ -267,7 +267,7 @@ export default function IndustryDetails({
 
                   <div className="mb-3 flex items-center gap-3">
                     <div className="flex h-[52px] w-[52px] shrink-0 items-center justify-center rounded-full bg-[#e8f1ff] text-[#0b4fd6]">
-                      <Icon className="h-[22px] w-[22px]" strokeWidth={2} />
+                      <Icon className="h-8 w-8" strokeWidth={2} />
                     </div>
                     <span className="text-[42px] font-bold leading-none tracking-tight text-[#93c5fd] md:text-[48px]">
                       {step.number}

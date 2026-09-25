@@ -42,7 +42,7 @@ export default function ContactSection({ data, className }: SectionProps<Contact
                   return (
                     <div key={idx} className="relative">
                       <div className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">
-                        <FieldIcon className="w-5 h-5 stroke-[2]" />
+                        <FieldIcon className="w-6 h-6 stroke-[2]" />
                       </div>
                       <input
                         type={field.type}
@@ -62,7 +62,7 @@ export default function ContactSection({ data, className }: SectionProps<Contact
                   ))}
                 </select>
                 <div className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400">
-                  <ChevronDown className="w-5 h-5 stroke-[2]" />
+                  <ChevronDown className="w-6 h-6 stroke-[2]" />
                 </div>
               </div>
 
@@ -111,8 +111,8 @@ export default function ContactSection({ data, className }: SectionProps<Contact
                 const ItemIcon = iconMap[item.icon] || PhoneCall;
                 return (
                   <div key={idx} className="flex items-start gap-5">
-                    <div className="w-12 h-12 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
-                      <ItemIcon className="w-5 h-5 text-[#0066ff] stroke-[2.5]" />
+                    <div className="w-14 h-14 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
+                      <ItemIcon className="w-6 h-6 text-[#0066ff] stroke-[2.5]" />
                     </div>
                     <div>
                       <h4 className="text-[16px] font-extrabold text-[#0a192f] mb-1">{item.title}</h4>
@@ -128,14 +128,14 @@ export default function ContactSection({ data, className }: SectionProps<Contact
             {/* Socials */}
             <div>
               <h4 className="text-[16px] font-extrabold text-[#0a192f] mb-4 flex items-center gap-2">
-                <Share2 className="w-5 h-5 text-[#0066ff]" /> Follow Us
+                <Share2 className="w-6 h-6 text-[#0066ff]" /> Follow Us
               </h4>
               <div className="flex flex-wrap gap-3">
                 {info.socials.map((social: any, idx: number) => {
                   const SocialIcon = iconMap[social.icon] || FaLinkedin;
                   return (
-                    <a key={idx} href={social.url} className={`w-10 h-10 rounded-full flex items-center justify-center text-white transition-transform hover:-translate-y-1 ${social.color}`}>
-                      <SocialIcon className="w-4 h-4 fill-current stroke-[2]" />
+                    <a key={idx} href={social.url} className={`w-12 h-12 rounded-full flex items-center justify-center text-white transition-transform hover:-translate-y-1 ${social.color}`}>
+                      <SocialIcon className="w-5 h-5 fill-current stroke-[2]" />
                     </a>
                   );
                 })}
@@ -171,8 +171,8 @@ export default function ContactSection({ data, className }: SectionProps<Contact
             {/* Floating Info Card */}
             <div className="absolute left-6 md:left-10 bottom-6 md:bottom-10 bg-white p-6 rounded-2xl shadow-2xl max-w-[300px]">
               <div className="flex items-start gap-4 mb-4">
-                <div className="w-10 h-10 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
-                  <MapPin className="w-5 h-5 text-[#0066ff] stroke-[2.5]" />
+                <div className="w-12 h-12 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0">
+                  <MapPin className="w-6 h-6 text-[#0066ff] stroke-[2.5]" />
                 </div>
                 <div>
                   <h4 className="text-[16px] font-extrabold text-[#0a192f] mb-1">{map.cardTitle}</h4>
@@ -226,8 +226,8 @@ export default function ContactSection({ data, className }: SectionProps<Contact
                   transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: idx * 0.1 }}
                   className="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm hover:shadow-[0_15px_30px_-15px_rgba(0,0,0,0.1)] transition-all flex flex-col h-full"
                 >
-                  <div className="w-12 h-12 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0 mb-6">
-                    <CardIcon className="w-6 h-6 text-[#0066ff] stroke-[2]" />
+                  <div className="w-14 h-14 rounded-full bg-[#f0f7ff] flex items-center justify-center shrink-0 mb-6">
+                    <CardIcon className="w-7 h-7 text-[#0066ff] stroke-[2]" />
                   </div>
                   <h4 className="text-[17px] font-extrabold text-[#0a192f] mb-3">{card.title}</h4>
                   <div className="space-y-1 mb-6 flex-grow">
