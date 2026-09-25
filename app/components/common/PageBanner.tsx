@@ -65,12 +65,12 @@ export default function PageBanner({ title, breadcrumbs }: PageBannerProps) {
         transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
         className="relative z-10 flex flex-col items-center justify-center text-center max-w-4xl mx-auto space-y-4"
       >
-        <h1 className="text-4xl md:text-5xl lg:text-[56px] font-extrabold text-[#0b1220] tracking-tight">
+        <h1 className="text-3xl md:text-4xl lg:text-[42px] font-extrabold text-[#0b1220] tracking-tight">
           {title}
         </h1>
 
         <nav aria-label="Breadcrumb" className="w-full">
-          <ul className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-2 text-[14px] md:text-[15px] font-semibold text-slate-600 px-4">
+          <ul className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-2 text-[13px] md:text-[14px] font-semibold text-slate-600 px-4">
             {breadcrumbs.map((crumb, index) => {
               const isLast = index === breadcrumbs.length - 1;
               return (
@@ -88,7 +88,7 @@ export default function PageBanner({ title, breadcrumbs }: PageBannerProps) {
                     </span>
                   )}
                   {!isLast && (
-                    <ChevronRight className="w-5 h-5 text-slate-400 stroke-[3] shrink-0" />
+                    <ChevronRight className="w-4 h-4 text-slate-400 stroke-[3] shrink-0" />
                   )}
                 </li>
               );

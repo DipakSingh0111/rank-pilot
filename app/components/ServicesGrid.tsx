@@ -4,7 +4,6 @@ import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { 
-  ArrowRight, 
   Search, 
   Megaphone, 
   Box, 
@@ -13,7 +12,8 @@ import {
   Mail, 
   BarChart, 
   Users, 
-  PieChart 
+  PieChart,
+  ArrowRight,
 } from "lucide-react";
 import { site, SectionProps, ServicesPageData } from "@/data";
 

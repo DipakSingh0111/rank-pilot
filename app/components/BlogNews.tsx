@@ -29,26 +29,21 @@ type Category = {
 
 export default function BlogNews({
   category,
-  showFilters = false,
+  showAll = false,
   data,
   className,
 }: {
   category?: string;
-  showFilters?: boolean;
+  showAll?: boolean;
 } & SectionProps<BlogNewsData> = {}) {
   const blogNews = data || site.blogNews;
-  const blogDetails = site.blogDetails;
 
   const allBlogs = category
     ? blogNews.blogs.filter((b) => b.category === category)
     : blogNews.blogs;
 
-  // Only show 3 blogs on the home page (when showFilters is false)
-  const blogs = showFilters ? allBlogs : allBlogs.slice(0, 3);
-
-  const activeCategoryName = blogDetails.categories.find(
-    (c) => c.slug === category
-  )?.name;
+  // Home shows 3; blogs page shows all
+  const blogs = showAll ? allBlogs : allBlogs.slice(0, 3);
 
   return (
     <section className="relative w-full overflow-hidden bg-[#f8fbff] site-pad py-12 md:py-16">
@@ -66,48 +61,9 @@ export default function BlogNews({
           </h2>
 
           <p className="pt-2 text-[15px] font-medium leading-relaxed text-slate-500">
-            {activeCategoryName
-              ? `Showing posts in “${activeCategoryName}”.`
-              : blogNews.description}
+            {blogNews.description}
           </p>
-
-          {category && (
-            <Link
-              href="/blogs"
-              className="inline-flex text-[14px] font-bold text-[#0066ff] hover:underline"
-            >
-              Clear filter
-            </Link>
-          )}
         </Reveal>
-
-        {showFilters && (
-          <div className="mb-8 flex flex-wrap justify-center gap-2">
-            <Link
-              href="/blogs"
-              className={`rounded-full px-4 py-2 text-[13px] font-semibold transition-colors ${
-                !category
-                  ? "bg-[#0066ff] text-white"
-                  : "bg-white text-[#475569] hover:text-[#0066ff]"
-              }`}
-            >
-              All
-            </Link>
-            {blogDetails.categories.map((cat) => (
-              <Link
-                key={cat.slug}
-                href={`/blogs?category=${cat.slug}`}
-                className={`rounded-full px-4 py-2 text-[13px] font-semibold transition-colors ${
-                  category === cat.slug
-                    ? "bg-[#0066ff] text-white"
-                    : "bg-white text-[#475569] hover:text-[#0066ff]"
-                }`}
-              >
-                {cat.name}
-              </Link>
-            ))}
-          </div>
-        )}
 
         {blogs.length === 0 ? (
           <div className="rounded-2xl border border-slate-100 bg-white px-6 py-16 text-center">

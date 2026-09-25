@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import {
   Building2,
   ShoppingBag,
@@ -13,6 +14,9 @@ import {
   ShoppingCart,
   Users,
   LineChart,
+  X,
+  ChevronLeft,
+  ChevronRight,
   type LucideIcon,
 } from "lucide-react";
 import { motion } from "framer-motion";
@@ -78,6 +82,32 @@ export default function CaseStudyDetails({
   study: CaseStudyDetailsData;
 }) {
   const d = study.details;
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (lightboxIndex === null) return;
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setLightboxIndex(null);
+      if (e.key === "ArrowLeft") {
+        setLightboxIndex((i) =>
+          i === null ? null : (i - 1 + d.gallery.length) % d.gallery.length
+        );
+      }
+      if (e.key === "ArrowRight") {
+        setLightboxIndex((i) =>
+          i === null ? null : (i + 1) % d.gallery.length
+        );
+      }
+    };
+
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [lightboxIndex, d.gallery.length]);
 
   return (
     <div className="bg-white">
@@ -266,18 +296,21 @@ export default function CaseStudyDetails({
               {d.galleryTitle}
             </h2>
             <div className="grid grid-cols-3 gap-3">
-              {d.gallery.map((src) => (
-                <div
+              {d.gallery.map((src, index) => (
+                <button
                   key={src}
-                  className="aspect-square overflow-hidden rounded-2xl bg-slate-100"
+                  type="button"
+                  onClick={() => setLightboxIndex(index)}
+                  className="aspect-square cursor-pointer overflow-hidden rounded-2xl bg-slate-100 transition-transform hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066FF]"
+                  aria-label={`Open gallery image ${index + 1}`}
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={src}
-                    alt="Project gallery"
+                    alt={`Project gallery ${index + 1}`}
                     className="h-full w-full object-cover"
                   />
-                </div>
+                </button>
               ))}
             </div>
           </motion.div>
@@ -321,6 +354,70 @@ export default function CaseStudyDetails({
           </motion.div>
         </div>
       </section>
+
+      {/* Gallery lightbox */}
+      {lightboxIndex !== null && (
+        <div
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 px-4 backdrop-blur-sm"
+          onClick={() => setLightboxIndex(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Project gallery"
+        >
+          <button
+            type="button"
+            onClick={() => setLightboxIndex(null)}
+            className="absolute right-4 top-4 z-10 cursor-pointer rounded-full bg-white/10 p-2 text-white transition-colors hover:bg-white/20 md:right-8 md:top-8"
+            aria-label="Close gallery"
+          >
+            <X className="h-7 w-7" />
+          </button>
+
+          {d.gallery.length > 1 && (
+            <>
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setLightboxIndex(
+                    (lightboxIndex - 1 + d.gallery.length) % d.gallery.length
+                  );
+                }}
+                className="absolute left-3 top-1/2 z-10 -translate-y-1/2 cursor-pointer rounded-full bg-white/10 p-2.5 text-white transition-colors hover:bg-white/20 md:left-8"
+                aria-label="Previous image"
+              >
+                <ChevronLeft className="h-7 w-7" />
+              </button>
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setLightboxIndex((lightboxIndex + 1) % d.gallery.length);
+                }}
+                className="absolute right-3 top-1/2 z-10 -translate-y-1/2 cursor-pointer rounded-full bg-white/10 p-2.5 text-white transition-colors hover:bg-white/20 md:right-8"
+                aria-label="Next image"
+              >
+                <ChevronRight className="h-7 w-7" />
+              </button>
+            </>
+          )}
+
+          <div
+            className="relative max-h-[85vh] w-full max-w-5xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={d.gallery[lightboxIndex]}
+              alt={`Project gallery ${lightboxIndex + 1}`}
+              className="mx-auto max-h-[85vh] w-auto max-w-full rounded-xl object-contain shadow-2xl"
+            />
+            <p className="mt-3 text-center text-sm font-medium text-white/70">
+              {lightboxIndex + 1} / {d.gallery.length}
+            </p>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

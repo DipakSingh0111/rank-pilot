@@ -158,7 +158,7 @@ export default function ContactSection({ data, className }: SectionProps<Contact
           >
             {/* Working Google Map */}
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.1226768783473!2d77.3601859150824!3d28.625121382420843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5449fb2a9f1%3A0x6b4ebec2f4d1a58d!2sSector%2062%2C%20Noida%2C%20Uttar%20Pradesh%20201309!5e0!3m2!1sen!2sin!4v1689000000000!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3445.824!2d-97.7431!3d30.2672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b599a5dbcbbd%3A0x5d32c8d0b5b0c0c0!2sAustin%2C%20TX%2078701%2C%20USA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
               width="100%"
               height="100%"
               style={{ border: 0 }}

@@ -16,7 +16,7 @@ export default async function BlogsPage({ searchParams }: PageProps) {
   return (
     <main className="min-h-screen bg-white">
       <PageBanner title="Blogs" breadcrumbs={breadcrumbs} />
-      <BlogNews category={category} showFilters />
+      <BlogNews category={category} showAll />
     </main>
   );
 }

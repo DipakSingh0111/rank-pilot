@@ -54,7 +54,7 @@ const socialIconMap: Record<string, ReactNode> = {
 
 function FooterHeading({ children }: { children: ReactNode }) {
   return (
-    <h3 className="mb-6 text-[16px] font-bold text-white">
+    <h3 className="mb-4 text-[16px] font-bold text-white">
       {children}
       <motion.span
         className="mt-2 block h-[3px] rounded-full bg-gradient-to-r from-[#0066FF] to-[#00B4FF]"
@@ -156,7 +156,7 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
   ];
 
   return (
-    <footer className="relative overflow-hidden bg-[#020b1f] site-pad pb-8 pt-16 text-sm text-slate-300">
+    <footer className="relative overflow-hidden bg-[#020b1f] site-pad pb-6 pt-12 text-sm text-slate-300 md:pb-8 md:pt-14">
       {/* Soft glow accents */}
       <div
         aria-hidden
@@ -168,10 +168,10 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
       />
 
       <div className="relative mx-auto max-w-[1500px]">
-        <div className="grid grid-cols-2 gap-y-12 gap-x-6 pb-14 sm:grid-cols-2 lg:grid-cols-5 lg:gap-8 xl:gap-10">
+        <div className="grid grid-cols-2 gap-x-5 gap-y-8 pb-10 sm:grid-cols-2 md:pb-12 lg:grid-cols-5 lg:gap-6 xl:gap-8">
           {/* Brand */}
           <motion.div
-            className="space-y-5 col-span-2 lg:col-span-1"
+            className="col-span-2 space-y-4 lg:col-span-1"
             custom={0}
             variants={columnVariants}
             initial="hidden"
@@ -180,12 +180,13 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
           >
             <Link href="/" className="inline-block">
               <Image
-                src="/images/logo-footer.png"
+                src={footer.brand.logo.src}
                 alt={footer.brand.logo.alt}
-                width={280}
-                height={140}
-                className="h-[58px] w-auto object-contain object-left md:h-[64px] lg:h-[68px]"
+                width={footer.brand.logo.width}
+                height={footer.brand.logo.height}
+                className="h-[36px] w-auto object-contain object-left md:h-[40px] lg:h-[44px]"
                 priority
+                unoptimized
               />
             </Link>
 
@@ -193,7 +194,7 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
               {footer.brand.description}
             </p>
 
-            <div className="flex flex-nowrap items-center gap-2 pt-1">
+            <div className="flex flex-nowrap items-center gap-2 pt-0.5">
               {footer.brand.socials.map((item, idx) => (
                 <motion.a
                   key={item.name}
@@ -225,7 +226,7 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
             viewport={{ once: true, amount: 0.25 }}
           >
             <FooterHeading>Quick Links</FooterHeading>
-            <ul className="space-y-3.5">
+            <ul className="space-y-2.5">
               {footer.quickLinks.map((item, idx) => (
                 <FooterLink
                   key={item.url}
@@ -247,7 +248,7 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
             viewport={{ once: true, amount: 0.25 }}
           >
             <FooterHeading>Our Services</FooterHeading>
-            <ul className="space-y-3.5">
+            <ul className="space-y-2.5">
               {footer.ourServices.map((item, idx) => (
                 <FooterLink
                   key={item.url}
@@ -269,7 +270,7 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
             viewport={{ once: true, amount: 0.25 }}
           >
             <FooterHeading>Useful Links</FooterHeading>
-            <ul className="space-y-3.5">
+            <ul className="space-y-2.5">
               {footer.usefulLinks.map((item, idx) => (
                 <FooterLink
                   key={item.url}
@@ -291,7 +292,7 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
             viewport={{ once: true, amount: 0.25 }}
           >
             <FooterHeading>Get In Touch</FooterHeading>
-            <ul className="space-y-5 text-[13px] text-[#9aa6b8]">
+            <ul className="space-y-3.5 text-[13px] text-[#9aa6b8]">
               {contactItems.map((item, idx) => {
                 const Icon = item.icon;
                 return (
@@ -319,7 +320,7 @@ export default function Footer({ data, className }: SectionProps<FooterData> = {
 
         {/* Bottom bar */}
         <motion.div
-          className="flex flex-col items-center justify-between gap-5 border-t border-[#1a2a45] pt-6 text-[12px] text-[#8b98ab] md:flex-row md:gap-4"
+          className="flex flex-col items-center justify-between gap-4 border-t border-[#1a2a45] pt-5 text-[12px] text-[#8b98ab] md:flex-row"
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}

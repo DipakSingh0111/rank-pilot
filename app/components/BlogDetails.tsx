@@ -1,6 +1,5 @@
 "use client";
 
-import { useMemo, useState, useRef } from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { site, SectionProps, BlogNewsData, Blog } from "@/data";
@@ -9,86 +8,23 @@ export default function BlogDetails({
   blog,
   data,
 }: { blog: Blog } & SectionProps<BlogNewsData>) {
-  const blogNews = data || site.blogNews;
   const blogDetails = site.blogDetails;
-
-  const [activeCategory, setActiveCategory] = useState(
-    blog.category || "digital-marketing",
-  );
-  const [activeBlog, setActiveBlog] = useState(blog);
-  const sectionRef = useRef<HTMLElement>(null);
-
-  const blogsByCategory = useMemo(() => {
-    const map = new Map<string, Blog>();
-    blogNews.blogs.forEach((item) => {
-      if (item.category && !map.has(item.category)) {
-        map.set(item.category, item);
-      }
-    });
-    return map;
-  }, [blogNews.blogs]);
-
-  const content = activeBlog.detailedContent;
+  const content = blog.detailedContent;
+  const activeCategory = blog.category || "digital-marketing";
   const categoryCopy = blogDetails.categoryCopy as Record<string, any>;
   const copy =
     categoryCopy[activeCategory] || categoryCopy["digital-marketing"];
-  const heroSrc = content.heroImage || activeBlog.image;
-
-  const handleCategoryClick = (slug: string) => {
-    if (slug === activeCategory) return;
-
-    const catMeta = blogDetails.categories.find((c: any) => c.slug === slug);
-    const label = catMeta?.name || "Digital Marketing";
-
-    setActiveCategory(slug);
-
-    const matched = blogsByCategory.get(slug);
-    if (matched) {
-      setActiveBlog(matched);
-      return;
-    }
-
-    setActiveBlog({
-      ...blog,
-      id: blog.id + 1000,
-      category: slug,
-      title: `${label} Insights & Trends`,
-      detailedContent: {
-        ...blog.detailedContent,
-        whyItMatters: blog.detailedContent.whyItMatters.replace(
-          /digital marketing/gi,
-          label,
-        ),
-        quote: blog.detailedContent.quote.replace(/Digital marketing/gi, label),
-        conclusion: blog.detailedContent.conclusion.replace(
-          /Digital marketing/gi,
-          label,
-        ),
-      },
-    });
-
-    if (sectionRef.current) {
-      const yOffset = -120; // Offset for fixed header
-      const y =
-        sectionRef.current.getBoundingClientRect().top +
-        window.scrollY +
-        yOffset;
-      window.scrollTo({ top: y, behavior: "smooth" });
-    }
-  };
+  const heroSrc = content.heroImage || blog.image;
 
   return (
-    <section
-      ref={sectionRef}
-      className="relative w-full overflow-hidden bg-white py-14 md:py-20"
-    >
+    <section className="relative w-full overflow-hidden bg-white py-14 md:py-20">
       <div className="site-pad mx-auto grid max-w-[1500px] grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12 xl:gap-14">
         <article className="space-y-10 lg:col-span-8">
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[20px] bg-slate-100 md:rounded-[24px]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={heroSrc}
-              alt={activeBlog.title}
+              alt={blog.title}
               className="h-full w-full object-cover"
             />
           </div>
@@ -172,9 +108,8 @@ export default function BlogDetails({
                 const isActive = cat.slug === activeCategory;
                 return (
                   <li key={cat.slug}>
-                    <button
-                      type="button"
-                      onClick={() => handleCategoryClick(cat.slug)}
+                    <Link
+                      href={`/blogs?category=${cat.slug}`}
                       className={`flex w-full items-center justify-between gap-2 rounded-r-lg px-3 py-3 text-left text-[14px] font-semibold transition-colors ${
                         isActive
                           ? "border-l-[3px] border-[#0066FF] bg-[#eef5ff] text-[#0066FF]"
@@ -192,7 +127,7 @@ export default function BlogDetails({
                         </span>
                       </span>
                       <ChevronRight className="h-5 w-5 shrink-0 opacity-70" />
-                    </button>
+                    </Link>
                   </li>
                 );
               })}

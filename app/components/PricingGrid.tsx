@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { CheckCircle2, Rocket, TrendingUp, Layers, Building, Headphones, Settings, BarChart2, ShieldCheck } from "lucide-react";
 import { site, SectionProps, PricingPageData } from "@/data";
@@ -131,9 +132,12 @@ export default function PricingGrid({ data, className }: SectionProps<PricingPag
                   ))}
                 </div>
 
-                <button className="w-full py-2.5 rounded-full text-[15px] font-bold border-2 transition-all duration-300 mt-auto flex items-center justify-center gap-2 bg-transparent border-[#0066ff] text-[#0066ff] hover:bg-[#0066ff] hover:text-white group-hover:bg-white group-hover:border-white group-hover:text-[#003399]">
+                <Link
+                  href="/quote"
+                  className="w-full py-2.5 rounded-full text-[15px] font-bold border-2 transition-all duration-300 mt-auto flex items-center justify-center gap-2 bg-transparent border-[#0066ff] text-[#0066ff] hover:bg-[#0066ff] hover:text-white group-hover:bg-white group-hover:border-white group-hover:text-[#003399]"
+                >
                   {plan.cta} <span className="text-[18px]">→</span>
-                </button>
+                </Link>
               </motion.div>
             );
           })}

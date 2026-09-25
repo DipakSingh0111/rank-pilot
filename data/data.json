@@ -58,8 +58,8 @@
             "RankPilotTopbar1": {
               "tagline": "Turning Clicks into Customers",
               "contact": {
-                "email": "hello@rankpilot.com",
-                "phone": "+91 98765 43210"
+                "email": "info@xyz.com",
+                "phone": "+1 0000000000"
               },
               "socials": [
                 {
@@ -94,7 +94,7 @@
           "variants": {
             "RankPilotHeader1": {
               "logo": {
-                "src": "/images/logo.png",
+                "src": "/images/rank_pilot_logo.png",
                 "alt": "RankPilot — Digital Marketing Agency",
                 "width": 280,
                 "height": 140
@@ -349,10 +349,10 @@
             "RankPilotFooter1": {
               "brand": {
                 "logo": {
-                  "src": "/images/logo-footer.png",
+                  "src": "/images/rank_pilot_logo_footer.png",
                   "alt": "RankPilot Logo",
-                  "width": 280,
-                  "height": 140
+                  "width": 380,
+                  "height": 83
                 },
                 "description": "We help businesses grow with data-driven strategies, creative marketing, and measurable results.",
                 "socials": [
@@ -453,9 +453,9 @@
                 }
               ],
               "getInTouch": {
-                "address": "123 Marketing Street,\nNew Delhi, India - 110001",
-                "phone": "+91 98765 43210",
-                "email": "info@rankpilot.com",
+                "address": "123 Marketing Street,\nNew York, NY 10001, USA",
+                "phone": "+1 0000000000",
+                "email": "info@xyz.com",
                 "hours": "Mon - Sat: 9:00 AM - 6:00 PM"
               },
               "bottom": {
@@ -992,6 +992,9 @@
                   "highlight": "Digital Marketing"
                 },
                 "description": "Our vision is to empower businesses worldwide with innovative digital solutions, helping them achieve sustainable growth and build a stronger online presence in an ever-evolving digital world.",
+                "descriptionExtra": [
+                  "We aspire to set new benchmarks in performance marketing, brand storytelling, and customer engagement—making advanced digital strategies accessible to businesses of every size."
+                ],
                 "button": {
                   "label": "Learn More",
                   "url": "/about"
@@ -1008,6 +1011,9 @@
                   "highlight": "Digital Solutions"
                 },
                 "description": "Our mission is to provide data-driven digital marketing strategies, creative solutions, and measurable results that help businesses grow, engage their audience, and achieve long-term success.",
+                "descriptionExtra": [
+                  "From SEO and paid media to content and conversion optimization, we focus on clear goals, transparent reporting, and strategies that turn online visibility into real business outcomes."
+                ],
                 "button": {
                   "label": "Learn More",
                   "url": "/about"
@@ -2042,7 +2048,7 @@
                     "Monthly Performance Report",
                     "Email Support"
                   ],
-                  "cta": "Get Started",
+                  "cta": "Get a Quote",
                   "popular": false
                 },
                 {
@@ -2060,7 +2066,7 @@
                     "Social Media Management (3 platforms)",
                     "Monthly Strategy Call"
                   ],
-                  "cta": "Get Started",
+                  "cta": "Get a Quote",
                   "popular": false
                 },
                 {
@@ -2080,7 +2086,7 @@
                     "Monthly Strategy Call",
                     "Dedicated Account Manager"
                   ],
-                  "cta": "Get Started",
+                  "cta": "Get a Quote",
                   "popular": true
                 },
                 {
@@ -2099,7 +2105,7 @@
                     "Dedicated Team Support",
                     "Custom Reporting Dashboard"
                   ],
-                  "cta": "Let's Talk",
+                  "cta": "Get a Quote",
                   "popular": false
                 }
               ],
@@ -2315,7 +2321,7 @@
                     "icon": "PhoneCall",
                     "title": "Call Us",
                     "details": [
-                      "+91 98765 43210",
+                      "+1 0000000000",
                       "Mon - Sat, 9:00 AM - 6:00 PM"
                     ]
                   },
@@ -2323,7 +2329,7 @@
                     "icon": "Mail",
                     "title": "Email Us",
                     "details": [
-                      "hello@rankpilot.com",
+                      "info@xyz.com",
                       "We reply within 24 hours"
                     ]
                   },
@@ -2331,8 +2337,8 @@
                     "icon": "MapPin",
                     "title": "Visit Our Office",
                     "details": [
-                      "123 Business Park, Sector 62",
-                      "Noida, Uttar Pradesh 201301, India"
+                      "456 Business Park Avenue, Suite 200",
+                      "Austin, TX 78701, USA"
                     ]
                   }
                 ],
@@ -2367,7 +2373,7 @@
               "map": {
                 "image": "/images/rank_pilot_06.jpg",
                 "cardTitle": "Find Us Here",
-                "address": "123 Business Park, Sector 62,\nNoida, Uttar Pradesh 201301, India",
+                "address": "456 Business Park Avenue, Suite 200,\nAustin, TX 78701, USA",
                 "cta": "Get Directions"
               },
               "office": {
@@ -2379,9 +2385,9 @@
                     "icon": "Building",
                     "title": "Head Office",
                     "details": [
-                      "123 Business Park,",
-                      "Sector 62, Noida,",
-                      "Uttar Pradesh 201301, India"
+                      "456 Business Park Avenue,",
+                      "Suite 200, Austin,",
+                      "TX 78701, USA"
                     ]
                   },
                   {
@@ -2934,7 +2940,7 @@
                     "socials": {
                       "linkedin": "https://linkedin.com",
                       "twitter": "https://twitter.com",
-                      "email": "mailto:rahul@rankpilot.com"
+                      "email": "mailto:info@xyz.com"
                     },
                     "longDescription": [
                       "Rahul Mehta believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
@@ -2994,7 +3000,7 @@
                     "socials": {
                       "linkedin": "https://linkedin.com",
                       "twitter": "https://twitter.com",
-                      "email": "mailto:priya@rankpilot.com"
+                      "email": "mailto:info@xyz.com"
                     },
                     "longDescription": [
                       "Priya Sharma believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. Her approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
@@ -3054,7 +3060,7 @@
                     "socials": {
                       "linkedin": "https://linkedin.com",
                       "twitter": "https://twitter.com",
-                      "email": "mailto:arjun@rankpilot.com"
+                      "email": "mailto:info@xyz.com"
                     },
                     "longDescription": [
                       "Arjun Kapoor believes great design is more than aesthetics — it is a powerful tool for communication, trust, and conversion. His creative process starts with understanding the brand story and ends with experiences that feel intentional and engaging.",
@@ -3114,7 +3120,7 @@
                     "socials": {
                       "linkedin": "https://linkedin.com",
                       "twitter": "https://twitter.com",
-                      "email": "mailto:neha@rankpilot.com"
+                      "email": "mailto:info@xyz.com"
                     },
                     "longDescription": [
                       "Neha Verma believes sustainable growth comes from smart SEO foundations and consistent optimization. Her approach combines keyword research, technical excellence, and content strategy to help brands earn visibility that lasts.",
@@ -3174,7 +3180,7 @@
                     "socials": {
                       "linkedin": "https://linkedin.com",
                       "twitter": "https://twitter.com",
-                      "email": "mailto:vikram@rankpilot.com"
+                      "email": "mailto:info@xyz.com"
                     },
                     "longDescription": [
                       "Vikram Singh believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
@@ -3234,7 +3240,7 @@
                     "socials": {
                       "linkedin": "https://linkedin.com",
                       "twitter": "https://twitter.com",
-                      "email": "mailto:sneha@rankpilot.com"
+                      "email": "mailto:info@xyz.com"
                     },
                     "longDescription": [
                       "Sneha Patel believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
@@ -3294,7 +3300,7 @@
                     "socials": {
                       "linkedin": "https://linkedin.com",
                       "twitter": "https://twitter.com",
-                      "email": "mailto:rohit@rankpilot.com"
+                      "email": "mailto:info@xyz.com"
                     },
                     "longDescription": [
                       "Rohit Gupta believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
@@ -3354,7 +3360,7 @@
                     "socials": {
                       "linkedin": "https://linkedin.com",
                       "twitter": "https://twitter.com",
-                      "email": "mailto:kavya@rankpilot.com"
+                      "email": "mailto:info@xyz.com"
                     },
                     "longDescription": [
                       "Kavya Nair believes in the power of digital to transform businesses and create meaningful connections between brands and their audiences. His approach combines data-driven strategies, creative thinking, and a deep understanding of market trends.",
@@ -3601,7 +3607,7 @@
                       {
                         "icon": "MapPin",
                         "label": "Location",
-                        "value": "India"
+                        "value": "USA"
                       }
                     ],
                     "challengeLabel": "THE CHALLENGE",
@@ -3720,7 +3726,7 @@
                       {
                         "icon": "MapPin",
                         "label": "Location",
-                        "value": "India"
+                        "value": "USA"
                       }
                     ],
                     "challengeLabel": "THE CHALLENGE",
@@ -3834,7 +3840,7 @@
                       {
                         "icon": "MapPin",
                         "label": "Location",
-                        "value": "India"
+                        "value": "USA"
                       }
                     ],
                     "challengeLabel": "THE CHALLENGE",
@@ -3948,7 +3954,7 @@
                       {
                         "icon": "MapPin",
                         "label": "Location",
-                        "value": "India"
+                        "value": "USA"
                       }
                     ],
                     "challengeLabel": "THE CHALLENGE",
@@ -4062,7 +4068,7 @@
                       {
                         "icon": "MapPin",
                         "label": "Location",
-                        "value": "India"
+                        "value": "USA"
                       }
                     ],
                     "challengeLabel": "THE CHALLENGE",
@@ -4176,7 +4182,7 @@
                       {
                         "icon": "MapPin",
                         "label": "Location",
-                        "value": "India"
+                        "value": "USA"
                       }
                     ],
                     "challengeLabel": "THE CHALLENGE",
